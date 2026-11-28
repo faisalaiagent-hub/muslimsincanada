@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-11-28T13:09:12.771Z",
+      "checkedAt": "2026-11-28T20:20:34.220Z",
       "items": [
+        {
+          "id": "iHXYjXXkCvE",
+          "title": "724- Sura al-Shuʿaraʾ - 49 - 60 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
+          "published": "2026-11-28T14:38:26.000Z",
+          "url": "https://www.youtube.com/watch?v=iHXYjXXkCvE",
+          "image": "https://i.ytimg.com/vi/iHXYjXXkCvE/hqdefault.jpg"
+        },
         {
           "id": "V7Hhh87foOs",
           "title": "723- Sura al-Shuʿaraʾ - 40 - 48 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
@@ -101,18 +108,11 @@
           "published": "2026-11-14T12:59:02.000Z",
           "url": "https://www.youtube.com/watch?v=CM3-2EJVreY",
           "image": "https://i.ytimg.com/vi/CM3-2EJVreY/hqdefault.jpg"
-        },
-        {
-          "id": "SGRXasbwlxw",
-          "title": "715 - Sura al-Furqan - 56 - 60 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
-          "published": "2026-11-13T21:42:37.000Z",
-          "url": "https://www.youtube.com/watch?v=SGRXasbwlxw",
-          "image": "https://i.ytimg.com/vi/SGRXasbwlxw/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-11-28T13:09:12.963Z",
+      "checkedAt": "2026-11-28T20:20:34.381Z",
       "items": [
         {
           "id": "gYrru2A2-sc",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-11-28T13:09:14.739Z",
+      "checkedAt": "2026-11-28T20:20:37.302Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-11-28T13:09:16.452Z",
+      "checkedAt": "2026-11-28T20:20:38.871Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-11-28T13:09:12.474Z",
+      "checkedAt": "2026-11-28T20:20:33.911Z",
       "items": [
         {
           "id": "KuAy0vRWH2I",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-11-28T13:09:12.975Z",
+      "checkedAt": "2026-11-28T20:20:34.727Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,8 +517,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-11-28T13:09:13.246Z",
+      "checkedAt": "2026-11-28T20:20:34.858Z",
       "items": [
+        {
+          "id": "Q4jSe4hio7w",
+          "title": "There is always something you can do",
+          "published": "2026-11-28T15:10:44.000Z",
+          "url": "https://www.youtube.com/watch?v=Q4jSe4hio7w",
+          "image": "https://i.ytimg.com/vi/Q4jSe4hio7w/hqdefault.jpg"
+        },
         {
           "id": "djQaxHShCVI",
           "title": "Minor Signs of the Day of Judgement (Part 2) I Dr. Haifaa Younis I Jannah Institute",
@@ -616,18 +623,11 @@
           "published": "2026-10-10T23:30:08.000Z",
           "url": "https://www.youtube.com/watch?v=EmEQ35IIAzA",
           "image": "https://i.ytimg.com/vi/EmEQ35IIAzA/hqdefault.jpg"
-        },
-        {
-          "id": "ZAQ1OWHWJnQ",
-          "title": "SubhanAllah! I can’t even find the words to describe how he could do such a thing!  #drhaifaayounis",
-          "published": "2026-10-09T19:00:14.000Z",
-          "url": "https://www.youtube.com/watch?v=ZAQ1OWHWJnQ",
-          "image": "https://i.ytimg.com/vi/ZAQ1OWHWJnQ/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-11-28T13:09:13.441Z",
+      "checkedAt": "2026-11-28T20:20:35.050Z",
       "items": [
         {
           "id": "7URWcfIwAQg",
@@ -737,8 +737,50 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-11-28T13:09:14.871Z",
+      "checkedAt": "2026-11-28T20:20:37.460Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
+          "title": "Danielle Smith warns of party fracture in speech to UCP received by cheers and boos",
+          "published": "2026-11-28T18:24:34.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
+          "image": "https://i.cbc.ca/ais/9a0ad0cc-88ec-49ee-8fb9-991e1dedd08d,1795889335212/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C5635%2C3169%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705",
+          "title": "Montréal Carabins repeat as Vanier Cup champions with thrilling win over Western Mustangs",
+          "published": "2026-11-28T16:01:14.000Z",
+          "url": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705",
+          "image": "https://i.cbc.ca/ais/06f10acf-6a3d-4249-ad38-611724e2854b,1795895357747/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C83%2C1600%2C900%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884",
+          "title": "14 B.C. premiers have now signed this one-of-a-kind $1 bill since 1971",
+          "published": "2026-11-28T14:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884",
+          "image": "https://i.cbc.ca/ais/2c38baad-7894-4e81-826f-59882b6cde38,1795893101886/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C86%2C2881%2C1620%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681",
+          "title": "Whose lane is it anyway? Why the Alberta UCP is wading into municipal issues",
+          "published": "2026-11-28T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681",
+          "image": "https://i.cbc.ca/ais/7491223a-63a4-4729-9be7-8cfd44419a0f,1795804259659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/ottawa-forestry-plan-british-columbia-9.7439481",
+          "title": "What's in Ottawa's new forestry plan? Feds aim to reshape industry",
+          "published": "2026-11-28T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/ottawa-forestry-plan-british-columbia-9.7439481",
+          "image": "https://i.cbc.ca/ais/9fe44dd3-880a-48a9-88bb-1d8c5e860815,1795819415202/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/inuit-midwives-kuujjuaq-nunavik-labour-services-maternity-9.7437876",
+          "title": "They gave birth in the south. Now, they're helping Inuit deliver closer to home",
+          "published": "2026-11-28T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/inuit-midwives-kuujjuaq-nunavik-labour-services-maternity-9.7437876",
+          "image": "https://i.cbc.ca/ais/e4753458-cf0d-4563-ba19-39eb941f4e67,1795729352562/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/saskatchewan/killed-sister-family-driving-drunk-speaking-together-forgiveness-9.7440189",
           "title": "She killed his sister and her family while driving drunk. Now they're speaking together about forgiveness",
@@ -789,77 +831,49 @@
           "image": "https://i.cbc.ca/ais/1.4967755,1793917468438/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C298%2C167%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/radio/thecurrent/governor-general-louise-arbour-canada-threats-9.7437482",
+          "title": "Is Canada more divided these days? Governor General Louise Arbour isn't worried",
+          "published": "2026-11-27T20:36:26.000Z",
+          "url": "https://www.cbc.ca/radio/thecurrent/governor-general-louise-arbour-canada-threats-9.7437482",
+          "image": "https://i.cbc.ca/ais/fa055ed2-a213-4af2-afa5-8a9a7596c781,1795718033067/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C6238%2C3508%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/sports/olympics/winter/freestyle-skiing/megan-oldham-silver-medal-big-air-world-cup-innsbruck-9.7439377",
           "title": "Canadian freestyle skier Megan Oldham opens World Cup season with big air silver",
           "published": "2026-11-27T20:27:01.000Z",
           "url": "https://www.cbc.ca/sports/olympics/winter/freestyle-skiing/megan-oldham-silver-medal-big-air-world-cup-innsbruck-9.7439377",
           "image": "https://i.cbc.ca/ais/7ec83421-3696-4bfc-8571-e587dbde2949,1795810819286/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/ottawa/ottawa-romance-scam-flyers-apology-9.7438302",
-          "title": "Ottawa flyer business apologizes for its part in spreading 'known romance scam'",
-          "published": "2026-11-27T19:25:18.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-romance-scam-flyers-apology-9.7438302",
-          "image": "https://i.cbc.ca/ais/533176f2-ece2-4b8b-849f-ef0c58b46f29,1795794612035/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C58%2C359%2C201%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/contractor-shortlist-24-sussex-renovation-9.7439108",
-          "title": "Government reveals contractor shortlist for 24 Sussex overhaul",
-          "published": "2026-11-27T18:57:58.000Z",
-          "url": "https://www.cbc.ca/news/politics/contractor-shortlist-24-sussex-renovation-9.7439108",
-          "image": "https://i.cbc.ca/ais/9e507151-5853-4649-a50a-12ceb7e0d86c,1795804436036/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5765%2C3242%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/court-dismisses-challenge-to-maid-ban-in-religious-health-care-facilities-9.7438902",
-          "title": "Religious health-care facilities can continue to ban MAID on site, B.C. Supreme Court rules",
-          "published": "2026-11-27T18:57:56.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/court-dismisses-challenge-to-maid-ban-in-religious-health-care-facilities-9.7438902",
-          "image": "https://i.cbc.ca/ais/1.7237658,1795800756351/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1384%2C3024%2C1701%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/bell-rogers-telus-fees-9.7438448",
-          "title": "CRTC orders Bell, Rogers, Telus to stop charging prohibited wireless fees by Dec. 27",
-          "published": "2026-11-27T15:21:35.000Z",
-          "url": "https://www.cbc.ca/news/business/bell-rogers-telus-fees-9.7438448",
-          "image": "https://i.cbc.ca/ais/1.5484128,1622163030000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/livestory/prime-minister-mark-carney-north-9.7438167",
-          "title": "Prime Minister Mark Carney officially lists Mackenzie Valley Highway as project of national interest",
-          "published": "2026-11-27T14:59:12.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/livestory/prime-minister-mark-carney-north-9.7438167",
-          "image": "https://i.cbc.ca/ais/48a13bf7-e96d-4fc1-bcd3-4ed93dd56719,1795813274412/full/max/0/default.jpg?im=Crop%2Crect%3D%28438%2C645%2C2713%2C1526%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-bill-21-supreme-court-of-canada-ruling-9.7434446",
-          "title": "Canada's top court upholds Quebec law banning some workers from wearing religious symbols",
-          "published": "2026-11-27T13:45:52.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-bill-21-supreme-court-of-canada-ruling-9.7434446",
-          "image": "https://i.cbc.ca/ais/8f556cd7-bced-4bc4-a26b-0b0ae5c875da,1795816613955/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C676%2C8299%2C4668%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/kenneth-law-sentencing-hearing-poison-seller-9.7438391",
-          "title": "Kenneth Law apologizes in court to families of victims",
-          "published": "2026-11-27T12:15:39.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/kenneth-law-sentencing-hearing-poison-seller-9.7438391",
-          "image": "https://i.cbc.ca/ais/1.6831073,1702415985000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C36%2C3877%2C2180%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-11-28T13:09:16.582Z",
+      "checkedAt": "2026-11-28T20:20:38.963Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
           "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "published": "2026-11-28T13:02:39.000Z",
+          "published": "2026-11-28T18:01:05.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "published": "2026-11-28T16:53:20.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
+          "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+          "published": "2026-11-28T16:18:58.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
           "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-          "published": "2026-11-28T12:49:44.000Z",
+          "published": "2026-11-28T14:10:01.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
         },
@@ -868,7 +882,7 @@
           "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
           "published": "2026-11-28T11:35:34.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
@@ -899,6 +913,13 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
+          "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+          "published": "2026-11-28T01:31:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o",
           "title": "Nigeria's acting legend who was loved across Africa and beyond",
           "published": "2026-11-28T01:20:35.000Z",
@@ -920,13 +941,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
-          "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-          "published": "2026-11-28T00:05:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o",
           "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
           "published": "2026-11-27T23:02:35.000Z",
@@ -939,20 +953,6 @@
           "published": "2026-11-27T21:55:53.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo",
-          "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-          "published": "2026-11-27T20:06:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4438/live/a0415f90-ea78-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o",
-          "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-          "published": "2026-11-27T18:42:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg"
         }
       ]
     }
