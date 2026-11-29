@@ -1070,6 +1070,33 @@
           "image": "/media/shared-table.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T07:42:52.903Z",
+      "items": [
+        {
+          "id": "77ef24f11cd7",
+          "kind": "guide",
+          "title": "A little more community in your everyday life",
+          "summary": "Explore MIC’s local discovery, marketplace, community voices, news and practical resources.",
+          "url": "/guides/discover-mic-community-features",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/community-friends.jpg"
+        },
+        {
+          "id": "759404f38c5c",
+          "kind": "talk",
+          "title": "Forgiveness: The Ultimate Strength When Wronged",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=KuAy0vRWH2I",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/KuAy0vRWH2I/hqdefault.jpg",
+          "published": "2026-11-28T02:20:36.000Z"
+        }
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-11-28T20:20:34.220Z",
+      "checkedAt": "2026-11-29T07:42:51.046Z",
       "items": [
         {
           "id": "iHXYjXXkCvE",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-11-28T20:20:34.381Z",
+      "checkedAt": "2026-11-29T07:42:51.126Z",
       "items": [
+        {
+          "id": "jGNEKhGhPEQ",
+          "title": "When Ali (ra) Lost in Court | Dr. Omar Suleiman",
+          "published": "2026-11-29T00:02:00.000Z",
+          "url": "https://www.youtube.com/watch?v=jGNEKhGhPEQ",
+          "image": "https://i.ytimg.com/vi/jGNEKhGhPEQ/hqdefault.jpg"
+        },
         {
           "id": "gYrru2A2-sc",
           "title": "How to Handle Anxiety About the Future, After COVID, Gaza, and AI | NEW Lecture by Dr. Omar Suleiman",
@@ -141,18 +148,11 @@
           "published": "2026-11-22T19:10:10.000Z",
           "url": "https://www.youtube.com/watch?v=eLcgsT_Vv74",
           "image": "https://i.ytimg.com/vi/eLcgsT_Vv74/hqdefault.jpg"
-        },
-        {
-          "id": "iOBfHo0YU5U",
-          "title": "The Fastest Sahabi | Dr. Omar Suleiman",
-          "published": "2026-11-21T00:20:57.000Z",
-          "url": "https://www.youtube.com/watch?v=iOBfHo0YU5U",
-          "image": "https://i.ytimg.com/vi/iOBfHo0YU5U/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-11-28T20:20:37.302Z",
+      "checkedAt": "2026-11-29T07:42:52.659Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-11-28T20:20:38.871Z",
+      "checkedAt": "2026-11-29T07:42:52.802Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-11-28T20:20:33.911Z",
+      "checkedAt": "2026-11-29T07:42:50.964Z",
       "items": [
         {
           "id": "KuAy0vRWH2I",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-11-28T20:20:34.727Z",
+      "checkedAt": "2026-11-29T07:42:51.262Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-11-28T20:20:34.858Z",
+      "checkedAt": "2026-11-29T07:42:51.348Z",
       "items": [
         {
           "id": "Q4jSe4hio7w",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-11-28T20:20:35.050Z",
+      "checkedAt": "2026-11-29T07:42:51.424Z",
       "items": [
         {
           "id": "7URWcfIwAQg",
@@ -737,21 +737,56 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-11-28T20:20:37.460Z",
+      "checkedAt": "2026-11-29T07:42:52.705Z",
       "items": [
         {
+          "id": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741",
+          "title": "Adrian Morejon agrees to 5-year, $115M US deal with Blue Jays, record for reliever: reports",
+          "published": "2026-11-29T00:26:38.000Z",
+          "url": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741",
+          "image": "https://i.cbc.ca/ais/bdea3c1c-d9cb-4c2d-a301-219db14e7926,1795911895881/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C120%2C4517%2C2540%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/protest-quebec-oath-to-the-king-9.7440509",
+          "title": "Hundreds gather in Montreal to demand end to oath to King in Quebec's National Assembly",
+          "published": "2026-11-28T22:30:34.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/protest-quebec-oath-to-the-king-9.7440509",
+          "image": "https://i.cbc.ca/ais/df63101c-f606-4be0-a2b3-f5b783fee3e1,1795912277429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C258%2C3500%2C1968%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595",
+          "title": "Final card crowns $1.45M Chase The Ace winner in Fort McPherson, N.W.T.",
+          "published": "2026-11-28T22:02:27.000Z",
+          "url": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595",
+          "image": "https://i.cbc.ca/ais/0540817c-4bf6-4a30-bb19-48f263a79e14,1795899131541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/5-4-magnitude-earthquake-shakes-watson-lake-yukon-9.7440621",
+          "title": "5.4 magnitude earthquake shakes Watson Lake, Yukon",
+          "published": "2026-11-28T21:31:06.000Z",
+          "url": "https://www.cbc.ca/news/canada/5-4-magnitude-earthquake-shakes-watson-lake-yukon-9.7440621",
+          "image": "https://i.cbc.ca/ais/1.7049822,1701808246000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C49%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565",
+          "title": "Danielle Smith walks back health minister's comments on abortion 'review'",
+          "published": "2026-11-28T20:53:05.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565",
+          "image": "https://i.cbc.ca/ais/a65cd3e9-fa29-4b9b-9d80-6ca3a6ea3941,1795906217243/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
-          "title": "Danielle Smith warns of party fracture in speech to UCP received by cheers and boos",
+          "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
           "published": "2026-11-28T18:24:34.000Z",
           "url": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
           "image": "https://i.cbc.ca/ais/9a0ad0cc-88ec-49ee-8fb9-991e1dedd08d,1795889335212/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C5635%2C3169%29%3B"
         },
         {
           "id": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705",
-          "title": "Montréal Carabins repeat as Vanier Cup champions with thrilling win over Western Mustangs",
+          "title": "Montréal Carabins repeat as Vanier Cup champions with thrilling walk-off win over Western Mustangs",
           "published": "2026-11-28T16:01:14.000Z",
           "url": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705",
-          "image": "https://i.cbc.ca/ais/06f10acf-6a3d-4249-ad38-611724e2854b,1795895357747/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C83%2C1600%2C900%29%3B"
+          "image": "https://i.cbc.ca/ais/320c3fe1-5d9a-471b-9a12-75956b16f717,1795901317161/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C4500%2C2531%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884",
@@ -789,20 +824,6 @@
           "image": "https://i.cbc.ca/ais/a444fe79-cf64-446a-b800-04d74f5217b7,1795848612391/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C87%2C4032%2C2268%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/manitoba/wab-kinew-quebec-bill-21-legislative-racism-alberta-saskatchewan-discrimination-supreme-court-ruling-9.7440050",
-          "title": "Upheld Quebec religious symbols bill 'legislative racism,' Manitoba premier says",
-          "published": "2026-11-28T02:03:24.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/wab-kinew-quebec-bill-21-legislative-racism-alberta-saskatchewan-discrimination-supreme-court-ruling-9.7440050",
-          "image": "https://i.cbc.ca/ais/eef82dba-356a-44d1-9952-c768d463c1c6,1795030953030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C140%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/danielle-smith-scott-moe-lorne-doerkson-ucp-agm-9.7439775",
-          "title": "'Team West': 3 conservative premiers unite at UCP AGM as party unity looms large",
-          "published": "2026-11-28T00:57:11.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/danielle-smith-scott-moe-lorne-doerkson-ucp-agm-9.7439775",
-          "image": "https://i.cbc.ca/ais/e7ea6db0-b4f1-47a7-9e9f-737b9e32bfc8,1795819347632/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4586%2C2579%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/british-columbia/george-heyman-former-bc-environment-minister-9.7439691",
           "title": "Former B.C. environment minister George Heyman dead at 77",
           "published": "2026-11-27T22:46:04.000Z",
@@ -817,38 +838,66 @@
           "image": "https://i.cbc.ca/ais/1b84fc88-52fa-45b9-a4c6-ed75c60be13e,1795823666194/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C299%2C5731%2C3223%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/pacific-blue-cross-cyber-incident-9.7439376",
-          "title": "Cyber incident disrupting services for Pacific Blue Cross members",
-          "published": "2026-11-27T21:02:25.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/pacific-blue-cross-cyber-incident-9.7439376",
-          "image": "https://i.cbc.ca/ais/1.5820686,1795811322839/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C3000%2C1687%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/edmonton/edmonton-scot-macdermid-interpol-9.7439421",
           "title": "Interpol joins search for missing Edmonton children as father faces kidnapping charges",
           "published": "2026-11-27T20:51:53.000Z",
           "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-scot-macdermid-interpol-9.7439421",
           "image": "https://i.cbc.ca/ais/1.4967755,1793917468438/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C298%2C167%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/radio/thecurrent/governor-general-louise-arbour-canada-threats-9.7437482",
-          "title": "Is Canada more divided these days? Governor General Louise Arbour isn't worried",
-          "published": "2026-11-27T20:36:26.000Z",
-          "url": "https://www.cbc.ca/radio/thecurrent/governor-general-louise-arbour-canada-threats-9.7437482",
-          "image": "https://i.cbc.ca/ais/fa055ed2-a213-4af2-afa5-8a9a7596c781,1795718033067/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C6238%2C3508%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/olympics/winter/freestyle-skiing/megan-oldham-silver-medal-big-air-world-cup-innsbruck-9.7439377",
-          "title": "Canadian freestyle skier Megan Oldham opens World Cup season with big air silver",
-          "published": "2026-11-27T20:27:01.000Z",
-          "url": "https://www.cbc.ca/sports/olympics/winter/freestyle-skiing/megan-oldham-silver-medal-big-air-world-cup-innsbruck-9.7439377",
-          "image": "https://i.cbc.ca/ais/7ec83421-3696-4bfc-8571-e587dbde2949,1795810819286/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-11-28T20:20:38.963Z",
+      "checkedAt": "2026-11-29T07:42:52.819Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+          "published": "2026-11-29T07:19:21.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "published": "2026-11-29T02:28:05.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "published": "2026-11-29T02:17:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
+          "title": "Watch: Flight aborts landing at LAX due to earthquake",
+          "published": "2026-11-29T00:15:37.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "published": "2026-11-28T23:14:55.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
+          "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+          "published": "2026-11-28T20:57:51.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+          "published": "2026-11-28T19:54:16.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
           "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -899,60 +948,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
-          "title": "Eight killed in Peruvian military helicopter crash",
-          "published": "2026-11-28T04:19:16.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo",
-          "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-          "published": "2026-11-28T04:13:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
-          "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-          "published": "2026-11-28T01:31:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o",
           "title": "Nigeria's acting legend who was loved across Africa and beyond",
           "published": "2026-11-28T01:20:35.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c91e/live/0a998920-ea7a-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo",
-          "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-          "published": "2026-11-28T00:56:55.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6398/live/0d6eb230-5b6c-11f1-a914-b7de1b16af02.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o",
-          "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-          "published": "2026-11-28T00:50:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o",
-          "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-          "published": "2026-11-27T23:02:35.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-          "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-          "published": "2026-11-27T21:55:53.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     }
