@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-11-29T07:42:51.046Z",
+      "checkedAt": "2026-11-29T13:28:37.492Z",
       "items": [
         {
           "id": "iHXYjXXkCvE",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-11-29T07:42:51.126Z",
+      "checkedAt": "2026-11-29T13:28:37.577Z",
       "items": [
         {
           "id": "jGNEKhGhPEQ",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-11-29T07:42:52.659Z",
+      "checkedAt": "2026-11-29T13:28:39.419Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-11-29T07:42:52.802Z",
+      "checkedAt": "2026-11-29T13:28:39.938Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-11-29T07:42:50.964Z",
+      "checkedAt": "2026-11-29T13:28:37.382Z",
       "items": [
         {
           "id": "KuAy0vRWH2I",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-11-29T07:42:51.262Z",
+      "checkedAt": "2026-11-29T13:28:37.664Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-11-29T07:42:51.348Z",
+      "checkedAt": "2026-11-29T13:28:37.804Z",
       "items": [
         {
           "id": "Q4jSe4hio7w",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-11-29T07:42:51.424Z",
+      "checkedAt": "2026-11-29T13:28:37.887Z",
       "items": [
         {
           "id": "7URWcfIwAQg",
@@ -737,7 +737,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-11-29T07:42:52.705Z",
+      "checkedAt": "2026-11-29T13:28:39.662Z",
       "items": [
         {
           "id": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741",
@@ -847,14 +847,28 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-11-29T07:42:52.819Z",
+      "checkedAt": "2026-11-29T13:28:40.281Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
-          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-          "published": "2026-11-29T07:19:21.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
+          "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "published": "2026-11-29T12:51:56.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+          "title": "Why Spain's election is so important",
+          "published": "2026-11-29T08:41:47.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "published": "2026-11-29T08:04:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
@@ -871,11 +885,25 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno",
+          "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+          "published": "2026-11-29T00:58:01.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
           "title": "Watch: Flight aborts landing at LAX due to earthquake",
           "published": "2026-11-29T00:15:37.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o",
+          "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+          "published": "2026-11-29T00:01:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
@@ -925,34 +953,6 @@
           "published": "2026-11-28T14:10:01.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "published": "2026-11-28T11:35:34.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "published": "2026-11-28T10:34:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko",
-          "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-          "published": "2026-11-28T07:31:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o",
-          "title": "Nigeria's acting legend who was loved across Africa and beyond",
-          "published": "2026-11-28T01:20:35.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c91e/live/0a998920-ea7a-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     }
