@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-11-29T13:28:37.492Z",
+      "checkedAt": "2026-11-29T20:42:20.585Z",
       "items": [
         {
           "id": "iHXYjXXkCvE",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-11-29T13:28:37.577Z",
+      "checkedAt": "2026-11-29T20:42:20.806Z",
       "items": [
+        {
+          "id": "xYx5Xz0OT5E",
+          "title": "\"Prophecy\" Doesn't Mean Permission | Dr. Omar Suleiman",
+          "published": "2026-11-29T19:02:54.000Z",
+          "url": "https://www.youtube.com/watch?v=xYx5Xz0OT5E",
+          "image": "https://i.ytimg.com/vi/xYx5Xz0OT5E/hqdefault.jpg"
+        },
         {
           "id": "jGNEKhGhPEQ",
           "title": "When Ali (ra) Lost in Court | Dr. Omar Suleiman",
@@ -152,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-11-29T13:28:39.419Z",
+      "checkedAt": "2026-11-29T20:42:23.257Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/",
@@ -223,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-11-29T13:28:39.938Z",
+      "checkedAt": "2026-11-29T20:42:23.783Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
@@ -297,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-11-29T13:28:37.382Z",
+      "checkedAt": "2026-11-29T20:42:20.477Z",
       "items": [
         {
           "id": "KuAy0vRWH2I",
@@ -407,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-11-29T13:28:37.664Z",
+      "checkedAt": "2026-11-29T20:42:20.912Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-11-29T13:28:37.804Z",
+      "checkedAt": "2026-11-29T20:42:21.119Z",
       "items": [
         {
           "id": "Q4jSe4hio7w",
@@ -627,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-11-29T13:28:37.887Z",
+      "checkedAt": "2026-11-29T20:42:21.299Z",
       "items": [
         {
           "id": "7URWcfIwAQg",
@@ -737,8 +744,50 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-11-29T13:28:39.662Z",
+      "checkedAt": "2026-11-29T20:42:23.449Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/abandoned-oil-well-9.7439737",
+          "title": "Sask. couple's nightmare with leaking abandoned oil well serves as cautionary tale",
+          "published": "2026-11-29T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/abandoned-oil-well-9.7439737",
+          "image": "https://i.cbc.ca/ais/f088cceb-b108-4542-a8d0-f88d95ede03f,1795818329099/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C783%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/vancouver-bar-commercial-drive-loulas-suspended-9.7439999",
+          "title": "Vancouver bar's booze licence suspended after fight during street festival — with owner arrested",
+          "published": "2026-11-29T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-bar-commercial-drive-loulas-suspended-9.7439999",
+          "image": "https://i.cbc.ca/ais/90005904-e4ac-47fb-9764-786393d898fc,1795826678794/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/new-brunswick/grand-manan-pete-benson-marathons-9.7438473",
+          "title": "New Brunswick man completes 7 marathons in 7 days across 7 continents",
+          "published": "2026-11-29T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/new-brunswick/grand-manan-pete-benson-marathons-9.7438473",
+          "image": "https://i.cbc.ca/ais/64915c10-0092-4089-a40e-f56afe4ff278,1795783860425/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C1152%2C648%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/little-person-housing-9.7436047",
+          "title": "For the first time, this little person has a house where everything fits just right",
+          "published": "2026-11-29T09:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/little-person-housing-9.7436047",
+          "image": "https://i.cbc.ca/ais/16b33e6c-2cfd-497a-b2c4-64fbcf9060cc,1795637635076/full/max/0/default.jpg?im=Crop%2Crect%3D%28268%2C211%2C3971%2C2233%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334",
+          "title": "Millions of Canadians skipped the time change. How is life under permanent daylight time?",
+          "published": "2026-11-29T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334",
+          "image": "https://i.cbc.ca/ais/1c2039b5-de9f-433c-8ad5-ed7aa63fa869,1795617518851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C4049%2C2277%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/science/neskantaga-ring-of-fire-mapping-9.7439416",
+          "title": "First Nation in Ontario turns to digital mapping to defend traditional territory in Ring of Fire mining area",
+          "published": "2026-11-29T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/science/neskantaga-ring-of-fire-mapping-9.7439416",
+          "image": "https://i.cbc.ca/ais/b3d2def7-f57b-4604-a430-595921ae5aaf,1795812735080/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C300%2C5757%2C3238%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741",
           "title": "Adrian Morejon agrees to 5-year, $115M US deal with Blue Jays, record for reliever: reports",
@@ -801,60 +850,39 @@
           "published": "2026-11-28T12:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681",
           "image": "https://i.cbc.ca/ais/7491223a-63a4-4729-9be7-8cfd44419a0f,1795804259659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/ottawa-forestry-plan-british-columbia-9.7439481",
-          "title": "What's in Ottawa's new forestry plan? Feds aim to reshape industry",
-          "published": "2026-11-28T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/ottawa-forestry-plan-british-columbia-9.7439481",
-          "image": "https://i.cbc.ca/ais/9fe44dd3-880a-48a9-88bb-1d8c5e860815,1795819415202/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/inuit-midwives-kuujjuaq-nunavik-labour-services-maternity-9.7437876",
-          "title": "They gave birth in the south. Now, they're helping Inuit deliver closer to home",
-          "published": "2026-11-28T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/inuit-midwives-kuujjuaq-nunavik-labour-services-maternity-9.7437876",
-          "image": "https://i.cbc.ca/ais/e4753458-cf0d-4563-ba19-39eb941f4e67,1795729352562/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatchewan/killed-sister-family-driving-drunk-speaking-together-forgiveness-9.7440189",
-          "title": "She killed his sister and her family while driving drunk. Now they're speaking together about forgiveness",
-          "published": "2026-11-28T06:52:57.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatchewan/killed-sister-family-driving-drunk-speaking-together-forgiveness-9.7440189",
-          "image": "https://i.cbc.ca/ais/a444fe79-cf64-446a-b800-04d74f5217b7,1795848612391/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C87%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/george-heyman-former-bc-environment-minister-9.7439691",
-          "title": "Former B.C. environment minister George Heyman dead at 77",
-          "published": "2026-11-27T22:46:04.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/george-heyman-former-bc-environment-minister-9.7439691",
-          "image": "https://i.cbc.ca/ais/a024d58a-b0dd-4188-9294-066062ca750a,1795819118752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C132%2C3300%2C1856%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/pedestrian-killed-main-street-and-east-broadway-9.7439411",
-          "title": "Pedestrian killed in crash involving off-duty Vancouver police officer",
-          "published": "2026-11-27T21:18:49.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/pedestrian-killed-main-street-and-east-broadway-9.7439411",
-          "image": "https://i.cbc.ca/ais/1b84fc88-52fa-45b9-a4c6-ed75c60be13e,1795823666194/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C299%2C5731%2C3223%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/edmonton-scot-macdermid-interpol-9.7439421",
-          "title": "Interpol joins search for missing Edmonton children as father faces kidnapping charges",
-          "published": "2026-11-27T20:51:53.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-scot-macdermid-interpol-9.7439421",
-          "image": "https://i.cbc.ca/ais/1.4967755,1793917468438/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C298%2C167%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-11-29T13:28:40.281Z",
+      "checkedAt": "2026-11-29T20:42:23.871Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "published": "2026-11-29T17:36:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
-          "published": "2026-11-29T12:51:56.000Z",
+          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "published": "2026-11-29T14:47:03.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+          "title": "Switzerland votes to ease strict arms export rules",
+          "published": "2026-11-29T14:09:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+          "title": "The Beach Boys co-founder Mike Love dies aged 85",
+          "published": "2026-11-29T10:50:34.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/cke8905v712no",
@@ -864,11 +892,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
-          "title": "Spaniards vote in general election with PM Sanchez in tight race",
-          "published": "2026-11-29T08:04:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
+          "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+          "published": "2026-11-29T05:44:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
@@ -883,6 +911,13 @@
           "published": "2026-11-29T02:17:31.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "published": "2026-11-29T02:00:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno",
@@ -925,34 +960,6 @@
           "published": "2026-11-28T19:54:16.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "published": "2026-11-28T18:01:05.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "published": "2026-11-28T16:53:20.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
-          "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-          "published": "2026-11-28T16:18:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
-          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-          "published": "2026-11-28T14:10:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
         }
       ]
     }
