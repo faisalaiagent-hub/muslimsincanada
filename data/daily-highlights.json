@@ -1097,6 +1097,33 @@
           "published": "2026-11-28T02:20:36.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T08:44:11.185Z",
+      "items": [
+        {
+          "id": "314ed37e0eac",
+          "kind": "news",
+          "title": "Israel hails ‘great change’ after years of clashes with Sanchez over Gaza",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/israel-welcomes-spanish-rights-victory-hails-great-change-after-years-of-clashes-with-sanchez-over-gaza/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/gideon.webp",
+          "published": "2026-11-30T06:42:23.000Z"
+        },
+        {
+          "id": "3e0f6dfc4438",
+          "kind": "guide",
+          "title": "A practical starting point for newcomers",
+          "summary": "Explore named settlement and community-service providers. Confirm current services and eligibility directly with each provider.",
+          "url": "/resources?category=Newcomers",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/volunteers.jpg"
+        }
+      ]
     }
   ]
 }

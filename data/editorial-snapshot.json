@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-11-29T20:42:20.585Z",
+      "checkedAt": "2026-11-30T08:44:08.376Z",
       "items": [
         {
           "id": "iHXYjXXkCvE",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-11-29T20:42:20.806Z",
+      "checkedAt": "2026-11-30T08:44:08.674Z",
       "items": [
         {
           "id": "xYx5Xz0OT5E",
@@ -141,96 +141,82 @@
           "published": "2026-11-24T15:00:11.000Z",
           "url": "https://www.youtube.com/watch?v=-b20oQERvLI",
           "image": "https://i.ytimg.com/vi/-b20oQERvLI/hqdefault.jpg"
-        },
-        {
-          "id": "A9x-14EcAnM",
-          "title": "Abdullah ibn Unays (ra): Praying Asr While Stalking The Enemy | The Firsts | Dr. Omar Suleiman",
-          "published": "2026-11-23T17:00:06.000Z",
-          "url": "https://www.youtube.com/watch?v=A9x-14EcAnM",
-          "image": "https://i.ytimg.com/vi/A9x-14EcAnM/hqdefault.jpg"
-        },
-        {
-          "id": "eLcgsT_Vv74",
-          "title": "When \"Religious\" People Become Oppressors | Dr. Omar Suleiman",
-          "published": "2026-11-22T19:10:10.000Z",
-          "url": "https://www.youtube.com/watch?v=eLcgsT_Vv74",
-          "image": "https://i.ytimg.com/vi/eLcgsT_Vv74/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-11-29T20:42:23.257Z",
+      "checkedAt": "2026-11-30T08:44:09.602Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/israel-welcomes-spanish-rights-victory-hails-great-change-after-years-of-clashes-with-sanchez-over-gaza/",
+          "title": "Israel hails ‘great change’ after years of clashes with Sanchez over Gaza",
+          "published": "2026-11-30T06:42:23.000Z",
+          "url": "https://www.muslimnetwork.tv/israel-welcomes-spanish-rights-victory-hails-great-change-after-years-of-clashes-with-sanchez-over-gaza/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/gideon.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/us-military-says-it-destroyed-iranian-drone-boat-trying-to-lay-mines-in-strait-of-hormuz/",
+          "title": "US military says it destroyed Iranian drone boat trying to lay mines in Strait of Hormuz",
+          "published": "2026-11-30T06:21:07.000Z",
+          "url": "https://www.muslimnetwork.tv/us-military-says-it-destroyed-iranian-drone-boat-trying-to-lay-mines-in-strait-of-hormuz/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260621-41739872-41739867-COMMERCIAL_SHIPS_AND_OIL_TANKERS_IN_GULF_OF_OMAN_AHEAD_OF_HORMUZ_REOPENING.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm/",
+          "title": "Gaza raises alert to highest level ahead of severe winter storm",
+          "published": "2026-11-30T06:18:14.000Z",
+          "url": "https://www.muslimnetwork.tv/gaza-raises-alert-to-highest-level-ahead-of-severe-winter-storm/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/thumbs_b_c_cf8389722877d766e933d3e5525b24c3.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/board-of-peace-warns-it-may-pull-out-of-gaza-if-israel-blocks-trumps-plan/",
+          "title": "Board of Peace warns it may pull out of Gaza if Israel blocks Trump’s plan",
+          "published": "2026-11-30T06:12:46.000Z",
+          "url": "https://www.muslimnetwork.tv/board-of-peace-warns-it-may-pull-out-of-gaza-if-israel-blocks-trumps-plan/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260916-42485016-42484978-5_CHILDREN_AMONG_20_PALESTINIANS_KILLED_AS_WARDAMAGED_BUILDING_COLLAPSES_IN_GAZA_CITY.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-says-iran-may-have-accessed-starlink-despite-denial-from-pentagon-spacex/",
+          "title": "Trump says Iran may have accessed Starlink despite denial from Pentagon, SpaceX",
+          "published": "2026-11-30T06:08:47.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-says-iran-may-have-accessed-starlink-despite-denial-from-pentagon-spacex/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261005-42660885-42660858-PRESIDENT_TRUMP_DEPARTS_WHITE_HOUSE_FOR_NEBRASKA_MIDTERM_CAMPAIGN_RALLY.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-to-sanchez-era/",
+          "title": "Spain’s right-wing bloc wins absolute majority, paving way for end to Sanchez era",
+          "published": "2026-11-30T05:50:27.000Z",
+          "url": "https://www.muslimnetwork.tv/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-to-sanchez-era/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/thumbs_b_c_c13d0e714961113151acb129f37a80a3.webp"
+        },
         {
           "id": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/",
           "title": "Muslim NGOs seek stronger global cooperation",
           "published": "2026-11-27T17:04:18.000Z",
-          "url": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261127-43198526-43198524-TURKIYE_AND_RUSSIA_SIGN_20TH_TERM_JOINT_ECONOMIC_COMMISSION_PROTOCOL.jpg"
+          "url": "https://www.muslimnetwork.tv/muslim-ngos-seek-stronger-global-cooperation/"
         },
         {
           "id": "https://www.muslimnetwork.tv/turkish-pakistani-foreign-ministers-meet-in-islamabad/",
           "title": "Turkish, Pakistani foreign ministers meet in Islamabad",
           "published": "2026-11-27T16:54:11.000Z",
-          "url": "https://www.muslimnetwork.tv/turkish-pakistani-foreign-ministers-meet-in-islamabad/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261127-43202501-43202499-TURKISH_FM_HAKAN_FIDAN_MEETS_PAKISTANI_COUNTERPART_ISHAQ_DAR_IN_ISLAMABAD.jpg"
+          "url": "https://www.muslimnetwork.tv/turkish-pakistani-foreign-ministers-meet-in-islamabad/"
         },
         {
           "id": "https://www.muslimnetwork.tv/indonesia-diversifies-exports-amid-proposed-18-us-tariffs/",
           "title": "Indonesia diversifies exports amid proposed 18% US tariffs",
           "published": "2026-11-27T16:47:51.000Z",
-          "url": "https://www.muslimnetwork.tv/indonesia-diversifies-exports-amid-proposed-18-us-tariffs/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/04/Prabowo_and_Indonesian_Pencak_Silat_Association-1.jpg"
+          "url": "https://www.muslimnetwork.tv/indonesia-diversifies-exports-amid-proposed-18-us-tariffs/"
         },
         {
           "id": "https://www.muslimnetwork.tv/el-sayed-urges-common-ground-over-thanksgiving-tables/",
           "title": "El-Sayed urges common ground over Thanksgiving tables",
           "published": "2026-11-27T16:43:16.000Z",
-          "url": "https://www.muslimnetwork.tv/el-sayed-urges-common-ground-over-thanksgiving-tables/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261103-42946778-42946770-CAMPAIGN_RALLY_HELD_AHEAD_OF_US_MIDTERM_ELECTIONS.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/debra-messing-faces-backlash-over-anti-mamdani-repost/",
-          "title": "Debra Messing faces backlash over anti-Mamdani repost",
-          "published": "2026-11-27T16:40:22.000Z",
-          "url": "https://www.muslimnetwork.tv/debra-messing-faces-backlash-over-anti-mamdani-repost/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/Debra_Messing_at_the_2009_Tribeca_Film_Festival.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/trump-amplifies-ilhan-omar-omar-attacks-as-his-doj-walks-back-court-claim/",
-          "title": "Trump amplifies Ilhan Omar Omar attacks as his DOJ walks back court claim",
-          "published": "2026-11-27T16:37:54.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-amplifies-ilhan-omar-omar-attacks-as-his-doj-walks-back-court-claim/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/02/Ilhan_Omar_speaking_at_worker_protest_against_Amazon_45406484475.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/man-indicted-over-death-threats-to-muslim-us-officials/",
-          "title": "Man indicted over death threats to Muslim US officials",
-          "published": "2026-11-27T16:36:38.000Z",
-          "url": "https://www.muslimnetwork.tv/man-indicted-over-death-threats-to-muslim-us-officials/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/ms-rachel-decries-global-silence-on-killing-of-gazas-children/",
-          "title": "Ms. Rachel decries global silence on killing of Gaza’s children",
-          "published": "2026-11-27T16:33:57.000Z",
-          "url": "https://www.muslimnetwork.tv/ms-rachel-decries-global-silence-on-killing-of-gazas-children/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/malaysian-scholar-justice-advocate-chandra-muzaffar-dies-at-79/",
-          "title": "Malaysian scholar, justice advocate Chandra Muzaffar dies at 79",
-          "published": "2026-11-27T16:26:20.000Z",
-          "url": "https://www.muslimnetwork.tv/malaysian-scholar-justice-advocate-chandra-muzaffar-dies-at-79/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/frances-afp-news-agency-hit-by-cyberattack-takes-content-platform-offline/",
-          "title": "AFP news agency hit by cyberattack, takes content platform offline",
-          "published": "2026-11-27T06:44:05.000Z",
-          "url": "https://www.muslimnetwork.tv/frances-afp-news-agency-hit-by-cyberattack-takes-content-platform-offline/"
+          "url": "https://www.muslimnetwork.tv/el-sayed-urges-common-ground-over-thanksgiving-tables/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-11-29T20:42:23.783Z",
+      "checkedAt": "2026-11-30T08:44:11.040Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
@@ -304,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-11-29T20:42:20.477Z",
+      "checkedAt": "2026-11-30T08:44:08.296Z",
       "items": [
         {
           "id": "KuAy0vRWH2I",
@@ -414,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-11-29T20:42:20.912Z",
+      "checkedAt": "2026-11-30T08:44:08.775Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -524,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-11-29T20:42:21.119Z",
+      "checkedAt": "2026-11-30T08:44:08.784Z",
       "items": [
         {
           "id": "Q4jSe4hio7w",
@@ -634,7 +620,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-11-29T20:42:21.299Z",
+      "checkedAt": "2026-11-30T08:44:08.790Z",
       "items": [
         {
           "id": "7URWcfIwAQg",
@@ -744,8 +730,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-11-29T20:42:23.449Z",
+      "checkedAt": "2026-11-30T08:44:09.669Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/mayor-outremont-ensemble-montreal-tax-hike-9.7441280",
+          "title": "2nd borough mayor announces decision to leave Ensemble Montréal over tax hike",
+          "published": "2026-11-30T00:15:31.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/mayor-outremont-ensemble-montreal-tax-hike-9.7441280",
+          "image": "https://i.cbc.ca/ais/43dcf5d4-705e-40b1-900d-5a5a9760c097,1777066547593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226",
+          "title": "Toronto police, security units shut down event allegedly run by listed terrorist group: TPS",
+          "published": "2026-11-29T22:38:59.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226",
+          "image": "https://i.cbc.ca/ais/66bd0e1a-2381-46f4-823b-3a28d599d081,1795999093113/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/cfb-wainwright-investigations-fatal-fire-closure-9.7441031",
+          "title": "Parents of soldier killed in CFB Wainwright fire need more answers to have closure",
+          "published": "2026-11-29T17:27:26.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/cfb-wainwright-investigations-fatal-fire-closure-9.7441031",
+          "image": "https://i.cbc.ca/ais/a9cc00b8-21d1-4151-84c2-c624103f590e,1792701931388/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C224%2C1709%2C961%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/saskatchewan/abandoned-oil-well-9.7439737",
           "title": "Sask. couple's nightmare with leaking abandoned oil well serves as cautionary tale",
@@ -829,137 +836,116 @@
           "published": "2026-11-28T18:24:34.000Z",
           "url": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
           "image": "https://i.cbc.ca/ais/9a0ad0cc-88ec-49ee-8fb9-991e1dedd08d,1795889335212/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C5635%2C3169%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705",
-          "title": "Montréal Carabins repeat as Vanier Cup champions with thrilling walk-off win over Western Mustangs",
-          "published": "2026-11-28T16:01:14.000Z",
-          "url": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705",
-          "image": "https://i.cbc.ca/ais/320c3fe1-5d9a-471b-9a12-75956b16f717,1795901317161/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C4500%2C2531%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884",
-          "title": "14 B.C. premiers have now signed this one-of-a-kind $1 bill since 1971",
-          "published": "2026-11-28T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884",
-          "image": "https://i.cbc.ca/ais/2c38baad-7894-4e81-826f-59882b6cde38,1795893101886/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C86%2C2881%2C1620%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681",
-          "title": "Whose lane is it anyway? Why the Alberta UCP is wading into municipal issues",
-          "published": "2026-11-28T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681",
-          "image": "https://i.cbc.ca/ais/7491223a-63a4-4729-9be7-8cfd44419a0f,1795804259659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-11-29T20:42:23.871Z",
+      "checkedAt": "2026-11-30T08:44:11.064Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
-          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-          "published": "2026-11-29T17:36:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
+          "id": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo",
+          "title": "Brazil legend Neymar passes 500 career goals",
+          "published": "2026-11-30T08:07:46.000Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-          "published": "2026-11-29T14:47:03.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+          "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o",
+          "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+          "published": "2026-11-30T07:52:13.000Z",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b691/live/b8df3350-ec45-11f1-ba15-df0a292b8db2.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
-          "title": "Switzerland votes to ease strict arms export rules",
-          "published": "2026-11-29T14:09:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+          "title": "Kim Jong Un to visit China, says state media",
+          "published": "2026-11-30T06:37:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
-          "title": "The Beach Boys co-founder Mike Love dies aged 85",
-          "published": "2026-11-29T10:50:34.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
+          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+          "published": "2026-11-30T06:29:34.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/videos/cke8905v712no",
-          "title": "Why Spain's election is so important",
-          "published": "2026-11-29T08:41:47.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg"
+          "id": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o",
+          "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+          "published": "2026-11-30T06:28:29.000Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b03/live/3f79f630-ea65-11f1-ad88-915444d789fa.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
-          "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-          "published": "2026-11-29T05:44:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg"
+          "id": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo",
+          "title": "Spain's far right eyeing role in power for first time in 51 years",
+          "published": "2026-11-30T06:03:19.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
-          "title": "Google halts 'illegal construction' of Belgian AI data centre",
-          "published": "2026-11-29T02:28:05.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "published": "2026-11-30T06:02:15.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
-          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-          "published": "2026-11-29T02:17:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
+          "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+          "published": "2026-11-30T05:46:03.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544d/live/68897d80-e9a6-11f1-b880-15b494ba858d.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
-          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-          "published": "2026-11-29T02:00:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
+          "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+          "published": "2026-11-30T05:19:34.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b4/live/98a1a5f0-ec77-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno",
-          "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-          "published": "2026-11-29T00:58:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png"
+          "id": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro",
+          "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+          "published": "2026-11-30T03:06:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46da/live/0f1c8660-ec81-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
-          "title": "Watch: Flight aborts landing at LAX due to earthquake",
-          "published": "2026-11-29T00:15:37.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
+          "id": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "published": "2026-11-30T02:00:50.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o",
-          "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-          "published": "2026-11-29T00:01:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg"
+          "id": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o",
+          "title": "Musetti leads Italy to fourth straight Davis Cup",
+          "published": "2026-11-29T23:53:23.000Z",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
-          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-          "published": "2026-11-28T23:14:55.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+          "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+          "published": "2026-11-29T23:19:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
-          "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-          "published": "2026-11-28T20:57:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
+          "id": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "published": "2026-11-29T21:25:49.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
-          "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-          "published": "2026-11-28T19:54:16.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6174pld80rko",
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "published": "2026-11-29T21:00:57.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23ae/live/c8be25b0-ec8b-11f1-99a1-253766e7ad8b.jpg"
         }
       ]
     }
