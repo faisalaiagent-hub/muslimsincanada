@@ -1124,6 +1124,34 @@
           "image": "/media/volunteers.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "generatedAt": "2026-12-01T22:45:22.791Z",
+      "items": [
+        {
+          "id": "07dee7568b7e",
+          "kind": "talk",
+          "title": "Your neighbors may never read the Qur'ān. But they are reading you.",
+          "summary": "Make time for a recent conversation from Dr. Yasir Qadhi. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=Q4CIfzg0NJM",
+          "sourceId": "yasir",
+          "source": "Dr. Yasir Qadhi",
+          "image": "https://i.ytimg.com/vi/Q4CIfzg0NJM/hqdefault.jpg",
+          "published": "2026-11-30T23:08:07.000Z"
+        },
+        {
+          "id": "5b65a8abf8d0",
+          "kind": "news",
+          "title": "Families allege police inaction over murder of Muslim boys in India",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/families-allege-police-inaction-over-murder-of-muslim-boys-in-india/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-rohan-dewangan-2844320-9245871.jpg",
+          "published": "2026-12-01T21:44:29.000Z"
+        }
+      ]
     }
   ]
 }
