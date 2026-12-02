@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-01T22:45:21.082Z",
+      "checkedAt": "2026-12-02T03:05:44.619Z",
       "items": [
         {
           "id": "fXemqnHwdEk",
           "title": "46 - Book of Purification - [Hadith 490-500] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-01T14:01:23.000Z",
+          "published": "2026-12-02T02:57:08.000Z",
           "url": "https://www.youtube.com/watch?v=fXemqnHwdEk",
           "image": "https://i.ytimg.com/vi/fXemqnHwdEk/hqdefault.jpg"
         },
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-01T22:45:21.098Z",
+      "checkedAt": "2026-12-02T03:05:44.724Z",
       "items": [
         {
           "id": "F8deNa_R6X8",
@@ -141,18 +141,11 @@
           "published": "2026-11-29T00:02:00.000Z",
           "url": "https://www.youtube.com/watch?v=jGNEKhGhPEQ",
           "image": "https://i.ytimg.com/vi/jGNEKhGhPEQ/hqdefault.jpg"
-        },
-        {
-          "id": "gYrru2A2-sc",
-          "title": "How to Handle Anxiety About the Future, After COVID, Gaza, and AI | Lecture by Dr. Omar Suleiman",
-          "published": "2026-11-27T15:00:09.000Z",
-          "url": "https://www.youtube.com/watch?v=gYrru2A2-sc",
-          "image": "https://i.ytimg.com/vi/gYrru2A2-sc/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-01T22:45:22.001Z",
+      "checkedAt": "2026-12-02T03:05:45.720Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/families-allege-police-inaction-over-murder-of-muslim-boys-in-india/",
@@ -223,7 +216,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-01T22:45:22.475Z",
+      "checkedAt": "2026-12-02T03:05:46.036Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
@@ -297,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-01T22:45:20.950Z",
+      "checkedAt": "2026-12-02T03:05:44.513Z",
       "items": [
         {
           "id": "iQ3FNLaWO9o",
@@ -407,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-01T22:45:21.112Z",
+      "checkedAt": "2026-12-02T03:05:44.828Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-01T22:45:21.316Z",
+      "checkedAt": "2026-12-02T03:05:44.947Z",
       "items": [
         {
           "id": "N4gkcBBPAxc",
@@ -627,7 +620,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-01T22:45:21.327Z",
+      "checkedAt": "2026-12-02T03:05:45.033Z",
       "items": [
         {
           "id": "Q4CIfzg0NJM",
@@ -737,8 +730,50 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-01T22:45:22.113Z",
+      "checkedAt": "2026-12-02T03:05:45.903Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/akil-heywood-cross-examination-9.7444207",
+          "title": "Investor arranged texts from phone of 'Crypto King' during kidnapping, Crown alleges",
+          "published": "2026-12-02T01:17:38.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/akil-heywood-cross-examination-9.7444207",
+          "image": "https://i.cbc.ca/ais/4758843e-0071-4781-9ef0-5c4f6a66f6da,1796080357543/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C4%2C3938%2C2215%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/prince-edward-island/pei-prep-hiv-prevention-medication-parking-garage-9.7444152",
+          "title": "After getting HIV medication in a parking garage, this P.E.I. man says there has to be a better way",
+          "published": "2026-12-02T01:12:03.000Z",
+          "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-prep-hiv-prevention-medication-parking-garage-9.7444152",
+          "image": "https://i.cbc.ca/ais/a432d1c0-6ead-4668-8fd4-bbbacacdcde5,1796076701552/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C1441%2C810%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/anthony-rota-portrait-reflections-9.7444209",
+          "title": "Former Speaker Rota reflects on resignation, adapting to pandemic Parliament at portrait unveiling",
+          "published": "2026-12-02T00:56:45.000Z",
+          "url": "https://www.cbc.ca/news/politics/anthony-rota-portrait-reflections-9.7444209",
+          "image": "https://i.cbc.ca/ais/20d81046-b7b2-4c7e-8527-975bcd33a618,1796169634485/full/max/0/default.jpg?im=Crop%2Crect%3D%281154%2C0%2C3768%2C2119%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/break-ins-trading-card-stores-9.7444146",
+          "title": "Toronto-area trading card store owners devastated after thieves ram vehicles into shops, steal merchandise",
+          "published": "2026-12-02T00:49:06.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/break-ins-trading-card-stores-9.7444146",
+          "image": "https://i.cbc.ca/ais/3eb862b8-f2eb-4c5a-9678-2c19ec13fa0c,1796170055746/full/max/0/default.jpg?im=Crop%2Crect%3D%28277%2C40%2C858%2C482%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/prince-edward-island/pei-east-royalty-family-youths-target-home-9.7443742",
+          "title": "P.E.I. couple says they’re living in fear, with youths seemingly targeting their home",
+          "published": "2026-12-02T00:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-east-royalty-family-youths-target-home-9.7443742",
+          "image": "https://i.cbc.ca/ais/431c24fd-f8d4-47c6-b423-5ccd61705f32,1796157242564/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C11%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/auditor-general-ad-spending-9.7443970",
+          "title": "Ford government spent record $114M on taxpayer-funded ads: Ontario auditor general report",
+          "published": "2026-12-01T23:18:28.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/auditor-general-ad-spending-9.7443970",
+          "image": "https://i.cbc.ca/ais/127e7c22-5db2-46f0-927a-40c9758f5dec,1796167991849/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4851%2C2728%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/player/play/9.7443820",
           "title": "Fact check: Carney and Poilievre on immigration growth",
@@ -775,6 +810,13 @@
           "image": "https://i.cbc.ca/ais/57c804ae-a07c-4ee9-9696-fbb52353d3fa,1796154263963/full/max/0/default.jpg?im=Crop%2Crect%3D%2860%2C48%2C579%2C325%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/news/canada/toronto/home-invasion-toronto-midtown-oakville-car-9.7443465",
+          "title": "Man 'terrified' to learn car used in break-in at his home connected to deadly Toronto home invasion",
+          "published": "2026-12-01T17:57:36.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/home-invasion-toronto-midtown-oakville-car-9.7443465",
+          "image": "https://i.cbc.ca/ais/e1740979-d295-4a27-9332-d9f81bcca1a1,1795691603566/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/politics/pbo-canadian-dental-care-plan-costing-9.7443314",
           "title": "National dental care to cost $2B less over next 5 years than AG report projected: budget watchdog",
           "published": "2026-12-01T17:39:20.000Z",
@@ -789,65 +831,16 @@
           "image": "https://i.cbc.ca/ais/df2d8f57-3663-4543-a01b-c4cca894ee08,1796144862893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C522%2C5000%2C2812%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/chonk-finder-cat-app-victoria-b-c-9.7439828",
-          "title": "New 'Chonk Finder' app maps neighbourhood cats in cities around the world",
-          "published": "2026-12-01T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/chonk-finder-cat-app-victoria-b-c-9.7439828",
-          "image": "https://i.cbc.ca/ais/e8bb6ad7-3739-4216-8781-d33b21a44cbf,1796064797547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C41%2C640%2C360%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/edmonton/alta-wainwright-fire-ramage-9.7442926",
           "title": "Severely burned Alberta soldier takes first steps following fire at CFB Wainwright",
           "published": "2026-12-01T13:36:58.000Z",
           "url": "https://www.cbc.ca/news/canada/edmonton/alta-wainwright-fire-ramage-9.7442926",
           "image": "https://i.cbc.ca/ais/df9ef503-db2a-4e37-8662-2705471918e0,1796128221659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C1053%2C592%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatoon/scheirich-cancer-surgery-mayo-clinic-bill-9.7442195",
-          "title": "Saskatoon couple wants province to reconsider denial of coverage for life-saving surgery",
-          "published": "2026-12-01T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatoon/scheirich-cancer-surgery-mayo-clinic-bill-9.7442195",
-          "image": "https://i.cbc.ca/ais/d9e9dc60-7eb6-4483-9ed1-2e2cb67a97f2,1796152765278/full/max/0/default.jpg?im=Crop%2Crect%3D%2880%2C0%2C1785%2C1004%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-libraries-books-explicit-material-deadline-9.7442799",
-          "title": "Alberta libraries fear missing deadline for restricting explicit material, premier says ‘just comply’",
-          "published": "2026-12-01T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-libraries-books-explicit-material-deadline-9.7442799",
-          "image": "https://i.cbc.ca/ais/7973e3a3-b317-4e7c-b1d6-e08191f9bf5f,1796093006505/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C279%2C5392%2C3033%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/she-miscarried-on-a-flight-to-get-health-care-spotlighting-migrant-coverage-gaps-9.7354998",
-          "title": "She miscarried while travelling in search of health care. Her story spotlights gaps in coverage",
-          "published": "2026-12-01T10:00:16.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/she-miscarried-on-a-flight-to-get-health-care-spotlighting-migrant-coverage-gaps-9.7354998",
-          "image": "https://i.cbc.ca/ais/b951b73b-d886-41c7-948d-4d52dc09b18b,1794236166991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/winterpreview2026-2027-9.7441919",
-          "title": "What does the 'super' El Niño mean for this winter in the Maritimes?",
-          "published": "2026-12-01T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/winterpreview2026-2027-9.7441919",
-          "image": "https://i.cbc.ca/ais/1.7124653,1796058164482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3936%2C2214%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/guards-quebec-violence-prisons-9.7439588",
-          "title": "Her brother was killed in prison. Guards say violence has ‘reached a breaking point’",
-          "published": "2026-12-01T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/guards-quebec-violence-prisons-9.7439588",
-          "image": "https://i.cbc.ca/ais/d51f88a1-e542-4ac6-93e4-e6f3ffea506b,1795813866718/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190",
-          "title": "Why more businesses are offering seniors' deals to people aged 50-plus",
-          "published": "2026-12-01T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190",
-          "image": "https://i.cbc.ca/ais/2e884c04-68ae-4b49-b709-c9432e5f741a,1796066653787/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-01T22:45:22.696Z",
+      "checkedAt": "2026-12-02T03:05:46.248Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
@@ -938,7 +931,7 @@
           "title": "Modi government's bills to expand parliament clear first hurdle",
           "published": "2026-12-01T13:35:54.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1d/live/7a32e1e0-ed69-11f1-ae3c-8f16736f1535.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7083/live/abac0e30-edfb-11f1-b3d6-d50fde2e5559.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
