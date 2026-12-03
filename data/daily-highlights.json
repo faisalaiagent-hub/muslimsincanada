@@ -1152,6 +1152,34 @@
           "published": "2026-12-01T21:44:29.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-03T03:55:31.815Z",
+      "items": [
+        {
+          "id": "b600787bb949",
+          "kind": "news",
+          "title": "Muslim body condemns systematic destruction of Islamic heritage in India",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/muslim-body-condemns-systematic-destruction-of-islamic-heritage-in-india/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-roman-saienko-1867764487-28616631.jpg",
+          "published": "2026-12-02T20:34:10.000Z"
+        },
+        {
+          "id": "b684083f7c67",
+          "kind": "talk",
+          "title": "When there is fear of harm from rain",
+          "summary": "Make time for a recent conversation from Dr. Haifaa Younis. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=kk9BixlncxM",
+          "sourceId": "haifaa",
+          "source": "Dr. Haifaa Younis",
+          "image": "https://i.ytimg.com/vi/kk9BixlncxM/hqdefault.jpg",
+          "published": "2026-12-02T17:59:45.000Z"
+        }
+      ]
     }
   ]
 }
