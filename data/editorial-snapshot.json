@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-03T03:55:29.100Z",
+      "checkedAt": "2026-12-03T07:51:46.006Z",
       "items": [
         {
           "id": "3Xkh-DrKUMw",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-03T03:55:29.176Z",
+      "checkedAt": "2026-12-03T07:51:46.023Z",
       "items": [
         {
           "id": "F8deNa_R6X8",
@@ -145,8 +145,43 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-03T03:55:31.062Z",
+      "checkedAt": "2026-12-03T07:51:47.266Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-army-detains-9-palestinians-raids-mosque-in-occupied-west-bank/",
+          "title": "Israeli army detains 9 Palestinians, raids mosque in occupied West Bank",
+          "published": "2026-12-03T07:51:23.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-army-detains-9-palestinians-raids-mosque-in-occupied-west-bank/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261201-43234054-43234046-ISRAELI_ARMY_CONDUCTS_RAID_IN_JALAZONE_REFUGEE_CAMP_IN_WEST_BANK.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/gaza-rescuers-unable-to-respond-to-over-80-of-calls-for-help-as-storm-floods-tents/",
+          "title": "Gaza rescuers unable to respond to over 80% of calls for help as storm floods tents",
+          "published": "2026-12-03T07:47:06.000Z",
+          "url": "https://www.muslimnetwork.tv/gaza-rescuers-unable-to-respond-to-over-80-of-calls-for-help-as-storm-floods-tents/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261202-43246124-43246107-HEAVY_RAIN_IN_GAZA_STRIP_FLOODS_TENT_CAMPS.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/fort-hood-shooter-nidal-hasan-to-be-executed-by-firing-squad-on-saturday/",
+          "title": "Nidal Hasan to be executed by firing squad on Saturday",
+          "published": "2026-12-03T07:36:33.000Z",
+          "url": "https://www.muslimnetwork.tv/fort-hood-shooter-nidal-hasan-to-be-executed-by-firing-squad-on-saturday/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_d0a945ab4765570d8862549214a3a9bb.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/saudi-led-coalition-says-debris-from-intercepted-houthi-cruise-missile-fell-on-riyadh-office-tower/",
+          "title": "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower",
+          "published": "2026-12-03T06:32:28.000Z",
+          "url": "https://www.muslimnetwork.tv/saudi-led-coalition-says-debris-from-intercepted-houthi-cruise-missile-fell-on-riyadh-office-tower/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_0abfc05101b3de3ec67e89f1ac07f4bc.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-asks-allies-about-possible-replacements-for-hegseth-report/",
+          "title": "Trump asks allies about possible replacements for Hegseth",
+          "published": "2026-12-03T06:28:40.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-asks-allies-about-possible-replacements-for-hegseth-report/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260922-42540837-42540830-US_PRESIDENT_TRUMP_ATTENDS_UNITED_NATIONS_GENERAL_ASSEMBLY_IN_NEW_YORK.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/muslim-body-condemns-systematic-destruction-of-islamic-heritage-in-india/",
           "title": "Muslim body condemns systematic destruction of Islamic heritage in India",
@@ -158,65 +193,30 @@
           "id": "https://www.muslimnetwork.tv/muslim-family-accuses-indian-officials-of-torching-home-during-eviction/",
           "title": "Muslim family accuses Indian officials of torching home during eviction",
           "published": "2026-12-02T20:31:51.000Z",
-          "url": "https://www.muslimnetwork.tv/muslim-family-accuses-indian-officials-of-torching-home-during-eviction/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-sejio402-29301888.jpg"
+          "url": "https://www.muslimnetwork.tv/muslim-family-accuses-indian-officials-of-torching-home-during-eviction/"
         },
         {
           "id": "https://www.muslimnetwork.tv/india-gas-disaster-survivors-oppose-hindu-themed-memorial-over-contamination/",
           "title": "India gas disaster survivors oppose Hindu-themed memorial over contamination",
           "published": "2026-12-02T20:30:02.000Z",
-          "url": "https://www.muslimnetwork.tv/india-gas-disaster-survivors-oppose-hindu-themed-memorial-over-contamination/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-dropshado-7563984.jpg"
+          "url": "https://www.muslimnetwork.tv/india-gas-disaster-survivors-oppose-hindu-themed-memorial-over-contamination/"
         },
         {
           "id": "https://www.muslimnetwork.tv/displaced-rohingya-vegetable-vendors-attacked-and-robbed-in-burma/",
           "title": "Displaced Rohingya vegetable vendors attacked and robbed in Burma",
           "published": "2026-12-02T20:27:18.000Z",
-          "url": "https://www.muslimnetwork.tv/displaced-rohingya-vegetable-vendors-attacked-and-robbed-in-burma/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2023/06/AFP-TV_20170923_WAR_PAK_RohingyaRefugee_VID1082240_EN_en.jpg"
+          "url": "https://www.muslimnetwork.tv/displaced-rohingya-vegetable-vendors-attacked-and-robbed-in-burma/"
         },
         {
           "id": "https://www.muslimnetwork.tv/malaysias-nuclear-research-reactor-blueprint-due-in-2029/",
           "title": "Malaysia’s nuclear research reactor blueprint due in 2029",
           "published": "2026-12-02T08:49:08.000Z",
-          "url": "https://www.muslimnetwork.tv/malaysias-nuclear-research-reactor-blueprint-due-in-2029/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-2mephoto-34285434.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/canberra-muslim-youth-earns-prestigious-duke-of-edinburgh-gold-award/",
-          "title": "Canberra Muslim youth earns prestigious Duke of Edinburgh Gold Award",
-          "published": "2026-12-02T08:47:17.000Z",
-          "url": "https://www.muslimnetwork.tv/canberra-muslim-youth-earns-prestigious-duke-of-edinburgh-gold-award/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/DofE-Badge-and-Brooch-Gold-Award-Presentations-e1770892304155.png"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/mamdani-hochul-sharpton-rally-in-harlem-against-hunger/",
-          "title": "Mamdani, Hochul, Sharpton rally in Harlem against hunger",
-          "published": "2026-12-02T08:45:00.000Z",
-          "url": "https://www.muslimnetwork.tv/mamdani-hochul-sharpton-rally-in-harlem-against-hunger/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/canadian-muslim-groups-demand-repeal-of-quebecs-bill-21/",
-          "title": "Canadian Muslim groups demand repeal of Quebec’s Bill 21",
-          "published": "2026-12-02T08:43:43.000Z",
-          "url": "https://www.muslimnetwork.tv/canadian-muslim-groups-demand-repeal-of-quebecs-bill-21/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/judge-halts-fort-hood-shooters-scheduled-execution/",
-          "title": "Judge halts Fort Hood shooter’s scheduled execution",
-          "published": "2026-12-02T08:42:47.000Z",
-          "url": "https://www.muslimnetwork.tv/judge-halts-fort-hood-shooters-scheduled-execution/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/el-sayed-talks-working-class-health-care-with-jd-vance/",
-          "title": "El-Sayed talks working-class health care with JD Vance",
-          "published": "2026-12-02T08:40:22.000Z",
-          "url": "https://www.muslimnetwork.tv/el-sayed-talks-working-class-health-care-with-jd-vance/"
+          "url": "https://www.muslimnetwork.tv/malaysias-nuclear-research-reactor-blueprint-due-in-2029/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-03T03:55:31.414Z",
+      "checkedAt": "2026-12-03T07:51:47.653Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/02/indias-sir-and-the-subversion-of-democracy/",
@@ -291,7 +291,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-03T03:55:29.008Z",
+      "checkedAt": "2026-12-03T07:51:45.865Z",
       "items": [
         {
           "id": "s3-TSQrdxVI",
@@ -401,7 +401,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-03T03:55:29.256Z",
+      "checkedAt": "2026-12-03T07:51:46.169Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -511,7 +511,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-03T03:55:29.355Z",
+      "checkedAt": "2026-12-03T07:51:46.267Z",
       "items": [
         {
           "id": "kk9BixlncxM",
@@ -621,8 +621,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-03T03:55:29.425Z",
+      "checkedAt": "2026-12-03T07:51:46.278Z",
       "items": [
+        {
+          "id": "5w_tDX3if-U",
+          "title": "The Qur’ān says this over 45 times. Aren’t you going to follow it?",
+          "published": "2026-12-03T07:46:08.000Z",
+          "url": "https://www.youtube.com/watch?v=5w_tDX3if-U",
+          "image": "https://i.ytimg.com/vi/5w_tDX3if-U/hqdefault.jpg"
+        },
         {
           "id": "Q4CIfzg0NJM",
           "title": "Your neighbors may never read the Qur'ān. But they are reading you.",
@@ -720,19 +727,19 @@
           "published": "2026-11-15T09:26:36.000Z",
           "url": "https://www.youtube.com/watch?v=0n5exsbgVNg",
           "image": "https://i.ytimg.com/vi/0n5exsbgVNg/hqdefault.jpg"
-        },
-        {
-          "id": "NkrYHjA6Gds",
-          "title": "Do Not Get Distracted O Muslims...",
-          "published": "2026-11-14T17:30:27.000Z",
-          "url": "https://www.youtube.com/watch?v=NkrYHjA6Gds",
-          "image": "https://i.ytimg.com/vi/NkrYHjA6Gds/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-03T03:55:31.113Z",
+      "checkedAt": "2026-12-03T07:51:47.355Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/larry-campbell-downtown-eastside-contract-cancelled-9.7445871",
+          "title": "New B.C. government cancels former senator's contract as Downtown Eastside adviser",
+          "published": "2026-12-03T01:57:17.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/larry-campbell-downtown-eastside-contract-cancelled-9.7445871",
+          "image": "https://i.cbc.ca/ais/28144163-95ca-4a5f-b8f9-09bcf9c27351,1796260564183/full/max/0/default.jpg?im=Crop%2Crect%3D%28733%2C1647%2C6925%2C3895%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/toronto/toronto-reservist-caf-charged-crypto-9.7445878",
           "title": "Army reservist charged in crypto exec abduction, stolen ammo case now accused of fraud",
@@ -830,25 +837,60 @@
           "published": "2026-12-02T12:00:00.000Z",
           "url": "https://www.cbc.ca/player/play/9.7443673",
           "image": "https://i.cbc.ca/ais/db920e00-4c2d-4d0f-9c47-7e083226aeae,1796157236251/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/whale-cove-new-grocery-store-two-years-after-previous-store-burned-down-9.7444098",
-          "title": "Whale Cove, Nunavut, welcomes new grocery store 2 years after the last one burned down",
-          "published": "2026-12-02T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/whale-cove-new-grocery-store-two-years-after-previous-store-burned-down-9.7444098",
-          "image": "https://i.cbc.ca/ais/373d6bf3-c5e9-48ca-aec9-55f9b61979e5,1796169031323/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C1080%2C607%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-03T03:55:31.705Z",
+      "checkedAt": "2026-12-03T07:51:47.825Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "published": "2026-12-03T07:16:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o",
+          "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+          "published": "2026-12-03T07:15:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "published": "2026-12-03T06:21:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cj752xn29g41o",
+          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+          "published": "2026-12-03T05:11:47.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf09/live/6ada4450-eed5-11f1-a64f-31cf57881c52.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "published": "2026-12-03T04:17:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
           "title": "Trump condemns decision to strip John Wayne's name from California airport",
           "published": "2026-12-03T03:46:06.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
+          "title": "Afghans face deportation from US despite fears for their safety",
+          "published": "2026-12-03T03:32:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/305c/live/1c767bd0-ee99-11f1-84ef-d165e8353ef2.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo",
@@ -905,48 +947,6 @@
           "published": "2026-12-02T16:11:27.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64d1/live/b3d49d50-ee61-11f1-b48a-a788ca38e8ae.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
-          "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-          "published": "2026-12-02T14:53:53.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo",
-          "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-          "published": "2026-12-02T13:50:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
-          "title": "Where will Warren Buffett's billions go?",
-          "published": "2026-12-02T13:11:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o",
-          "title": "Why a campaign for children to pray at dawn is dividing Algeria",
-          "published": "2026-12-02T12:19:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ebb/live/c15d7080-ee40-11f1-95b3-bff07e36c896.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
-          "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-          "published": "2026-12-02T11:26:40.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o",
-          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-          "published": "2026-12-02T11:20:30.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/6be5a010-e1bf-11f1-99a1-253766e7ad8b.jpg"
         }
       ]
     }

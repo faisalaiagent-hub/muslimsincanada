@@ -1180,6 +1180,33 @@
           "published": "2026-12-02T17:59:45.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-03T07:51:47.974Z",
+      "items": [
+        {
+          "id": "34d66c23b9b3",
+          "kind": "talk",
+          "title": "Healing the bonds of family",
+          "summary": "Make time for a recent conversation from Yasmin Mogahed. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=2ODO42GnrI4",
+          "sourceId": "yasmin",
+          "source": "Yasmin Mogahed",
+          "image": "https://i.ytimg.com/vi/2ODO42GnrI4/hqdefault.jpg",
+          "published": "2026-11-28T02:56:54.000Z"
+        },
+        {
+          "id": "d7a78241ae09",
+          "kind": "guide",
+          "title": "A helping hand for families",
+          "summary": "Explore family and community support resources, with links to the organizations that provide them.",
+          "url": "/resources?category=Family%20%26%20support",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/community-friends.jpg"
+        }
+      ]
     }
   ]
 }
