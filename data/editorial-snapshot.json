@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-04T05:18:18.051Z",
+      "checkedAt": "2026-12-04T08:03:40.661Z",
       "items": [
         {
           "id": "3Xkh-DrKUMw",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-04T05:18:18.478Z",
+      "checkedAt": "2026-12-04T08:03:40.757Z",
       "items": [
         {
           "id": "F8deNa_R6X8",
@@ -145,8 +145,49 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-04T05:18:27.888Z",
+      "checkedAt": "2026-12-04T08:03:41.570Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/house-democrats-form-task-force-to-investigate-alleged-corruption-in-trump-administration/",
+          "title": "House Democrats form task force to investigate alleged corruption in Trump administration",
+          "published": "2026-12-04T07:07:57.000Z",
+          "url": "https://www.muslimnetwork.tv/house-democrats-form-task-force-to-investigate-alleged-corruption-in-trump-administration/"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/far-right-french-presidential-candidate-le-pen-to-revoke-recognition-of-palestine-if-elected/",
+          "title": "Far-right French presidential candidate Le Pen to revoke recognition of Palestine if elected",
+          "published": "2026-12-04T06:30:17.000Z",
+          "url": "https://www.muslimnetwork.tv/far-right-french-presidential-candidate-le-pen-to-revoke-recognition-of-palestine-if-elected/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-11.29.20-AM.jpeg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/nearly-60-of-gaza-displacement-sites-lack-dedicated-humanitarian-support-un-agency/",
+          "title": "Nearly 60% of Gaza displacement sites lack dedicated humanitarian support: UN agency",
+          "published": "2026-12-04T06:16:07.000Z",
+          "url": "https://www.muslimnetwork.tv/nearly-60-of-gaza-displacement-sites-lack-dedicated-humanitarian-support-un-agency/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261202-43246124-43246083-HEAVY_RAIN_IN_GAZA_STRIP_FLOODS_TENT_CAMPS.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-houthi-cruise-missile-over-riyadh-vows-firm-response/",
+          "title": "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response",
+          "published": "2026-12-04T06:12:14.000Z",
+          "url": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-houthi-cruise-missile-over-riyadh-vows-firm-response/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_0abfc05101b3de3ec67e89f1ac07f4bc.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/palestine-tribunal-says-canada-continues-to-be-complicit-in-israels-violations-of-international-law-in-gaza/",
+          "title": "Palestine tribunal says Canada ‘continues to be’ complicit in Israel’s violations of international law in Gaza",
+          "published": "2026-12-04T05:53:35.000Z",
+          "url": "https://www.muslimnetwork.tv/palestine-tribunal-says-canada-continues-to-be-complicit-in-israels-violations-of-international-law-in-gaza/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_d0a945ab4765570d8862549214a3a9bb.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/saudi-arabia-activates-early-warning-system-in-as-sulayyil-governorate/",
+          "title": "Saudi Arabia activates early warning system in As Sulayyil governorate",
+          "published": "2026-12-04T05:47:32.000Z",
+          "url": "https://www.muslimnetwork.tv/saudi-arabia-activates-early-warning-system-in-as-sulayyil-governorate/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_b5e4e0a13a49e89b3afc0b340766b353.webp"
+        },
         {
           "id": "https://www.muslimnetwork.tv/84-arrested-at-pro-palestinian-conference-in-toronto-sparking-civil-liberties-concerns/",
           "title": "84 Arrested at Pro-Palestinian Conference in Toronto, Sparking Civil Liberties Concerns",
@@ -163,55 +204,18 @@
           "id": "https://www.muslimnetwork.tv/fbi-names-raw-linked-indian-official-in-pannun-murder-plot/",
           "title": "FBI names RAW-linked Indian official in Pannun murder plot",
           "published": "2026-12-03T10:59:44.000Z",
-          "url": "https://www.muslimnetwork.tv/fbi-names-raw-linked-indian-official-in-pannun-murder-plot/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-3.59.12-PM.png"
+          "url": "https://www.muslimnetwork.tv/fbi-names-raw-linked-indian-official-in-pannun-murder-plot/"
         },
         {
           "id": "https://www.muslimnetwork.tv/unesco-recognizes-omans-traditional-razha-art-as-cultural-heritage/",
           "title": "UNESCO recognizes Oman’s traditional Razha art as cultural heritage",
           "published": "2026-12-03T08:22:04.000Z",
           "url": "https://www.muslimnetwork.tv/unesco-recognizes-omans-traditional-razha-art-as-cultural-heritage/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/somalia-and-algeria-agree-to-strengthen-bilateral-cooperation/",
-          "title": "Somalia and Algeria agree to strengthen bilateral cooperation",
-          "published": "2026-12-03T08:17:47.000Z",
-          "url": "https://www.muslimnetwork.tv/somalia-and-algeria-agree-to-strengthen-bilateral-cooperation/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/pope-condemns-israeli-settler-attacks-on-palestinian-churches/",
-          "title": "Pope condemns Israeli settler attacks on Palestinian churches",
-          "published": "2026-12-03T08:16:19.000Z",
-          "url": "https://www.muslimnetwork.tv/pope-condemns-israeli-settler-attacks-on-palestinian-churches/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/egyptian-comedian-tops-arab-creators-in-youtube-rankings/",
-          "title": "Egyptian comedian tops Arab creators in YouTube rankings",
-          "published": "2026-12-03T08:14:56.000Z",
-          "url": "https://www.muslimnetwork.tv/egyptian-comedian-tops-arab-creators-in-youtube-rankings/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israeli-settler-violence-targets-journalists-across-occupied-west-bank/",
-          "title": "Israeli settler violence targets journalists across occupied West Bank",
-          "published": "2026-12-03T08:13:11.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-settler-violence-targets-journalists-across-occupied-west-bank/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/nepal-declares-nearly-4000-people-missing-since-august-floods-dead/",
-          "title": "Nepal declares nearly 4,000 people missing since August floods dead",
-          "published": "2026-12-03T07:56:31.000Z",
-          "url": "https://www.muslimnetwork.tv/nepal-declares-nearly-4000-people-missing-since-august-floods-dead/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israeli-army-detains-9-palestinians-raids-mosque-in-occupied-west-bank/",
-          "title": "Israeli army detains 9 Palestinians, raids mosque in occupied West Bank",
-          "published": "2026-12-03T07:51:23.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-army-detains-9-palestinians-raids-mosque-in-occupied-west-bank/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-04T05:18:29.857Z",
+      "checkedAt": "2026-12-04T08:03:41.900Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/02/indias-sir-and-the-subversion-of-democracy/",
@@ -286,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-04T05:18:17.842Z",
+      "checkedAt": "2026-12-04T08:03:40.586Z",
       "items": [
         {
           "id": "D-HRUFtqglg",
@@ -396,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-04T05:18:18.622Z",
+      "checkedAt": "2026-12-04T08:03:40.874Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -506,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-04T05:18:19.008Z",
+      "checkedAt": "2026-12-04T08:03:40.963Z",
       "items": [
         {
           "id": "LsKNTYeCUSE",
@@ -616,7 +620,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-04T05:18:19.305Z",
+      "checkedAt": "2026-12-04T08:03:40.972Z",
       "items": [
         {
           "id": "5w_tDX3if-U",
@@ -726,7 +730,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-04T05:18:28.007Z",
+      "checkedAt": "2026-12-04T08:03:41.635Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/prince-edward-island/pei-family-harassment-harassment-education-9.7447455",
@@ -836,8 +840,22 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-04T05:18:30.057Z",
+      "checkedAt": "2026-12-04T08:03:41.956Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "published": "2026-12-04T07:16:32.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "published": "2026-12-04T07:12:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
           "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
@@ -858,13 +876,6 @@
           "published": "2026-12-04T04:22:31.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-          "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
-          "published": "2026-12-04T03:39:36.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
@@ -893,13 +904,6 @@
           "published": "2026-12-03T23:15:32.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53d1/live/9dc70c60-ea5a-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "published": "2026-12-03T23:02:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o",
