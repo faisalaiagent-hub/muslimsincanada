@@ -1207,6 +1207,33 @@
           "image": "/media/community-friends.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T05:18:30.138Z",
+      "items": [
+        {
+          "id": "b484354a1234",
+          "kind": "talk",
+          "title": "The Pleasure Trap: How To Rewire Our Understanding of Happiness",
+          "summary": "Make time for a recent conversation from Yasmin Mogahed. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=dE35fHmAlPw",
+          "sourceId": "yasmin",
+          "source": "Yasmin Mogahed",
+          "image": "https://i.ytimg.com/vi/dE35fHmAlPw/hqdefault.jpg",
+          "published": "2026-11-26T07:00:23.000Z"
+        },
+        {
+          "id": "3c3abaceb2df",
+          "kind": "news",
+          "title": "84 Arrested at Pro-Palestinian Conference in Toronto, Sparking Civil Liberties Concerns",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/84-arrested-at-pro-palestinian-conference-in-toronto-sparking-civil-liberties-concerns/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "published": "2026-12-03T23:07:41.000Z"
+        }
+      ]
     }
   ]
 }
