@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-05T08:04:07.480Z",
+      "checkedAt": "2026-12-05T13:26:42.535Z",
       "items": [
         {
           "id": "3Xkh-DrKUMw",
@@ -112,11 +112,11 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-05T08:04:07.495Z",
+      "checkedAt": "2026-12-05T13:26:42.616Z",
       "items": [
         {
           "id": "MZxJ6RDRYTs",
-          "title": "When Big AI Borrows Shaytan’s Promises | NEW Khutbah by Dr. Omar Suleiman",
+          "title": "They Sell You Jannah On Earth | NEW Khutbah by Dr. Omar Suleiman",
           "published": "2026-12-04T20:00:09.000Z",
           "url": "https://www.youtube.com/watch?v=MZxJ6RDRYTs",
           "image": "https://i.ytimg.com/vi/MZxJ6RDRYTs/hqdefault.jpg"
@@ -145,8 +145,29 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-05T08:04:11.487Z",
+      "checkedAt": "2026-12-05T13:26:44.258Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/indias-assam-panel-proposes-shoot-at-sight-orders-amid-anti-muslim-crackdown/",
+          "title": "India’s Assam panel proposes shoot-at-sight orders amid anti-Muslim crackdown",
+          "published": "2026-12-05T11:55:38.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-assam-panel-proposes-shoot-at-sight-orders-amid-anti-muslim-crackdown/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-baskheecho-13282263.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/indias-muslim-gang-rape-survivor-fights-release-of-convicts/",
+          "title": "India’s Muslim gang rape survivor fights release of convicts",
+          "published": "2026-12-05T11:52:10.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-muslim-gang-rape-survivor-fights-release-of-convicts/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-nahmadofficial-11359318.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/indias-electoral-redistricting-sparks-fears-of-anti-muslim-gerrymandering/",
+          "title": "India’s electoral redistricting sparks fears of anti-Muslim gerrymandering",
+          "published": "2026-12-05T11:50:24.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-electoral-redistricting-sparks-fears-of-anti-muslim-gerrymandering/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/04/india-modi-muslims-hindus.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/militants-take-hostages-including-foreigners-at-major-pakistan-copper-gold-mine/",
           "title": "Militants take hostages, including foreigners, at major Pakistan copper-gold mine",
@@ -172,51 +193,30 @@
           "id": "https://www.muslimnetwork.tv/bangladesh-detects-first-suspected-mpox-case-in-returning-traveler/",
           "title": "Bangladesh detects first suspected mpox case in returning traveler",
           "published": "2026-12-04T21:49:53.000Z",
-          "url": "https://www.muslimnetwork.tv/bangladesh-detects-first-suspected-mpox-case-in-returning-traveler/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-turek3024-8917810.jpg"
+          "url": "https://www.muslimnetwork.tv/bangladesh-detects-first-suspected-mpox-case-in-returning-traveler/"
         },
         {
           "id": "https://www.muslimnetwork.tv/indias-home-minister-uses-anti-muslim-slur-inside-parliament/",
           "title": "India’s home minister uses anti-Muslim slur inside Parliament",
           "published": "2026-12-04T21:46:39.000Z",
-          "url": "https://www.muslimnetwork.tv/indias-home-minister-uses-anti-muslim-slur-inside-parliament/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.46.13-AM.png"
+          "url": "https://www.muslimnetwork.tv/indias-home-minister-uses-anti-muslim-slur-inside-parliament/"
         },
         {
           "id": "https://www.muslimnetwork.tv/iraq-records-first-oil-discovery-in-najaf-province/",
           "title": "Iraq records first oil discovery in Najaf province",
           "published": "2026-12-04T21:42:31.000Z",
-          "url": "https://www.muslimnetwork.tv/iraq-records-first-oil-discovery-in-najaf-province/",
-          "image": "https://www.muslimnetwork.tv/wp-content/themes/mntv/assets/images/default.png"
+          "url": "https://www.muslimnetwork.tv/iraq-records-first-oil-discovery-in-najaf-province/"
         },
         {
           "id": "https://www.muslimnetwork.tv/israeli-strikes-kill-six-people-in-southern-syria/",
           "title": "Israeli strikes kill six people in southern Syria",
           "published": "2026-12-04T21:39:43.000Z",
           "url": "https://www.muslimnetwork.tv/israeli-strikes-kill-six-people-in-southern-syria/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/syria-and-italy-establish-joint-committee-to-strengthen-bilateral-ties/",
-          "title": "Syria and Italy establish joint committee to strengthen bilateral ties",
-          "published": "2026-12-04T21:38:52.000Z",
-          "url": "https://www.muslimnetwork.tv/syria-and-italy-establish-joint-committee-to-strengthen-bilateral-ties/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/unesco-listing-of-algerian-zellige-revives-morocco-dispute/",
-          "title": "UNESCO listing of Algerian zellige revives Morocco dispute",
-          "published": "2026-12-04T21:37:44.000Z",
-          "url": "https://www.muslimnetwork.tv/unesco-listing-of-algerian-zellige-revives-morocco-dispute/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/morocco-expands-defense-cooperation-with-three-israeli-companies/",
-          "title": "Morocco expands defense cooperation with three Israeli companies",
-          "published": "2026-12-04T21:35:38.000Z",
-          "url": "https://www.muslimnetwork.tv/morocco-expands-defense-cooperation-with-three-israeli-companies/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-05T08:04:12.361Z",
+      "checkedAt": "2026-12-05T13:26:44.642Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -290,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-05T08:04:07.167Z",
+      "checkedAt": "2026-12-05T13:26:42.518Z",
       "items": [
         {
           "id": "f3EF-wMscrg",
@@ -400,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-05T08:04:07.658Z",
+      "checkedAt": "2026-12-05T13:26:42.694Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -510,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-05T08:04:08.048Z",
+      "checkedAt": "2026-12-05T13:26:42.707Z",
       "items": [
         {
           "id": "JllIErQP_Aw",
@@ -620,8 +620,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-05T08:04:08.173Z",
+      "checkedAt": "2026-12-05T13:26:42.804Z",
       "items": [
+        {
+          "id": "7eG9BQHYSXY",
+          "title": "Texas picked the verdict, then hunted for a crime. This should alarm every American, Muslim or not.",
+          "published": "2026-12-05T09:36:14.000Z",
+          "url": "https://www.youtube.com/watch?v=7eG9BQHYSXY",
+          "image": "https://i.ytimg.com/vi/7eG9BQHYSXY/hqdefault.jpg"
+        },
         {
           "id": "5w_tDX3if-U",
           "title": "The Qur’ān says this over 45 times. Aren’t you going to follow it?",
@@ -719,18 +726,11 @@
           "published": "2026-11-15T17:30:06.000Z",
           "url": "https://www.youtube.com/watch?v=bPA-NdiGTSM",
           "image": "https://i.ytimg.com/vi/bPA-NdiGTSM/hqdefault.jpg"
-        },
-        {
-          "id": "0n5exsbgVNg",
-          "title": "Majority opinion is not evidence. Ask for proof, not popularity.",
-          "published": "2026-11-15T09:26:36.000Z",
-          "url": "https://www.youtube.com/watch?v=0n5exsbgVNg",
-          "image": "https://i.ytimg.com/vi/0n5exsbgVNg/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-05T08:04:11.623Z",
+      "checkedAt": "2026-12-05T13:26:44.363Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/premiers-pledge-to-extend-autism-funding-leaves-other-families-worried-9.7449110",
@@ -840,14 +840,49 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-05T08:04:12.483Z",
+      "checkedAt": "2026-12-05T13:26:44.888Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "published": "2026-12-05T12:28:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+          "published": "2026-12-05T12:07:15.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "published": "2026-12-05T11:46:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
           "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "published": "2026-12-05T06:57:02.000Z",
+          "published": "2026-12-05T10:59:40.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "published": "2026-12-05T10:04:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "published": "2026-12-05T08:54:40.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
@@ -864,18 +899,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
-          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-          "published": "2026-12-05T05:25:10.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "published": "2026-12-05T03:57:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
+          "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+          "published": "2026-12-05T06:02:51.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
@@ -906,13 +934,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "published": "2026-12-05T02:00:24.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
           "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
           "published": "2026-12-05T01:42:21.000Z",
@@ -925,27 +946,6 @@
           "published": "2026-12-05T01:32:28.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
-          "title": "Second US judge blocks Trump's plan to build giant arch",
-          "published": "2026-12-05T01:32:05.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
-          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-          "published": "2026-12-05T00:11:33.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro",
-          "title": "Why are Cubans scavenging for goods on a beach?",
-          "published": "2026-12-04T23:00:13.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     }
