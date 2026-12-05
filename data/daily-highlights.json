@@ -1234,6 +1234,33 @@
           "published": "2026-12-03T23:07:41.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T08:04:12.569Z",
+      "items": [
+        {
+          "id": "d8cf435d8815",
+          "kind": "news",
+          "title": "Militants take hostages, including foreigners, at major Pakistan copper-gold mine",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/militants-take-hostages-including-foreigners-at-major-pakistan-copper-gold-mine/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/10/AA-20251015-39422550-39422544-AT_LEAST_12_CIVILIANS_DIED_AFTER_BORDER_CLASHES_BETWEEN_PAKISTAN_AFGHANISTAN.jpg",
+          "published": "2026-12-05T05:36:12.000Z"
+        },
+        {
+          "id": "69a06e9f5c25",
+          "kind": "guide",
+          "title": "Find mosques and halal food near you",
+          "summary": "Use MIC’s area search and optional location to discover nearby places, starting in the GTA.",
+          "url": "/guides/find-mosques-halal-food-near-you",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/prayer-space.jpg"
+        }
+      ]
     }
   ]
 }
