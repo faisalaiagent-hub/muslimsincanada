@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-05T13:26:42.535Z",
+      "checkedAt": "2026-12-05T20:42:47.529Z",
       "items": [
         {
           "id": "3Xkh-DrKUMw",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-05T13:26:42.616Z",
+      "checkedAt": "2026-12-05T20:42:47.637Z",
       "items": [
         {
           "id": "MZxJ6RDRYTs",
@@ -145,7 +145,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-05T13:26:44.258Z",
+      "checkedAt": "2026-12-05T20:42:50.714Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/indias-assam-panel-proposes-shoot-at-sight-orders-amid-anti-muslim-crackdown/",
@@ -216,7 +216,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-05T13:26:44.642Z",
+      "checkedAt": "2026-12-05T20:42:51.097Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -290,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-05T13:26:42.518Z",
+      "checkedAt": "2026-12-05T20:42:47.439Z",
       "items": [
         {
           "id": "f3EF-wMscrg",
@@ -400,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-05T13:26:42.694Z",
+      "checkedAt": "2026-12-05T20:42:47.770Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -510,8 +510,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-05T13:26:42.707Z",
+      "checkedAt": "2026-12-05T20:42:47.856Z",
       "items": [
+        {
+          "id": "zXyCCQbQrfo",
+          "title": "The beauty of study from women to women",
+          "published": "2026-12-05T15:07:15.000Z",
+          "url": "https://www.youtube.com/watch?v=zXyCCQbQrfo",
+          "image": "https://i.ytimg.com/vi/zXyCCQbQrfo/hqdefault.jpg"
+        },
         {
           "id": "JllIErQP_Aw",
           "title": "How many years you spend time to know Allah?",
@@ -609,18 +616,11 @@
           "published": "2026-10-14T23:17:54.000Z",
           "url": "https://www.youtube.com/watch?v=lpnc6CyqC2Y",
           "image": "https://i.ytimg.com/vi/lpnc6CyqC2Y/hqdefault.jpg"
-        },
-        {
-          "id": "CwPKuS2f1uc",
-          "title": "Planning Your Will and Estate | Dr Haifaa Younis & Hani Amra | Jannah Institute",
-          "published": "2026-10-14T22:56:09.000Z",
-          "url": "https://www.youtube.com/watch?v=CwPKuS2f1uc",
-          "image": "https://i.ytimg.com/vi/CwPKuS2f1uc/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-05T13:26:42.804Z",
+      "checkedAt": "2026-12-05T20:42:47.953Z",
       "items": [
         {
           "id": "7eG9BQHYSXY",
@@ -730,8 +730,64 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-05T13:26:44.363Z",
+      "checkedAt": "2026-12-05T20:42:50.804Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
+          "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
+          "published": "2026-12-05T20:01:09.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
+          "image": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873",
+          "title": "Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved",
+          "published": "2026-12-05T13:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873",
+          "image": "https://i.cbc.ca/ais/38c25596-5efe-4b7f-94c2-364b1ba08e79,1796418281353/full/max/0/default.jpg?im=Crop%2Crect%3D%281576%2C700%2C4297%2C2417%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/olympics/winter/short-track-speed-skating/short-track-world-tour-beijing-december-5-9.7448427",
+          "title": "Canadians Sarault, Dandjinou both strike gold at short track World Tour event in Beijing",
+          "published": "2026-12-05T12:24:20.000Z",
+          "url": "https://www.cbc.ca/sports/olympics/winter/short-track-speed-skating/short-track-world-tour-beijing-december-5-9.7448427",
+          "image": "https://i.cbc.ca/ais/675c90f1-597c-4c90-8c52-dab12ace0ebc,1796473345413/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C5294%2C2977%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128",
+          "title": "A year into Alberta limiting transgender athletes, there have been no eligibility challenges",
+          "published": "2026-12-05T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128",
+          "image": "https://i.cbc.ca/ais/f7cf77f0-7288-4cf3-a414-5adecdcf7463,1796326716135/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-dec-6-1917-aid-relief-maritime-communities-boston-9.7439128",
+          "title": "Maritime communities rallied to help after the Halifax Explosion, so why's that forgotten?",
+          "published": "2026-12-05T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-dec-6-1917-aid-relief-maritime-communities-boston-9.7439128",
+          "image": "https://i.cbc.ca/ais/917f385f-97f0-423a-9ac6-e54adb9500eb,1795889928642/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1893%2C1064%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-simeon-ruby-inquiry-report-released-9.7449323",
+          "title": "'History was made because of my son,' says father of Innu boy whose death prompted inquiry",
+          "published": "2026-12-05T09:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-simeon-ruby-inquiry-report-released-9.7449323",
+          "image": "https://i.cbc.ca/ais/1.4149687,1507191937000/full/max/0/default.jpg?im=Crop%2Crect%3D%2826%2C9%2C514%2C289%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883",
+          "title": "He survived the Humboldt Broncos crash. Now, he's helping para athletes thrive",
+          "published": "2026-12-05T09:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883",
+          "image": "https://i.cbc.ca/ais/5a5d46f5-8672-481a-a3bb-3a062dcdfa14,1796402676239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906",
+          "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
+          "published": "2026-12-05T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906",
+          "image": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/premiers-pledge-to-extend-autism-funding-leaves-other-families-worried-9.7449110",
           "title": "B.C. premier’s pledge to extend autism funding leaves other families worried",
@@ -754,6 +810,13 @@
           "image": "https://i.cbc.ca/ais/58d9973e-5463-4be2-9a04-7d273c99a5da,1780598360409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C7008%2C3942%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474",
+          "title": "Trapped whales seem to be 'longing to connect with their family,' researcher says",
+          "published": "2026-12-05T00:32:59.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474",
+          "image": "https://i.cbc.ca/ais/edcf10dd-65c2-449f-b5f3-b4b242105a61,1796424970437/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C1414%2C795%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673",
           "title": "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
           "published": "2026-12-04T23:45:56.000Z",
@@ -768,107 +831,65 @@
           "image": "https://i.cbc.ca/ais/3ff95897-c7ce-410b-8a7e-438a41a0b9ac,1794350499728/full/max/0/default.jpg?im=Crop%2Crect%3D%285%2C0%2C3771%2C2121%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/politics/canada-post-stamps-price-increase-9.7448589",
-          "title": "Canada Post stamp price increasing to $2 on March 22",
-          "published": "2026-12-04T19:16:08.000Z",
-          "url": "https://www.cbc.ca/news/politics/canada-post-stamps-price-increase-9.7448589",
-          "image": "https://i.cbc.ca/ais/746adc5c-e0b3-4009-b46b-7f5285696fcc,1796411630404/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/porter-pilots-strike-vote-9.7448333",
-          "title": "Porter pilots vote in favour of striking if contract talks fail, union says",
-          "published": "2026-12-04T19:07:10.000Z",
-          "url": "https://www.cbc.ca/news/business/porter-pilots-strike-vote-9.7448333",
-          "image": "https://i.cbc.ca/ais/9d3d60a6-0a62-4a52-ade6-58ae03d61f93,1796403933193/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C268%2C5148%2C2895%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/charges-laid-edmonton-assault-motivated-by-hatred-9.7448464",
-          "title": "Edmonton police charge man with aggravated assault motivated by hatred after Black hijabi woman attacked",
-          "published": "2026-12-04T19:01:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/charges-laid-edmonton-assault-motivated-by-hatred-9.7448464",
-          "image": "https://i.cbc.ca/ais/1.4967755,1793917468438/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C298%2C167%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/kristoffer-nippak-sentencing-9.7448511",
-          "title": "Toronto man sentenced to 6.5 years in prison for participation in terrorist group activities",
-          "published": "2026-12-04T18:45:46.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/kristoffer-nippak-sentencing-9.7448511",
-          "image": "https://i.cbc.ca/ais/63fd0c75-dfeb-474c-952b-97b9a06874fa,1788975428932/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/hamilton/matthew-mayich-notice-of-claim-9.7448162",
-          "title": "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse",
-          "published": "2026-12-04T17:11:52.000Z",
-          "url": "https://www.cbc.ca/news/canada/hamilton/matthew-mayich-notice-of-claim-9.7448162",
-          "image": "https://i.cbc.ca/ais/3d6594fc-4b7b-4a9d-95ce-bf93c9abed2a,1790792350581/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C832%2C468%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/ice-castle-parc-jean-drapeau-montreal-9.7447746",
-          "title": "Ice castle in Montreal to use over 30 million litres of city drinking water",
-          "published": "2026-12-04T16:09:39.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/ice-castle-parc-jean-drapeau-montreal-9.7447746",
-          "image": "https://i.cbc.ca/ais/282832ce-c6d0-40a5-a9cc-d908c856bad5,1796398971784/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/trump-venezuela-united-states-jackie-forrest-arc-energy-9.7447209",
-          "title": "Why Trump’s ‘biggest oil deal’ ever with Venezuela is hitting Canada’s bottom line",
-          "published": "2026-12-04T15:47:40.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/trump-venezuela-united-states-jackie-forrest-arc-energy-9.7447209",
-          "image": "https://i.cbc.ca/ais/fdcc4a44-c1bc-4cab-b869-4fee6dc70dea,1796399983435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C499%2C5759%2C3239%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/frozen-pipe-floods-rankin-inlet-school-amid-energy-emergency-caused-by-faulty-generators-9.7447808",
-          "title": "Frozen pipe floods Rankin Inlet school amid energy emergency caused by faulty generators",
-          "published": "2026-12-04T15:09:38.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/frozen-pipe-floods-rankin-inlet-school-amid-energy-emergency-caused-by-faulty-generators-9.7447808",
-          "image": "https://i.cbc.ca/ais/39ce5a08-bbcb-45b7-a590-817fdd93a661,1796318562149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C863%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatoon/multi-vehicle-crash-rcmp-2-dead-7-injured-humboldt-9.7447910",
-          "title": "Multi-vehicle crash kills 2, injures 7 near Humboldt",
-          "published": "2026-12-04T14:59:26.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatoon/multi-vehicle-crash-rcmp-2-dead-7-injured-humboldt-9.7447910",
-          "image": "https://i.cbc.ca/ais/2d657362-9b29-42e3-83a1-de0272b16cb5,1796404645279/full/max/0/default.jpg?im=Crop%2Crect%3D%28255%2C67%2C5335%2C3000%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126",
-          "title": "Innu child services report makes 56 recommendations — calls on N.L., Canadian governments to apologize",
-          "published": "2026-12-04T14:21:59.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126",
-          "image": "https://i.cbc.ca/ais/e12137c3-7026-415a-aaaa-084fabaacaec,1796397634928/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+          "id": "https://www.cbc.ca/news/canada/north/youngest-mla-in-n-w-t-history-sworn-in-9.7448954",
+          "title": "Youngest MLA in N.W.T. history sworn in",
+          "published": "2026-12-04T22:54:24.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/youngest-mla-in-n-w-t-history-sworn-in-9.7448954",
+          "image": "https://i.cbc.ca/ais/d100097e-a4ca-41dd-882e-bac9a3b05198,1796425398304/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C4032%2C2268%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-05T13:26:44.888Z",
+      "checkedAt": "2026-12-05T20:42:51.327Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "published": "2026-12-05T12:28:39.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-          "published": "2026-12-05T12:07:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "published": "2026-12-05T20:41:14.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "published": "2026-12-05T11:46:11.000Z",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "published": "2026-12-05T20:30:55.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "published": "2026-12-05T10:59:40.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+          "title": "Greece tax site temporarily taken offline over cyber-attack",
+          "published": "2026-12-05T20:16:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "published": "2026-12-05T19:04:15.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "published": "2026-12-05T18:55:01.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+          "title": "Trump renames California forest after film star John Wayne",
+          "published": "2026-12-05T16:59:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+          "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+          "published": "2026-12-05T15:55:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
@@ -920,32 +941,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "published": "2026-12-05T02:34:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-          "title": "The biggest revelations of Jensen Huang's week in Washington",
-          "published": "2026-12-05T02:08:26.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
           "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
           "published": "2026-12-05T01:42:21.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a16e/live/14a79910-ee6d-11f1-b90e-97940d1d4fba.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
-          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-          "published": "2026-12-05T01:32:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg"
         }
       ]
     }
