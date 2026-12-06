@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-06T07:50:43.123Z",
+      "checkedAt": "2026-12-06T13:37:28.035Z",
       "items": [
         {
           "id": "3Xkh-DrKUMw",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-06T07:50:43.135Z",
+      "checkedAt": "2026-12-06T13:37:28.474Z",
       "items": [
         {
           "id": "MZxJ6RDRYTs",
@@ -138,7 +138,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-06T07:50:45.928Z",
+      "checkedAt": "2026-12-06T13:37:35.791Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/indias-assam-panel-proposes-shoot-at-sight-orders-amid-anti-muslim-crackdown/",
@@ -209,7 +209,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-06T07:50:54.733Z",
+      "checkedAt": "2026-12-06T13:37:36.578Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -229,7 +229,8 @@
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
           "title": "Storm Brewing: Tim Hortons Data Leak To Israeli Spy Vets’ Firm Exposed",
           "published": "2026-11-25T00:54:32.000Z",
-          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/"
+          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
+          "image": "https://muslimmatters.org/wp-content/uploads/timhortons.jpg"
         },
         {
           "id": "https://muslimmatters.org/2026/11/21/not-so-easy-at-suez-the-lustre-and-limitations-of-an-anticolonial-watershed/",
@@ -282,7 +283,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-06T07:50:42.992Z",
+      "checkedAt": "2026-12-06T13:37:27.898Z",
       "items": [
         {
           "id": "f3EF-wMscrg",
@@ -392,7 +393,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-06T07:50:43.263Z",
+      "checkedAt": "2026-12-06T13:37:28.627Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -502,7 +503,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-06T07:50:43.437Z",
+      "checkedAt": "2026-12-06T13:37:28.959Z",
       "items": [
         {
           "id": "zXyCCQbQrfo",
@@ -612,7 +613,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-06T07:50:43.563Z",
+      "checkedAt": "2026-12-06T13:37:28.973Z",
       "items": [
         {
           "id": "7eG9BQHYSXY",
@@ -722,8 +723,22 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-06T07:50:46.214Z",
+      "checkedAt": "2026-12-06T13:37:35.892Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264",
+          "title": "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
+          "published": "2026-12-06T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264",
+          "image": "https://i.cbc.ca/ais/69a1d2ac-d5fe-44ae-85d6-221788e08fb5,1796429807998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C3600%2C2025%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/player/play/9.7448756",
+          "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
+          "published": "2026-12-06T09:00:00.000Z",
+          "url": "https://www.cbc.ca/player/play/9.7448756",
+          "image": "https://i.cbc.ca/ais/8f313610-0ab1-41c9-bb96-388d63b31661,1796417258555/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764",
           "title": "Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010",
@@ -767,6 +782,13 @@
           "image": "https://i.cbc.ca/ais/efc2a9fd-45ba-4767-bda5-4cce839fee14,1772464521392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/news/canada/toronto/liuna-union-pension-change-early-retirement-members-9.7449635",
+          "title": "Ontario construction workers challenge pension plan changes",
+          "published": "2026-12-05T20:00:07.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/liuna-union-pension-change-early-retirement-members-9.7449635",
+          "image": "https://i.cbc.ca/ais/115a87dd-59a4-4de8-9e89-0cf9c0ebacc7,1796442326798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873",
           "title": "Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved",
           "published": "2026-12-05T13:00:00.000Z",
@@ -807,39 +829,53 @@
           "published": "2026-12-05T09:30:00.000Z",
           "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-simeon-ruby-inquiry-report-released-9.7449323",
           "image": "https://i.cbc.ca/ais/1.4149687,1507191937000/full/max/0/default.jpg?im=Crop%2Crect%3D%2826%2C9%2C514%2C289%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883",
-          "title": "He survived the Humboldt Broncos crash. Now, he's helping para athletes thrive",
-          "published": "2026-12-05T09:30:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883",
-          "image": "https://i.cbc.ca/ais/5a5d46f5-8672-481a-a3bb-3a062dcdfa14,1796402676239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906",
-          "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-          "published": "2026-12-05T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906",
-          "image": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/premiers-pledge-to-extend-autism-funding-leaves-other-families-worried-9.7449110",
-          "title": "B.C. premier’s pledge to extend autism funding leaves other families worried",
-          "published": "2026-12-05T03:15:01.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/premiers-pledge-to-extend-autism-funding-leaves-other-families-worried-9.7449110",
-          "image": "https://i.cbc.ca/ais/1.5069383,1553391235000/full/max/0/default.jpg?im=Crop%2Crect%3D%28249%2C40%2C1671%2C939%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-06T07:50:54.883Z",
+      "checkedAt": "2026-12-06T13:37:36.686Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "published": "2026-12-06T13:24:41.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+          "title": "One year on from Bondi Beach shooting, Australia remembers",
+          "published": "2026-12-06T13:04:25.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef8/live/6c5ff5f0-f172-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-          "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-          "published": "2026-12-06T07:26:23.000Z",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "published": "2026-12-06T12:17:02.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno",
+          "title": "Chicago Med star Marlyne Barrett dies aged 48",
+          "published": "2026-12-06T12:09:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "published": "2026-12-06T10:51:18.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o",
+          "title": "'Cutting contact with my family was devastating, but I found peace'",
+          "published": "2026-12-06T08:58:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
@@ -849,18 +885,25 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "published": "2026-12-06T03:04:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
           "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
           "published": "2026-12-06T02:39:16.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "published": "2026-12-06T01:04:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o",
+          "title": "The Pakistani dramas winning fans in India – despite the divide",
+          "published": "2026-12-05T23:02:49.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/213e/live/a73c4f80-ef91-11f1-8334-f50350eb67fe.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
@@ -896,48 +939,6 @@
           "published": "2026-12-05T19:04:15.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-          "title": "Hezbollah says it is launching political campaign to defend its existence",
-          "published": "2026-12-05T18:55:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
-          "title": "Trump renames California forest after film star John Wayne",
-          "published": "2026-12-05T16:59:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
-          "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-          "published": "2026-12-05T15:55:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "published": "2026-12-05T10:04:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
-          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-          "published": "2026-12-05T08:54:40.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
-          "title": "Meet the face behind a viral AI chatbot",
-          "published": "2026-12-05T06:56:25.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png"
         }
       ]
     }
