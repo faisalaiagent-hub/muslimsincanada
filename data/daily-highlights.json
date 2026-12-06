@@ -1261,6 +1261,33 @@
           "image": "/media/prayer-space.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T07:50:54.972Z",
+      "items": [
+        {
+          "id": "5a7ad270d01b",
+          "kind": "guide",
+          "title": "Give your skills and small business a community home",
+          "summary": "A practical guide to creating a community marketplace offering and what happens after you submit it.",
+          "url": "/guides/share-your-business-on-mic",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/shared-table.jpg"
+        },
+        {
+          "id": "b237601cf564",
+          "kind": "talk",
+          "title": "The Power of Forgiveness: A Quranic Perspective on Kindness",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=EGwlJD5tXgQ",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/EGwlJD5tXgQ/hqdefault.jpg",
+          "published": "2026-11-30T19:44:37.000Z"
+        }
+      ]
     }
   ]
 }

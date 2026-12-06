@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-05T20:42:47.529Z",
+      "checkedAt": "2026-12-06T07:50:43.123Z",
       "items": [
         {
           "id": "3Xkh-DrKUMw",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-05T20:42:47.637Z",
+      "checkedAt": "2026-12-06T07:50:43.135Z",
       "items": [
         {
           "id": "MZxJ6RDRYTs",
@@ -134,18 +134,11 @@
           "published": "2026-12-01T02:24:44.000Z",
           "url": "https://www.youtube.com/watch?v=tQflboJ_AXM",
           "image": "https://i.ytimg.com/vi/tQflboJ_AXM/hqdefault.jpg"
-        },
-        {
-          "id": "xYx5Xz0OT5E",
-          "title": "\"Prophecy\" Doesn't Mean Permission | Dr. Omar Suleiman",
-          "published": "2026-11-29T19:02:54.000Z",
-          "url": "https://www.youtube.com/watch?v=xYx5Xz0OT5E",
-          "image": "https://i.ytimg.com/vi/xYx5Xz0OT5E/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-05T20:42:50.714Z",
+      "checkedAt": "2026-12-06T07:50:45.928Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/indias-assam-panel-proposes-shoot-at-sight-orders-amid-anti-muslim-crackdown/",
@@ -216,7 +209,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-05T20:42:51.097Z",
+      "checkedAt": "2026-12-06T07:50:54.733Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -236,8 +229,7 @@
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
           "title": "Storm Brewing: Tim Hortons Data Leak To Israeli Spy Vets’ Firm Exposed",
           "published": "2026-11-25T00:54:32.000Z",
-          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
-          "image": "https://muslimmatters.org/wp-content/uploads/timhortons.jpg"
+          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/"
         },
         {
           "id": "https://muslimmatters.org/2026/11/21/not-so-easy-at-suez-the-lustre-and-limitations-of-an-anticolonial-watershed/",
@@ -290,7 +282,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-05T20:42:47.439Z",
+      "checkedAt": "2026-12-06T07:50:42.992Z",
       "items": [
         {
           "id": "f3EF-wMscrg",
@@ -400,7 +392,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-05T20:42:47.770Z",
+      "checkedAt": "2026-12-06T07:50:43.263Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -510,7 +502,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-05T20:42:47.856Z",
+      "checkedAt": "2026-12-06T07:50:43.437Z",
       "items": [
         {
           "id": "zXyCCQbQrfo",
@@ -620,7 +612,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-05T20:42:47.953Z",
+      "checkedAt": "2026-12-06T07:50:43.563Z",
       "items": [
         {
           "id": "7eG9BQHYSXY",
@@ -730,8 +722,43 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-05T20:42:50.804Z",
+      "checkedAt": "2026-12-06T07:50:46.214Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764",
+          "title": "Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010",
+          "published": "2026-12-06T01:51:14.000Z",
+          "url": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764",
+          "image": "https://i.cbc.ca/ais/0d27ca9e-87b4-4aaf-bea7-5d9eb0510b73,1796519955131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6771%2C3808%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761",
+          "title": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
+          "published": "2026-12-06T00:04:45.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761",
+          "image": "https://i.cbc.ca/ais/d33b1518-0add-4e2a-b7f1-33493c2041e4,1796513660753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852",
+          "title": "Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc",
+          "published": "2026-12-05T22:57:09.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852",
+          "image": "https://i.cbc.ca/ais/8b6241b3-6845-4b79-918b-6de997e2dc77,1796527721260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C376%2C3872%2C2178%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700",
+          "title": "'It's surreal': B.C. man survives crocodile attack in Mexico",
+          "published": "2026-12-05T22:40:23.000Z",
+          "url": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700",
+          "image": "https://i.cbc.ca/ais/1f53b943-5547-40fc-b773-ea970f475358,1796505498567/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C580%2C1536%2C864%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/search-and-rescue-gear-stolen-from-truck-in-east-vancouver-9.7449709",
+          "title": "$15K worth of search and rescue gear stolen from Vancouver team member’s truck",
+          "published": "2026-12-05T22:03:53.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/search-and-rescue-gear-stolen-from-truck-in-east-vancouver-9.7449709",
+          "image": "https://i.cbc.ca/ais/60ef0b52-ba16-4ed0-a312-0620037c6735,1796506028906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4000%2C2250%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648",
           "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
@@ -759,6 +786,13 @@
           "published": "2026-12-05T11:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128",
           "image": "https://i.cbc.ca/ais/f7cf77f0-7288-4cf3-a414-5adecdcf7463,1796326716135/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/man-building-models-prairies-disappearing-grain-elevators-9.7448611",
+          "title": "He's spent decades building models of the Prairies' disappearing grain elevators",
+          "published": "2026-12-05T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/man-building-models-prairies-disappearing-grain-elevators-9.7448611",
+          "image": "https://i.cbc.ca/ais/ff72fd12-3177-48ac-a9fe-28f440a3e68f,1796417986493/full/max/0/default.jpg?im=Crop%2Crect%3D%283%2C0%2C1199%2C674%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-dec-6-1917-aid-relief-maritime-communities-boston-9.7439128",
@@ -794,67 +828,60 @@
           "published": "2026-12-05T03:15:01.000Z",
           "url": "https://www.cbc.ca/news/canada/british-columbia/premiers-pledge-to-extend-autism-funding-leaves-other-families-worried-9.7449110",
           "image": "https://i.cbc.ca/ais/1.5069383,1553391235000/full/max/0/default.jpg?im=Crop%2Crect%3D%28249%2C40%2C1671%2C939%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/prince-edward-island/pei-travel-program-veterans-affairs-travel-reversal-9.7449086",
-          "title": "P.E.I. veteran left with questions after Veterans Affairs U-turn",
-          "published": "2026-12-05T02:21:19.000Z",
-          "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-travel-program-veterans-affairs-travel-reversal-9.7449086",
-          "image": "https://i.cbc.ca/ais/c474e081-4a7f-40db-947e-d304866ced98,1796421793917/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-man-accidentally-shoots-son-9.7449221",
-          "title": "Alberta man sentenced after accidentally shooting 6-year-old son while hunting",
-          "published": "2026-12-05T00:34:37.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-man-accidentally-shoots-son-9.7449221",
-          "image": "https://i.cbc.ca/ais/58d9973e-5463-4be2-9a04-7d273c99a5da,1780598360409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C7008%2C3942%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474",
-          "title": "Trapped whales seem to be 'longing to connect with their family,' researcher says",
-          "published": "2026-12-05T00:32:59.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474",
-          "image": "https://i.cbc.ca/ais/edcf10dd-65c2-449f-b5f3-b4b242105a61,1796424970437/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C1414%2C795%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673",
-          "title": "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
-          "published": "2026-12-04T23:45:56.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673",
-          "image": "https://i.cbc.ca/ais/1.7117175,1708066516000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C216%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-trial-crown-closing-9.7448757",
-          "title": "'Crypto King' kidnapping was an act of 'debt collection' and not a hoax, Crown says in closing statement",
-          "published": "2026-12-04T23:09:49.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-trial-crown-closing-9.7448757",
-          "image": "https://i.cbc.ca/ais/3ff95897-c7ce-410b-8a7e-438a41a0b9ac,1794350499728/full/max/0/default.jpg?im=Crop%2Crect%3D%285%2C0%2C3771%2C2121%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/youngest-mla-in-n-w-t-history-sworn-in-9.7448954",
-          "title": "Youngest MLA in N.W.T. history sworn in",
-          "published": "2026-12-04T22:54:24.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/youngest-mla-in-n-w-t-history-sworn-in-9.7448954",
-          "image": "https://i.cbc.ca/ais/d100097e-a4ca-41dd-882e-bac9a3b05198,1796425398304/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C4032%2C2268%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-05T20:42:51.327Z",
+      "checkedAt": "2026-12-06T07:50:54.883Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "published": "2026-12-05T20:41:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+          "published": "2026-12-06T07:26:23.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "published": "2026-12-05T20:30:55.000Z",
+          "published": "2026-12-06T03:21:21.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "published": "2026-12-06T03:04:45.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+          "published": "2026-12-06T02:39:16.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "published": "2026-12-05T22:59:01.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "published": "2026-12-05T21:48:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "published": "2026-12-05T20:46:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
@@ -872,7 +899,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
-          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
           "published": "2026-12-05T18:55:01.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
@@ -911,41 +938,6 @@
           "published": "2026-12-05T06:56:25.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
-          "title": "Highway tunnel fire in China kills 26, state media reports",
-          "published": "2026-12-05T06:05:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
-          "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-          "published": "2026-12-05T06:02:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "published": "2026-12-05T03:48:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-          "published": "2026-12-05T03:44:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
-          "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-          "published": "2026-12-05T01:42:21.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a16e/live/14a79910-ee6d-11f1-b90e-97940d1d4fba.jpg"
         }
       ]
     }
