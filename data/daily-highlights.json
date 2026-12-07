@@ -1288,6 +1288,33 @@
           "published": "2026-11-30T19:44:37.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T08:36:51.280Z",
+      "items": [
+        {
+          "id": "afb24c40f978",
+          "kind": "news",
+          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+          "summary": "A recent headline from BBC News · World. Follow the original reporting for the full story and context.",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+          "sourceId": "bbc-world",
+          "source": "BBC News · World",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+          "published": "2026-12-07T08:36:25.000Z"
+        },
+        {
+          "id": "77ef24f11cd7",
+          "kind": "guide",
+          "title": "A little more community in your everyday life",
+          "summary": "Explore MIC’s local discovery, marketplace, community voices, news and practical resources.",
+          "url": "/guides/discover-mic-community-features",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/community-friends.jpg"
+        }
+      ]
     }
   ]
 }
