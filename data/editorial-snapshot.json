@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-07T08:36:48.823Z",
+      "checkedAt": "2026-12-07T15:33:39.267Z",
       "items": [
+        {
+          "id": "qpgt2ONR2Qs",
+          "title": "Lesson 47-  Book of Purification - [Hadith 500-516] -Mishkat al-Masabih -Shaykh Ilyas Patel",
+          "published": "2026-12-07T14:01:59.000Z",
+          "url": "https://www.youtube.com/watch?v=qpgt2ONR2Qs",
+          "image": "https://i.ytimg.com/vi/qpgt2ONR2Qs/hqdefault.jpg"
+        },
         {
           "id": "3Xkh-DrKUMw",
           "title": "47-  Book of Purification - [Hadith 500-516] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,19 +108,19 @@
           "published": "2026-11-18T02:49:32.000Z",
           "url": "https://www.youtube.com/watch?v=BTQPkp1k8Dg",
           "image": "https://i.ytimg.com/vi/BTQPkp1k8Dg/hqdefault.jpg"
-        },
-        {
-          "id": "QnXOPU4cUhY",
-          "title": "718 - Sura al-Furqan - 72 - End - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
-          "published": "2026-11-17T18:41:16.000Z",
-          "url": "https://www.youtube.com/watch?v=QnXOPU4cUhY",
-          "image": "https://i.ytimg.com/vi/QnXOPU4cUhY/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-07T08:36:48.992Z",
+      "checkedAt": "2026-12-07T15:33:39.357Z",
       "items": [
+        {
+          "id": "mpFZNDUE76k",
+          "title": "How To Connect To Every Surah In The Qur’an | Surah As-Sajdah Ep. 1 | Dr. Omar Suleiman",
+          "published": "2026-12-07T15:30:07.000Z",
+          "url": "https://www.youtube.com/watch?v=mpFZNDUE76k",
+          "image": "https://i.ytimg.com/vi/mpFZNDUE76k/hqdefault.jpg"
+        },
         {
           "id": "Q8FVE7hl7hc",
           "title": "The Secret to More Time | Dr. Omar Suleiman",
@@ -152,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-07T08:36:50.529Z",
+      "checkedAt": "2026-12-07T15:33:41.303Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/guardian-to-release-naza-documentary-on-israels-killing-of-gaza-civilians-for-free-worldwide/",
@@ -223,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-07T08:36:51.142Z",
+      "checkedAt": "2026-12-07T15:33:41.693Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -297,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-07T08:36:48.673Z",
+      "checkedAt": "2026-12-07T15:33:39.174Z",
       "items": [
+        {
+          "id": "8kU6JjeAL_U",
+          "title": "Religion: Is It Just About Feeling Safe?",
+          "published": "2026-12-07T14:43:13.000Z",
+          "url": "https://www.youtube.com/watch?v=8kU6JjeAL_U",
+          "image": "https://i.ytimg.com/vi/8kU6JjeAL_U/hqdefault.jpg"
+        },
         {
           "id": "f3EF-wMscrg",
           "title": "Religion vs. Science: Morality",
@@ -396,18 +410,11 @@
           "published": "2026-11-25T15:18:42.000Z",
           "url": "https://www.youtube.com/watch?v=rkolhAPnp8M",
           "image": "https://i.ytimg.com/vi/rkolhAPnp8M/hqdefault.jpg"
-        },
-        {
-          "id": "_4zrjhk88C8",
-          "title": "When a Hadith Feels Unfair: An Islamic Approach",
-          "published": "2026-11-24T15:20:26.000Z",
-          "url": "https://www.youtube.com/watch?v=_4zrjhk88C8",
-          "image": "https://i.ytimg.com/vi/_4zrjhk88C8/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-07T08:36:49.130Z",
+      "checkedAt": "2026-12-07T15:33:39.433Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-07T08:36:49.296Z",
+      "checkedAt": "2026-12-07T15:33:39.518Z",
       "items": [
         {
           "id": "FX0AWk-6W9A",
@@ -627,8 +634,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-07T08:36:49.428Z",
+      "checkedAt": "2026-12-07T15:33:39.724Z",
       "items": [
+        {
+          "id": "3cZkhcmhBWg",
+          "title": "Can the Dead Hear Us? What Islam Says About Barzakh",
+          "published": "2026-12-07T01:25:12.000Z",
+          "url": "https://www.youtube.com/watch?v=3cZkhcmhBWg",
+          "image": "https://i.ytimg.com/vi/3cZkhcmhBWg/hqdefault.jpg"
+        },
         {
           "id": "7eG9BQHYSXY",
           "title": "Texas picked the verdict, then hunted for a crime. This should alarm every American, Muslim or not.",
@@ -726,19 +740,68 @@
           "published": "2026-11-16T08:32:44.000Z",
           "url": "https://www.youtube.com/watch?v=QwBjJiChGV0",
           "image": "https://i.ytimg.com/vi/QwBjJiChGV0/hqdefault.jpg"
-        },
-        {
-          "id": "bPA-NdiGTSM",
-          "title": "When Nothing Makes Sense...",
-          "published": "2026-11-15T17:30:06.000Z",
-          "url": "https://www.youtube.com/watch?v=bPA-NdiGTSM",
-          "image": "https://i.ytimg.com/vi/bPA-NdiGTSM/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-07T08:36:50.629Z",
+      "checkedAt": "2026-12-07T15:33:41.386Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/year-military-reorganization-9.7450680",
+          "title": "Military training exercise at CFB Edmonton has new fighting force defending Latvia",
+          "published": "2026-12-07T14:57:54.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/year-military-reorganization-9.7450680",
+          "image": "https://i.cbc.ca/ais/aeadf54c-2a2e-41a5-98ad-68f59eddbdd4,1796648387714/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/soccer/canada-climbs-to-no-8-in-fifa-women-s-rankings-after-concacaf-title-win-9.7450773",
+          "title": "Canadian women climb to No. 8 in FIFA women's rankings after CONCACAF title win",
+          "published": "2026-12-07T14:26:35.000Z",
+          "url": "https://www.cbc.ca/sports/soccer/canada-climbs-to-no-8-in-fifa-women-s-rankings-after-concacaf-title-win-9.7450773",
+          "image": "https://i.cbc.ca/ais/d7b7df4b-2837-414c-b78c-293fddee262f,1796653095183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4014%2C2257%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/selkirk-bald-eagle-rescue-9.7450188",
+          "title": "Injured bald eagle on the path to recovery after Selkirk roadside rescue",
+          "published": "2026-12-07T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/selkirk-bald-eagle-rescue-9.7450188",
+          "image": "https://i.cbc.ca/ais/ab7cf744-acc6-4653-9e9c-dc2671b63c74,1796657174765/full/max/0/default.jpg?im=Crop%2Crect%3D%28568%2C391%2C2024%2C1138%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethics-exam-in-court-9.7447188",
+          "title": "Student on the hook for $10K after challenging bad grade on ethics exam in court",
+          "published": "2026-12-07T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/student-on-the-hook-for-10k-after-challenging-bad-grade-on-ethics-exam-in-court-9.7447188",
+          "image": "https://i.cbc.ca/ais/1.6668797,1694463377000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C1195%2C672%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/thunder-bay/ontario-jails-overcrowding-concerns-9.7448666",
+          "title": "Architects, planners and designers raise concerns about overcrowding in Ontario jails",
+          "published": "2026-12-07T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/thunder-bay/ontario-jails-overcrowding-concerns-9.7448666",
+          "image": "https://i.cbc.ca/ais/1df6dc8e-4e11-4ee3-8c0d-853ee186b3db,1796414276005/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C447%2C4240%2C2385%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058",
+          "title": "All signs point to Bank of Canada raising interest rates this week",
+          "published": "2026-12-07T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058",
+          "image": "https://i.cbc.ca/ais/c3aa0428-0bc7-44b0-a52d-2447768c4c0a,1796428875052/full/max/0/default.jpg?im=Crop%2Crect%3D%28764%2C579%2C7166%2C4030%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/gopublic/cellphone-contract-details-fees-9.7447190",
+          "title": "Cellphone retailers fail university researchers' secret shopper test — again",
+          "published": "2026-12-07T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/gopublic/cellphone-contract-details-fees-9.7447190",
+          "image": "https://i.cbc.ca/ais/20dcff75-41fa-4460-a675-21bad99eb22a,1796343475688/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C455%2C6941%2C3904%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/byelections-quebec-saskatchewan-ontario-9.7450269",
+          "title": "Voters head to polls Monday for federal byelections in Ontario, Quebec, Saskatchewan",
+          "published": "2026-12-07T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/byelections-quebec-saskatchewan-ontario-9.7450269",
+          "image": "https://i.cbc.ca/ais/671866a7-a4ca-4f35-9c75-b3501d525658,1796584485048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C293%2C5070%2C2851%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540",
           "title": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
@@ -787,172 +850,116 @@
           "published": "2026-12-06T15:39:20.000Z",
           "url": "https://www.cbc.ca/news/canada/north/canada-armed-forces-heading-to-rankin-inlet-9.7450117",
           "image": "https://i.cbc.ca/ais/c5df1707-f524-4ff0-9258-c2b0710c64db,1761240063240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/old-men-home-provincial-british-columbia-9.7447660",
-          "title": "They helped build B.C. over a century ago — but who cared for them when they grew old?",
-          "published": "2026-12-06T15:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/old-men-home-provincial-british-columbia-9.7447660",
-          "image": "https://i.cbc.ca/ais/891f936d-787c-448d-bca1-f7c4aaff08d5,1796407944397/full/max/0/default.jpg?im=Crop%2Crect%3D%2816%2C189%2C1221%2C686%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407",
-          "title": "Surprise marmot colony discovered on Vancouver Island",
-          "published": "2026-12-06T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407",
-          "image": "https://i.cbc.ca/ais/7b995e70-293f-4be7-b9dc-fa41cc45cb3a,1796430159142/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C432%2C4608%2C2592%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302",
-          "title": "More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites",
-          "published": "2026-12-06T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302",
-          "image": "https://i.cbc.ca/ais/9b75d3eb-d644-49ef-87f4-b1bccc79fe43,1775691126641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C941%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/player/play/9.7448756",
-          "title": "She was in the building during the Polytechnique massacre. Now her daughter is a student there",
-          "published": "2026-12-06T09:00:00.000Z",
-          "url": "https://www.cbc.ca/player/play/9.7448756",
-          "image": "https://i.cbc.ca/ais/8f313610-0ab1-41c9-bb96-388d63b31661,1796417258555/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264",
-          "title": "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
-          "published": "2026-12-06T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264",
-          "image": "https://i.cbc.ca/ais/69a1d2ac-d5fe-44ae-85d6-221788e08fb5,1796429807998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C3600%2C2025%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764",
-          "title": "Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010",
-          "published": "2026-12-06T01:51:14.000Z",
-          "url": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764",
-          "image": "https://i.cbc.ca/ais/0d27ca9e-87b4-4aaf-bea7-5d9eb0510b73,1796519955131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6771%2C3808%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761",
-          "title": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
-          "published": "2026-12-06T00:04:45.000Z",
-          "url": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761",
-          "image": "https://i.cbc.ca/ais/d33b1518-0add-4e2a-b7f1-33493c2041e4,1796513660753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852",
-          "title": "Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc",
-          "published": "2026-12-05T22:57:09.000Z",
-          "url": "https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852",
-          "image": "https://i.cbc.ca/ais/8b6241b3-6845-4b79-918b-6de997e2dc77,1796527721260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C376%2C3872%2C2178%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-07T08:36:51.198Z",
+      "checkedAt": "2026-12-07T15:33:41.991Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-          "published": "2026-12-07T08:36:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "published": "2026-12-07T15:21:07.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "published": "2026-12-07T07:41:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7ba/live/7405ab90-f1fb-11f1-b9ff-8defe6d40c34.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "published": "2026-12-07T14:50:45.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
-          "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-          "published": "2026-12-07T07:39:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "published": "2026-12-07T13:43:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
-          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-          "published": "2026-12-07T07:27:16.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crly59jz31y0o",
-          "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-          "published": "2026-12-07T07:11:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
+          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+          "published": "2026-12-07T13:10:26.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
-          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-          "published": "2026-12-07T04:25:00.000Z",
+          "title": "New 23-hour-a-day Wall Street trading kicks off",
+          "published": "2026-12-07T11:56:44.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cq39g790rmngo",
-          "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-          "published": "2026-12-07T01:20:04.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4341/live/171924e0-f208-11f1-99a1-253766e7ad8b.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo",
+          "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+          "published": "2026-12-07T11:52:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/6af66280-f230-11f1-9783-c7064e7ae82a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo",
+          "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+          "published": "2026-12-07T11:52:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/661f/live/aa428600-ab5d-11f0-b0f1-8b73bbc9408d.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo",
+          "title": "What do Australian teenagers think of the social media ban one year on?",
+          "published": "2026-12-07T11:51:28.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe3/live/39db7d00-f205-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "published": "2026-12-07T11:28:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o",
+          "title": "One of last WW2 Navajo Code Talkers dies",
+          "published": "2026-12-07T11:16:10.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+          "published": "2026-12-07T11:11:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/f1f6ef50-f200-11f1-a167-498c6a0dbb76.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
           "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "published": "2026-12-07T00:45:21.000Z",
+          "published": "2026-12-07T10:49:32.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-          "title": "India wants to be a chip powerhouse. What's standing in its way?",
-          "published": "2026-12-07T00:28:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "published": "2026-12-07T10:47:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-          "published": "2026-12-07T00:05:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "published": "2026-12-07T09:27:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
-          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-          "published": "2026-12-06T22:51:59.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db6/live/b28a6dc0-f209-11f1-a094-5fdc692f3e33.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o",
-          "title": "Watch: Destruction as tornadoes hit southern US states",
-          "published": "2026-12-06T21:27:27.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/febd/live/bc624050-f1bb-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
-          "title": "Runner hurt in Colombia crash improving, say team",
-          "published": "2026-12-06T19:42:03.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
-          "title": "Gambian president wins third term in tight election",
-          "published": "2026-12-06T18:53:33.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "published": "2026-12-06T18:02:44.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c57427wxm38go",
+          "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+          "published": "2026-12-07T09:15:47.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98cf/live/73635570-f219-11f1-805c-8fbfca3a3de6.jpg"
         }
       ]
     }
