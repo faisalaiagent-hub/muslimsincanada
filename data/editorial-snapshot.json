@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-08T15:35:44.594Z",
+      "checkedAt": "2026-12-08T18:48:40.345Z",
       "items": [
         {
           "id": "rgs86lMrT9c",
@@ -112,11 +112,11 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-08T15:35:44.686Z",
+      "checkedAt": "2026-12-08T18:48:40.793Z",
       "items": [
         {
           "id": "tD5OrHkoAXc",
-          "title": "Where Should Muslims Be Before the Dajjal? | Signs of the Hour Ep. 29 | Dr. Omar Suleiman",
+          "title": "Where Should Muslims Go Before the Dajjal? | Signs of the Hour Ep. 29 | Dr. Omar Suleiman",
           "published": "2026-12-08T15:00:29.000Z",
           "url": "https://www.youtube.com/watch?v=tD5OrHkoAXc",
           "image": "https://i.ytimg.com/vi/tD5OrHkoAXc/hqdefault.jpg"
@@ -152,8 +152,15 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-08T15:35:46.738Z",
+      "checkedAt": "2026-12-08T18:48:45.309Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/syrians-rebuild-shattered-homes-two-years-after-assad/",
+          "title": "Syrians rebuild shattered homes two years after Assad",
+          "published": "2026-12-08T16:10:06.000Z",
+          "url": "https://www.muslimnetwork.tv/syrians-rebuild-shattered-homes-two-years-after-assad/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_5e9a6167e55f0850ec01c93f770cff78.webp"
+        },
         {
           "id": "https://www.muslimnetwork.tv/israel-kills-two-palestinians-in-renewed-gaza-ceasefire-violation/",
           "title": "Israel kills two Palestinians in renewed Gaza ceasefire violation",
@@ -193,8 +200,7 @@
           "id": "https://www.muslimnetwork.tv/unesco-recognizes-algerias-zellidje-ceramic-as-cultural-heritage/",
           "title": "UNESCO recognizes Algeria’s Zellidje ceramic as cultural heritage",
           "published": "2026-12-08T11:34:35.000Z",
-          "url": "https://www.muslimnetwork.tv/unesco-recognizes-algerias-zellidje-ceramic-as-cultural-heritage/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-bxsra-37764399.jpg"
+          "url": "https://www.muslimnetwork.tv/unesco-recognizes-algerias-zellidje-ceramic-as-cultural-heritage/"
         },
         {
           "id": "https://www.muslimnetwork.tv/algerian-journalist-sentenced-to-prison-over-criticizing-childrens-prayer-initiative/",
@@ -213,17 +219,11 @@
           "title": "Archaeologists uncover ancient pottery in 2,600-year-old Egyptian home",
           "published": "2026-12-08T11:25:55.000Z",
           "url": "https://www.muslimnetwork.tv/archaeologists-uncover-ancient-pottery-in-2600-year-old-egyptian-home/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/palestinians-face-home-demolition-orders-arrests-in-occupied-west-bank/",
-          "title": "Palestinians face home demolition orders, arrests in occupied West Bank",
-          "published": "2026-12-08T05:31:36.000Z",
-          "url": "https://www.muslimnetwork.tv/palestinians-face-home-demolition-orders-arrests-in-occupied-west-bank/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-08T15:35:47.188Z",
+      "checkedAt": "2026-12-08T18:48:46.055Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-08T15:35:44.496Z",
+      "checkedAt": "2026-12-08T18:48:40.003Z",
       "items": [
         {
           "id": "46nWxyz-sAU",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-08T15:35:44.778Z",
+      "checkedAt": "2026-12-08T18:48:40.909Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-08T15:35:44.944Z",
+      "checkedAt": "2026-12-08T18:48:41.164Z",
       "items": [
         {
           "id": "inMl9-nnRH8",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-08T15:35:45.021Z",
+      "checkedAt": "2026-12-08T18:48:41.275Z",
       "items": [
         {
           "id": "3cZkhcmhBWg",
@@ -737,8 +737,43 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-08T15:35:46.886Z",
+      "checkedAt": "2026-12-08T18:48:45.532Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-shooting-chatlogs-9.7452743",
+          "title": "ChatGPT told Tumbler Ridge shooter she was 'red-zone risk' for homicide ahead of shooting",
+          "published": "2026-12-08T17:43:04.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-shooting-chatlogs-9.7452743",
+          "image": "https://i.cbc.ca/ais/0ece7431-0a29-4307-8185-7fa1c65885dc,1796751567824/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C656%2C3000%2C1687%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761",
+          "title": "Bell customers in Ontario, Manitoba hit by service outages",
+          "published": "2026-12-08T17:40:00.000Z",
+          "url": "https://www.cbc.ca/news/business/bell-cell-service-outage-9.7452761",
+          "image": "https://i.cbc.ca/ais/bb4a15db-e67c-432c-ab9b-7d4678806a23,1796754582825/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C341%2C5472%2C3078%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/olympics/winter/curling/canada-olympic-curling-champions-men-anoc-awards-9.7452642",
+          "title": "Canada's curling champions named best male team at Olympic Awards",
+          "published": "2026-12-08T16:55:28.000Z",
+          "url": "https://www.cbc.ca/sports/olympics/winter/curling/canada-olympic-curling-champions-men-anoc-awards-9.7452642",
+          "image": "https://i.cbc.ca/ais/90e1ba7b-8ed5-4909-b067-c56a020f12dd,1796748174724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/esterhazy-shooting-sask-9.7452026",
+          "title": "​Pastor says Sask. town is grieving after child fatally shoots another child",
+          "published": "2026-12-08T15:31:50.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/esterhazy-shooting-sask-9.7452026",
+          "image": "https://i.cbc.ca/ais/4f5f31e3-7e54-498d-afd7-ad2fd4ae8b8d,1796747107439/full/max/0/default.jpg?im=Crop%2Crect%3D%28100%2C820%2C3488%2C1962%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-avalanche-fatal-9.7452350",
+          "title": "Quebec man killed in avalanche on Mount Alberta in Jasper National Park",
+          "published": "2026-12-08T15:18:17.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-avalanche-fatal-9.7452350",
+          "image": "https://i.cbc.ca/ais/1.6273967,1793890681040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/wakeham-churchill-power-9.7452288",
           "title": "N.L. premier directs negotiating team to look into new concerns over Churchill power deal",
@@ -759,6 +794,13 @@
           "published": "2026-12-08T13:10:41.000Z",
           "url": "https://www.cbc.ca/news/canada/ottawa/ridly-dara-greig-ottawa-senators-charge-siblings-9.7451595",
           "image": "https://i.cbc.ca/ais/cbe9ec9a-aeef-44ff-b173-f8123b8ef0cc,1796735364864/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/edmonton-domtar-cancer-redevelopment-9.7451123",
+          "title": "Residents near contaminated land frustrated by continued delays on cancer study results",
+          "published": "2026-12-08T13:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-domtar-cancer-redevelopment-9.7451123",
+          "image": "https://i.cbc.ca/ais/1.7039185,1700847909000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5472%2C3078%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/avian-flu-hits-ranch-west-of-kamloops-9.7451698",
@@ -801,60 +843,60 @@
           "published": "2026-12-08T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/indigenous/bill-c39-first-nations-youth-9.7451287",
           "image": "https://i.cbc.ca/ais/b71e2443-5372-4049-8a1b-a3c9548dcdc7,1796678206545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C165%2C3334%2C1875%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608",
-          "title": "NDP flips Montreal seat, Liberals flip Brantford, Ont., in major upsets",
-          "published": "2026-12-08T01:28:40.000Z",
-          "url": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608",
-          "image": "https://i.cbc.ca/ais/a3583a69-f892-4399-bdb4-98a2777584c9,1796711705268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C816%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/billc-39-senate-committee-9.7451911",
-          "title": "Senators grill ministers on environmental, labour concerns in major projects bill",
-          "published": "2026-12-08T01:02:35.000Z",
-          "url": "https://www.cbc.ca/news/politics/billc-39-senate-committee-9.7451911",
-          "image": "https://i.cbc.ca/ais/9eb07d20-9da5-4b12-9d36-28d6a1e77b8a,1796690077535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C3608%2C2029%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/parks-canada-funding-federal-government-9.7451704",
-          "title": "Federal government to give Parks Canada extra $40M, impact on jobs unknown",
-          "published": "2026-12-08T00:56:03.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/parks-canada-funding-federal-government-9.7451704",
-          "image": "https://i.cbc.ca/ais/301b15a9-15cc-437a-ad1a-9d34232bb1cd,1789160929641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C370%2C5035%2C2832%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/melody-bryant-tumbler-ridge-prison-9.7451889",
-          "title": "Alleged co-conspirator in Tumbler Ridge, B.C., shooting will stay behind bars in U.S., judge rules",
-          "published": "2026-12-08T00:41:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/melody-bryant-tumbler-ridge-prison-9.7451889",
-          "image": "https://i.cbc.ca/ais/33c9c3a6-5329-43ea-b789-d8bf2550ecc4,1795648276364/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C474%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/coroner-inquest-jared-lowndes-9.7451767",
-          "title": "Inquest into death of man shot by police in Campbell River begins",
-          "published": "2026-12-08T00:31:31.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/coroner-inquest-jared-lowndes-9.7451767",
-          "image": "https://i.cbc.ca/ais/1.6098809,1713922180000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C562%2C316%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/lukaszuk-considers-progressive-tory-party-is-alberta-third-option-9.7451709",
-          "title": "As Forever Canadian leader considers Progressive Tory Party, is Alberta ready for a 3rd option?",
-          "published": "2026-12-08T00:14:12.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/lukaszuk-considers-progressive-tory-party-is-alberta-third-option-9.7451709",
-          "image": "https://i.cbc.ca/ais/d31fd73b-fdf3-4a60-8765-794da9c4fe6c,1796683867026/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C778%2C437%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-08T15:35:47.385Z",
+      "checkedAt": "2026-12-08T18:48:46.117Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "published": "2026-12-08T18:23:44.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "published": "2026-12-08T17:54:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "published": "2026-12-08T17:47:05.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "published": "2026-12-08T17:18:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "published": "2026-12-08T16:56:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "published": "2026-12-08T16:42:33.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "published": "2026-12-08T15:28:08.000Z",
+          "published": "2026-12-08T15:59:24.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
@@ -862,13 +904,6 @@
           "published": "2026-12-08T15:16:32.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "published": "2026-12-08T15:00:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
@@ -890,13 +925,6 @@
           "published": "2026-12-08T11:35:44.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-          "published": "2026-12-08T11:15:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
@@ -925,34 +953,6 @@
           "published": "2026-12-08T08:09:19.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3f/live/61945760-f2da-11f1-8a46-a7ae3d829d66.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
-          "title": "Two years after Assad, optimism gives way to realism in Syria",
-          "published": "2026-12-08T05:53:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
-          "title": "North Koreans told to use app to donate for warships",
-          "published": "2026-12-08T04:19:33.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o",
-          "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-          "published": "2026-12-08T02:51:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/719e/live/8ecc5d40-f21c-11f1-805c-8fbfca3a3de6.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo",
-          "title": "Indigenous deaths in custody jump to record level in Australia",
-          "published": "2026-12-08T02:28:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg"
         }
       ]
     }
