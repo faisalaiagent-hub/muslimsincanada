@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-09T11:42:57.543Z",
+      "checkedAt": "2026-12-09T17:59:10.041Z",
       "items": [
+        {
+          "id": "R3o9NkmQPoU",
+          "title": "49 - Book of Purification - [Hadith 526-536] - Mishkat al-Masabih - Shaykh Ilyas Patel",
+          "published": "2026-12-09T14:03:59.000Z",
+          "url": "https://www.youtube.com/watch?v=R3o9NkmQPoU",
+          "image": "https://i.ytimg.com/vi/R3o9NkmQPoU/hqdefault.jpg"
+        },
         {
           "id": "rgs86lMrT9c",
           "title": "48 -  Book of Purification - [Hadith 517-525] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,18 +108,11 @@
           "published": "2026-11-20T23:13:37.000Z",
           "url": "https://www.youtube.com/watch?v=GC3eJ87ceZk",
           "image": "https://i.ytimg.com/vi/GC3eJ87ceZk/hqdefault.jpg"
-        },
-        {
-          "id": "Fa9uo_Da56I",
-          "title": "43 - Book of Purification - [Hadith 462-473] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-11-19T02:58:35.000Z",
-          "url": "https://www.youtube.com/watch?v=Fa9uo_Da56I",
-          "image": "https://i.ytimg.com/vi/Fa9uo_Da56I/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-09T11:42:57.642Z",
+      "checkedAt": "2026-12-09T17:59:10.200Z",
       "items": [
         {
           "id": "tD5OrHkoAXc",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-09T11:42:59.663Z",
+      "checkedAt": "2026-12-09T17:59:12.058Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/genocide-recognized-but-rohingya-remain-without-homeland/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-09T11:43:00.256Z",
+      "checkedAt": "2026-12-09T17:59:12.957Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -297,8 +297,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-09T11:42:57.451Z",
+      "checkedAt": "2026-12-09T17:59:09.710Z",
       "items": [
+        {
+          "id": "ZDk5ni00nHA",
+          "title": "Muslim-Christian Debate: Flawed Arguments Exposed!",
+          "published": "2026-12-09T14:29:13.000Z",
+          "url": "https://www.youtube.com/watch?v=ZDk5ni00nHA",
+          "image": "https://i.ytimg.com/vi/ZDk5ni00nHA/hqdefault.jpg"
+        },
         {
           "id": "9fYlrIztUas",
           "title": "Bible vs. Quran: Jesus's Divine Status Explained",
@@ -396,18 +403,11 @@
           "published": "2026-11-27T15:25:11.000Z",
           "url": "https://www.youtube.com/watch?v=pOICE6z0ZCc",
           "image": "https://i.ytimg.com/vi/pOICE6z0ZCc/hqdefault.jpg"
-        },
-        {
-          "id": "bLYPen5iq_E",
-          "title": "Hadith Transmission: Why Short Sayings May Be More Reliable",
-          "published": "2026-11-26T18:48:47.000Z",
-          "url": "https://www.youtube.com/watch?v=bLYPen5iq_E",
-          "image": "https://i.ytimg.com/vi/bLYPen5iq_E/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-09T11:42:57.743Z",
+      "checkedAt": "2026-12-09T17:59:10.506Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-09T11:42:57.849Z",
+      "checkedAt": "2026-12-09T17:59:10.658Z",
       "items": [
         {
           "id": "inMl9-nnRH8",
@@ -627,8 +627,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-09T11:42:58.020Z",
+      "checkedAt": "2026-12-09T17:59:10.952Z",
       "items": [
+        {
+          "id": "3b45a_BrpLk",
+          "title": "You Misunderstood the Qur'an...",
+          "published": "2026-12-09T17:00:06.000Z",
+          "url": "https://www.youtube.com/watch?v=3b45a_BrpLk",
+          "image": "https://i.ytimg.com/vi/3b45a_BrpLk/hqdefault.jpg"
+        },
         {
           "id": "jwAFOxppJdE",
           "title": "Keep to yourselves and you're a ghetto. Get involved and you're a takeover.",
@@ -726,19 +733,82 @@
           "published": "2026-11-18T08:35:48.000Z",
           "url": "https://www.youtube.com/watch?v=kWFWuAXh_qw",
           "image": "https://i.ytimg.com/vi/kWFWuAXh_qw/hqdefault.jpg"
-        },
-        {
-          "id": "zqqsVXDBvxI",
-          "title": "YOU are the ambassador of Islam to the people around you.",
-          "published": "2026-11-17T04:08:43.000Z",
-          "url": "https://www.youtube.com/watch?v=zqqsVXDBvxI",
-          "image": "https://i.ytimg.com/vi/zqqsVXDBvxI/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-09T11:42:59.825Z",
+      "checkedAt": "2026-12-09T17:59:12.148Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/kangaroo-boucherville-texas-9.7453907",
+          "title": "Kangaroo found in Boucherville, Que., now having fun under the Texan sun",
+          "published": "2026-12-09T17:39:57.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/kangaroo-boucherville-texas-9.7453907",
+          "image": "https://i.cbc.ca/ais/b7427f90-fcb8-4703-be38-2add61295701,1796838861159/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C6016%2C3384%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-social-media-comments-bc-9.7454330",
+          "title": "New B.C. gov't director compared Dr. Bonnie Henry to Nazi physician Josef Mengele",
+          "published": "2026-12-09T17:38:57.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/cosmin-dzsurdzsa-social-media-comments-bc-9.7454330",
+          "image": "https://i.cbc.ca/ais/3515e3d4-86e6-4f74-913d-41d04fd156b5,1796837372682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C400%2C225%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/canada-blood-plasma-grifols-agreement-9.7454182",
+          "title": "2022 deal with Grifols allows company to potentially manage Canadian Blood Services donation centres",
+          "published": "2026-12-09T17:33:17.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/canada-blood-plasma-grifols-agreement-9.7454182",
+          "image": "https://i.cbc.ca/ais/1528d2f9-e730-4a94-941c-80a97d3cabb7,1790210305068/full/max/0/default.jpg?im=Crop%2Crect%3D%2814%2C0%2C1891%2C1063%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/robar-guilty-plea-court-martial-9.7454279",
+          "title": "Military counter-intelligence operative pleads guilty to lesser charges in classified information case",
+          "published": "2026-12-09T17:15:50.000Z",
+          "url": "https://www.cbc.ca/news/politics/robar-guilty-plea-court-martial-9.7454279",
+          "image": "https://i.cbc.ca/ais/e4017d19-5c9b-4fe3-81e4-5f2207c8ff81,1796834977716/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/tiktok-shop-canada-9.7453243",
+          "title": "TikTok Shop will be available in Canada next year",
+          "published": "2026-12-09T15:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/tiktok-shop-canada-9.7453243",
+          "image": "https://i.cbc.ca/ais/c9a5c687-d1da-4b51-8467-eff167df90ab,1796775352521/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C194%2C5488%2C3087%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/north/fort-providence-street-names-disagreement-9.7453731",
+          "title": "An N.W.T. community just got street names after 20 years of disagreement",
+          "published": "2026-12-09T13:46:51.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/fort-providence-street-names-disagreement-9.7453731",
+          "image": "https://i.cbc.ca/ais/b45fa96c-2482-4a7f-b21c-c5c15bed0543,1796787486685/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/elliesia-parkins-para-nordic-skier-9.7452826",
+          "title": "B.C. is home to youngest Para nordic skier to compete at Canada Winter Games",
+          "published": "2026-12-09T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/elliesia-parkins-para-nordic-skier-9.7452826",
+          "image": "https://i.cbc.ca/ais/8eed25ac-3e34-4ed2-be78-1bd43a84bcca,1796759531563/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C307%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/windsor/stellantis-shares-hit-their-lowest-since-carmaker-s-inception-in-2021-9.7453804",
+          "title": "Stellantis shares hit their lowest since the carmaker's inception in 2021",
+          "published": "2026-12-09T11:55:54.000Z",
+          "url": "https://www.cbc.ca/news/canada/windsor/stellantis-shares-hit-their-lowest-since-carmaker-s-inception-in-2021-9.7453804",
+          "image": "https://i.cbc.ca/ais/b6bad4d8-59a4-4152-ab5c-ce1cb52cb5eb,1780068515240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/stacey-reid-involuntary-care-9.7452984",
+          "title": "How a young woman with an intellectual disability spiralled into violence, addiction and a tragic death",
+          "published": "2026-12-09T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/stacey-reid-involuntary-care-9.7452984",
+          "image": "https://i.cbc.ca/ais/55908064-52e5-4eae-9348-5005e7f1657d,1796756044832/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C98%2C389%2C218%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/sudbury/pfas-standards-enforcement-ontario-9.7448246",
+          "title": "North Bay, Ont., among cities grappling with PFAS contamination, yet standards not legally enforceable",
+          "published": "2026-12-09T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/sudbury/pfas-standards-enforcement-ontario-9.7448246",
+          "image": "https://i.cbc.ca/ais/1.7242249,1738002897000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/cyberattacks-data-breaches-what-can-you-do-9.7453527",
           "title": "Worried about your data? Here are some things you can do",
@@ -747,11 +817,11 @@
           "image": "https://i.cbc.ca/ais/20cf7ed9-2dac-4b50-86b4-cb8359ebbd16,1796252065583/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
-          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+          "id": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876",
+          "title": "Quebec's $1.26B toxic legacy: Documents reveal toll, price tag of 336 abandoned mines",
           "published": "2026-12-09T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
-          "image": "https://i.cbc.ca/ais/5c8f4afe-a8b6-4b97-a242-779058844bfd,1796781269105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C6000%2C3375%29%3B"
+          "url": "https://www.cbc.ca/news/canada/montreal/quebec-abandoned-mines-9.7441876",
+          "image": "https://i.cbc.ca/ais/af47512b-b28e-4b76-bbc5-b91134621754,1796055690974/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/bruce-power-fish-barrier-gap-9.7442174",
@@ -761,94 +831,87 @@
           "image": "https://i.cbc.ca/ais/6315e54b-c1ff-45f3-a9ac-4d735fb55cf4,1796093192155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C1240%2C697%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/health/fluoride-shortage-concerns-9.7452935",
-          "title": "Canadian cities are facing a fluoride shortage. What does that mean for our teeth?",
+          "id": "https://www.cbc.ca/news/canada/hamilton/amber-alert-helped-locate-two-missing-girls-9.7453126",
+          "title": "What to know about how Amber Alerts work in Ontario",
           "published": "2026-12-09T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/health/fluoride-shortage-concerns-9.7452935",
-          "image": "https://i.cbc.ca/ais/2b75960e-acec-4683-87db-fead2cf9932d,1796755445686/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C3000%2C1687%29%3B"
+          "url": "https://www.cbc.ca/news/canada/hamilton/amber-alert-helped-locate-two-missing-girls-9.7453126",
+          "image": "https://i.cbc.ca/ais/1.816393,1378500336000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/ottawa/ottawa-spotify-wrapped-audio-twin-friends-9.7453165",
-          "title": "This Spotify user received a message from his 'audio twin' — because they were already friends",
-          "published": "2026-12-09T02:31:59.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-spotify-wrapped-audio-twin-friends-9.7453165",
-          "image": "https://i.cbc.ca/ais/dc3fd2c2-63d0-4c0f-a6f3-4f9053e9dc50,1796775398239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/metro-vancouver-average-rents-vacancy-rates-data-2026-9.7453649",
-          "title": "Average Metro Vancouver rents not going down despite historically high vacancy rates",
-          "published": "2026-12-09T01:43:02.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/metro-vancouver-average-rents-vacancy-rates-data-2026-9.7453649",
-          "image": "https://i.cbc.ca/ais/1.6300359,1708656832000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C670%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/jared-lowndes-inquest-fatal-police-shooting-video-9.7453606",
-          "title": "Videos of fatal police shooting shown at inquest into death of Wet'suwet'en First Nation man",
-          "published": "2026-12-09T01:06:29.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/jared-lowndes-inquest-fatal-police-shooting-video-9.7453606",
-          "image": "https://i.cbc.ca/ais/1.6099813,1626123999000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C479%2C269%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-verdict-9.7452699",
-          "title": "Alfredo Paladino guilty of kidnapping 'Crypto King,' other 2 men acquitted",
-          "published": "2026-12-09T00:42:27.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-verdict-9.7452699",
-          "image": "https://i.cbc.ca/ais/e185e695-8621-4f4b-9a76-eb6f9cd3154d,1795618843991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/entertainment/canadian-tv-heated-rivalry-2slgbtq-representation-9.7453073",
-          "title": "As 2SLGBTQ+ representation falls in TV, Canadian shows are keeping things queer",
-          "published": "2026-12-09T00:15:58.000Z",
-          "url": "https://www.cbc.ca/news/entertainment/canadian-tv-heated-rivalry-2slgbtq-representation-9.7453073",
-          "image": "https://i.cbc.ca/ais/9135e48b-763a-4e06-b0fa-a07691b1a872,1796774697631/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/indigenous/afn-sca-white-lightning-singerz-9.7453277",
-          "title": "Teen drum group opens Assembly of First Nations meeting in Ottawa",
-          "published": "2026-12-08T23:59:30.000Z",
-          "url": "https://www.cbc.ca/news/indigenous/afn-sca-white-lightning-singerz-9.7453277",
-          "image": "https://i.cbc.ca/ais/f715ad98-afff-448a-b697-e40d7c6c4369,1796770424979/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/ontario-cancer-patients-out-of-country-care-court-9.7453474",
-          "title": "Cancer patients lose legal battle against Ontario over its refusal to fund out-of-country treatment",
-          "published": "2026-12-08T23:49:20.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/ontario-cancer-patients-out-of-country-care-court-9.7453474",
-          "image": "https://i.cbc.ca/ais/d6815498-ee4f-4d6d-8cc8-2e209dc9356f,1795488554056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/porter-flight-attendant-sentenced-dallas-pokornik-9.7453506",
-          "title": "Ex-Porter flight attendant who posed as pilot to get free travel sentenced to 6 months in U.S. prison",
-          "published": "2026-12-08T23:41:09.000Z",
-          "url": "https://www.cbc.ca/news/canada/porter-flight-attendant-sentenced-dallas-pokornik-9.7453506",
-          "image": "https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/rents-toronto-rising-9.7453301",
-          "title": "Toronto rent prices are on the rise, bucking national trend, new report says",
-          "published": "2026-12-08T23:12:59.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/rents-toronto-rising-9.7453301",
-          "image": "https://i.cbc.ca/ais/f78c6aa2-7799-43c2-8ab3-f45abe821c73,1796765572111/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C135%2C2500%2C1406%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/rob-smith-ucp-president-resigns-9.7453247",
-          "title": "United Conservative Party president quits in protest after Danielle Smith declares 'unity' at convention",
-          "published": "2026-12-08T21:41:51.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/rob-smith-ucp-president-resigns-9.7453247",
-          "image": "https://i.cbc.ca/ais/96c0fb75-0559-4393-8adc-13d57ad85018,1796763910186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C6000%2C3375%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/player/play/9.7453154",
-          "title": "Did Amazon’s 'union-busting' backfire?",
-          "published": "2026-12-08T21:26:40.000Z",
-          "url": "https://www.cbc.ca/player/play/9.7453154",
-          "image": "https://i.cbc.ca/ais/6734439e-3d2c-4e12-915f-61d636e7c049,1796770361969/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+          "id": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+          "published": "2026-12-09T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/artificial-intelligence-mp-speeches-parliament-9.7453581",
+          "image": "https://i.cbc.ca/ais/5c8f4afe-a8b6-4b97-a242-779058844bfd,1796781269105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C6000%2C3375%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-09T11:43:00.444Z",
+      "checkedAt": "2026-12-09T17:59:13.125Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo",
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "published": "2026-12-09T16:55:04.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "published": "2026-12-09T16:15:16.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd5d/live/cc6fdcb0-f3d6-11f1-b3ea-7d6e4c523b25.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "published": "2026-12-09T15:45:58.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "published": "2026-12-09T15:39:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "published": "2026-12-09T14:14:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o",
+          "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+          "published": "2026-12-09T13:41:24.000Z",
+          "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/208d/live/a54c2540-f3e4-11f1-bdba-ebb1423ae681.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "published": "2026-12-09T13:08:04.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "published": "2026-12-09T12:49:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo",
+          "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+          "published": "2026-12-09T12:16:54.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77a0/live/92f4cbc0-f391-11f1-ae66-4d8dfea6e54d.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
           "title": "TikTok first company to be fined under Australia's social media ban",
@@ -861,21 +924,7 @@
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "published": "2026-12-09T10:33:42.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b3a/live/58e8e8e0-f3c2-11f1-aa6d-cfaee771ca81.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
-          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-          "published": "2026-12-09T10:23:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bd6/live/7240fac0-f3b4-11f1-a20d-45780e565f8f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "published": "2026-12-09T09:49:37.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do",
@@ -883,20 +932,6 @@
           "published": "2026-12-09T09:31:05.000Z",
           "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "published": "2026-12-09T07:55:55.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-          "published": "2026-12-09T05:54:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
@@ -918,41 +953,6 @@
           "published": "2026-12-08T22:09:55.000Z",
           "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo",
-          "title": "What AOC's Senate run could mean for her political future",
-          "published": "2026-12-08T21:24:03.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b452/live/18659d60-f34d-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-          "published": "2026-12-08T19:15:56.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "published": "2026-12-08T18:58:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "published": "2026-12-08T17:47:05.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
-          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-          "published": "2026-12-08T17:18:43.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg"
         }
       ]
     }
