@@ -1343,6 +1343,34 @@
           "published": "2026-12-08T15:28:08.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T11:43:00.584Z",
+      "items": [
+        {
+          "id": "97373e562dad",
+          "kind": "news",
+          "title": "Worried about your data? Here are some things you can do",
+          "summary": "A recent headline from CBC News · Canada. Follow the original reporting for the full story and context.",
+          "url": "https://www.cbc.ca/news/canada/cyberattacks-data-breaches-what-can-you-do-9.7453527",
+          "sourceId": "cbc-canada",
+          "source": "CBC News · Canada",
+          "image": "https://i.cbc.ca/ais/20cf7ed9-2dac-4b50-86b4-cb8359ebbd16,1796252065583/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+          "published": "2026-12-09T09:19:12.000Z"
+        },
+        {
+          "id": "6df10a11c32f",
+          "kind": "talk",
+          "title": "Bible vs. Quran: Jesus's Divine Status Explained",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=9fYlrIztUas",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/9fYlrIztUas/hqdefault.jpg",
+          "published": "2026-12-08T19:09:34.000Z"
+        }
+      ]
     }
   ]
 }
