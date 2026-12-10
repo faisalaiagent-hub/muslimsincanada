@@ -1371,6 +1371,33 @@
           "published": "2026-12-08T19:09:34.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T19:48:09.663Z",
+      "items": [
+        {
+          "id": "60ddd424fd1f",
+          "kind": "talk",
+          "title": "Innate Belief in God: Proof Islam is True Faith",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=KozG6unn--c",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/KozG6unn--c/hqdefault.jpg",
+          "published": "2026-12-10T19:18:45.000Z"
+        },
+        {
+          "id": "3e0f6dfc4438",
+          "kind": "guide",
+          "title": "A practical starting point for newcomers",
+          "summary": "Explore named settlement and community-service providers. Confirm current services and eligibility directly with each provider.",
+          "url": "/resources?category=Newcomers",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/volunteers.jpg"
+        }
+      ]
     }
   ]
 }
