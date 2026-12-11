@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-11T15:25:31.499Z",
+      "checkedAt": "2026-12-11T20:59:12.653Z",
       "items": [
         {
           "id": "R3o9NkmQPoU",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-11T15:25:31.632Z",
+      "checkedAt": "2026-12-11T20:59:12.900Z",
       "items": [
+        {
+          "id": "SlsRHCRxZHI",
+          "title": "Why Did Allah Create Us Weak? | LATEST Khutbah by Dr. Omar Suleiman",
+          "published": "2026-12-11T19:30:07.000Z",
+          "url": "https://www.youtube.com/watch?v=SlsRHCRxZHI",
+          "image": "https://i.ytimg.com/vi/SlsRHCRxZHI/hqdefault.jpg"
+        },
         {
           "id": "4xXKbT-di8Q",
           "title": "Tech Companies Are Evil? | Dr. Omar Suleiman",
@@ -152,8 +159,29 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-11T15:25:40.238Z",
+      "checkedAt": "2026-12-11T20:59:15.469Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/two-years-after-assad-millions-of-syrian-refugees-hesitate/",
+          "title": "Two years after Assad, millions of Syrian refugees hesitate",
+          "published": "2026-12-11T20:41:50.000Z",
+          "url": "https://www.muslimnetwork.tv/two-years-after-assad-millions-of-syrian-refugees-hesitate/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Damaged-infrastructure-insecurity-and-economic-hardship-continue-complicating-returns-despite-political-transition-and-millions-already-displaced-abroad.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/",
+          "title": "Israeli forces detain young Syrian man amid incursion",
+          "published": "2026-12-11T20:40:06.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Incursion-into-Daraa-village-involved-searches-of-residential-properties-extending-Israeli-military-operations-across-southern-Syria.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/winter-storms-kill-more-palestinians-amid-israels-genocide-in-gaza/",
+          "title": "Winter storms kill more Palestinians amid Israel’s genocide in Gaza",
+          "published": "2026-12-11T20:38:38.000Z",
+          "url": "https://www.muslimnetwork.tv/winter-storms-kill-more-palestinians-amid-israels-genocide-in-gaza/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Newborn-dies-from-exposure-as-severe-weather-floods-displacement-camps-destroys-tents-and-compounds-humanitarian-suffering-across-besieged-territory.webp"
+        },
         {
           "id": "https://www.muslimnetwork.tv/bangladesh-cuts-deaths-linked-to-unsafe-water-by-60-percent/",
           "title": "Bangladesh cuts deaths linked to unsafe water by 60 percent",
@@ -179,51 +207,30 @@
           "id": "https://www.muslimnetwork.tv/sri-lankas-commercial-bank-expands-islamic-banking-services/",
           "title": "Sri Lanka’s Commercial Bank expands Islamic banking services",
           "published": "2026-12-11T07:07:16.000Z",
-          "url": "https://www.muslimnetwork.tv/sri-lankas-commercial-bank-expands-islamic-banking-services/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-thilina-alagiyawanna-3266092-29068145.jpg"
+          "url": "https://www.muslimnetwork.tv/sri-lankas-commercial-bank-expands-islamic-banking-services/"
         },
         {
           "id": "https://www.muslimnetwork.tv/british-premier-expresses-hope-eisenkot-government-can-help-end-gaza-crisis/",
           "title": "British premier expresses hope Eisenkot government can help end Gaza crisis",
           "published": "2026-12-11T04:55:52.000Z",
-          "url": "https://www.muslimnetwork.tv/british-premier-expresses-hope-eisenkot-government-can-help-end-gaza-crisis/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_f661fd82e3ee7333db1b096ebcc080b2.webp"
+          "url": "https://www.muslimnetwork.tv/british-premier-expresses-hope-eisenkot-government-can-help-end-gaza-crisis/"
         },
         {
           "id": "https://www.muslimnetwork.tv/senator-sanders-urges-israels-new-prime-minister-to-end-gaza-genocide-to-repair-ties-with-us/",
           "title": "Senator Sanders urges Israel’s new prime minister to end Gaza genocide to repair ties with US",
           "published": "2026-12-11T04:51:25.000Z",
-          "url": "https://www.muslimnetwork.tv/senator-sanders-urges-israels-new-prime-minister-to-end-gaza-genocide-to-repair-ties-with-us/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/03/AA-20250306-37262820-37262803-SENATE_DEMS_EDUCATION_PRESSER.jpg"
+          "url": "https://www.muslimnetwork.tv/senator-sanders-urges-israels-new-prime-minister-to-end-gaza-genocide-to-repair-ties-with-us/"
         },
         {
           "id": "https://www.muslimnetwork.tv/us-house-approves-resolution-directing-trump-to-withdraw-forces-from-hostilities-with-iran/",
           "title": "US House approves resolution directing Trump to withdraw forces from hostilities with Iran",
           "published": "2026-12-11T04:47:47.000Z",
           "url": "https://www.muslimnetwork.tv/us-house-approves-resolution-directing-trump-to-withdraw-forces-from-hostilities-with-iran/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/",
-          "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
-          "published": "2026-12-11T04:41:06.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/11-day-old-baby-dies-from-severe-cold-in-gaza-health-ministry/",
-          "title": "11-day-old baby dies from severe cold in Gaza",
-          "published": "2026-12-11T04:36:36.000Z",
-          "url": "https://www.muslimnetwork.tv/11-day-old-baby-dies-from-severe-cold-in-gaza-health-ministry/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/eisenkot-forms-government-ending-netanyahus-rule/",
-          "title": "Eisenkot forms government, ending Netanyahu’s rule",
-          "published": "2026-12-11T04:34:11.000Z",
-          "url": "https://www.muslimnetwork.tv/eisenkot-forms-government-ending-netanyahus-rule/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-11T15:25:48.904Z",
+      "checkedAt": "2026-12-11T20:59:15.672Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/10/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
@@ -250,7 +257,8 @@
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
           "title": "Storm Brewing: Tim Hortons Data Leak To Israeli Spy Vets’ Firm Exposed",
           "published": "2026-11-25T00:54:32.000Z",
-          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/"
+          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
+          "image": "https://muslimmatters.org/wp-content/uploads/timhortons.jpg"
         },
         {
           "id": "https://muslimmatters.org/2026/11/21/not-so-easy-at-suez-the-lustre-and-limitations-of-an-anticolonial-watershed/",
@@ -296,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-11T15:25:31.039Z",
+      "checkedAt": "2026-12-11T20:59:12.306Z",
       "items": [
         {
           "id": "Qvr-CjwwscQ",
@@ -406,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-11T15:25:32.016Z",
+      "checkedAt": "2026-12-11T20:59:13.272Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -516,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-11T15:25:32.169Z",
+      "checkedAt": "2026-12-11T20:59:13.506Z",
       "items": [
         {
           "id": "8pRHnFFkIWo",
@@ -626,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-11T15:25:32.461Z",
+      "checkedAt": "2026-12-11T20:59:13.859Z",
       "items": [
         {
           "id": "3b45a_BrpLk",
@@ -736,8 +744,22 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-11T15:25:40.389Z",
+      "checkedAt": "2026-12-11T20:59:15.502Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
+          "title": "What does Parks Canada save by cutting search and rescue dog program? About $19K a year",
+          "published": "2026-12-11T17:56:10.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
+          "image": "https://i.cbc.ca/ais/c5e1bd7f-1400-4d00-ad08-619f7cd5293d,1796946848657/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C1704%2C958%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/hamilton/india-colours-narendra-modi-canada-visit-9.7457517",
+          "title": "Niagara Falls to be lit orange, white and green on Friday night in honour of Indian PM's controversial visit",
+          "published": "2026-12-11T17:28:06.000Z",
+          "url": "https://www.cbc.ca/news/canada/hamilton/india-colours-narendra-modi-canada-visit-9.7457517",
+          "image": "https://i.cbc.ca/ais/1.4002038,1488240212000/full/max/0/default.jpg?im=Crop%2Crect%3D%28463%2C210%2C3537%2C1989%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/thunder-bay/neskantaga-first-nation-queens-park-9.7456659",
           "title": "Neskantaga First Nation leaders say 'we refuse to be puppets' to bills fast-tracking development in Ontario",
@@ -746,11 +768,18 @@
           "image": "https://i.cbc.ca/ais/315431d8-2d00-4fa7-b07d-bbdc7b35d46f,1796943480101/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C748%2C5712%2C3213%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-killed-in-collision-with-school-bus-9.7457149",
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-struck-and-killed-by-school-bus-9.7457149",
           "title": "Alberta town grieves 2 young brothers fatally struck in crosswalk by school bus",
           "published": "2026-12-11T13:55:23.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-killed-in-collision-with-school-bus-9.7457149",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-struck-and-killed-by-school-bus-9.7457149",
           "image": "https://i.cbc.ca/ais/ffd84f08-d7f2-498b-859e-82a15edc629e,1796996142248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C966%2C543%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/sex-assault-acquittal-appeals-court-9.7455837",
+          "title": "Sex assault acquittal overturned by Manitoba appeals court after judge 'inserted doubt' into evidence",
+          "published": "2026-12-11T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/sex-assault-acquittal-appeals-court-9.7455837",
+          "image": "https://i.cbc.ca/ais/1.7062155,1702838718000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C152%2C3008%2C1692%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/sudbury/prayer-cochrane-council-meeting-9.7456618",
@@ -758,6 +787,13 @@
           "published": "2026-12-11T10:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/sudbury/prayer-cochrane-council-meeting-9.7456618",
           "image": "https://i.cbc.ca/ais/e784f1e8-446a-471c-ab4f-32b1d3a8eae2,1796941640468/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/north/n-w-t-files-dispute-with-alberta-over-oilsands-tailings-plans-9.7456963",
+          "title": "N.W.T. files dispute with Alberta over oilsands tailings plans",
+          "published": "2026-12-11T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/n-w-t-files-dispute-with-alberta-over-oilsands-tailings-plans-9.7456963",
+          "image": "https://i.cbc.ca/ais/1.7354345,1763692350746/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C410%2C5184%2C2916%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-detox-rehab-wait-times-9.7448531",
@@ -810,44 +846,51 @@
         },
         {
           "id": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942",
-          "title": "Stellantis, Unifor, Ontario, federal government sign 3-year deal to redevelop Brampton, Ont., assembly plant",
+          "title": "Stellantis, Unifor, Ontario, federal government sign 3-year deal to redevelop Brampton assembly plant",
           "published": "2026-12-11T01:50:20.000Z",
           "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942",
           "image": "https://i.cbc.ca/ais/f2765eb0-da67-4f4a-97ed-4a721416571c,1786734150949/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C433%2C5127%2C2883%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/ontario-northlander-resumes-service-9.7456478",
-          "title": "Northlander train leaves Union Station in Toronto for 1st time in 14 years",
-          "published": "2026-12-10T23:25:55.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/ontario-northlander-resumes-service-9.7456478",
-          "image": "https://i.cbc.ca/ais/7e2197fe-7322-4463-8694-3855ef10fbe2,1796947738806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C741%2C7118%2C4003%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/inderjeet-singh-gosal-slams-carney-putting-trade-over-accountability-modi-visits-canada-9.7456477",
-          "title": "Sikh activist facing death threats says Carney puts trade over accountability with Modi visit",
-          "published": "2026-12-10T23:13:44.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/inderjeet-singh-gosal-slams-carney-putting-trade-over-accountability-modi-visits-canada-9.7456477",
-          "image": "https://i.cbc.ca/ais/cb6ad01b-a0e9-48e5-89f9-0cc6e9b3973c,1763830948476/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/indigenous/rcmp-first-nations-surveillance-resolution-9.7456375",
-          "title": "Assembly of First Nations calls for national inquiry into surveillance of First Nations",
-          "published": "2026-12-10T22:16:28.000Z",
-          "url": "https://www.cbc.ca/news/indigenous/rcmp-first-nations-surveillance-resolution-9.7456375",
-          "image": "https://i.cbc.ca/ais/69eb9126-ff4f-435e-8f31-ebf1993dc833,1774291357756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C350%2C6720%2C3780%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/serval-cat-spotted-in-halifax-neighbourhood-9.7456354",
-          "title": "'Majestic-looking' serval cat spotted in Halifax, public warned not to approach",
-          "published": "2026-12-10T21:58:01.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/serval-cat-spotted-in-halifax-neighbourhood-9.7456354",
-          "image": "https://i.cbc.ca/ais/ec90cbfc-3c30-4d36-b1ca-0b72f8e8f326,1796931132886/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C158%2C3066%2C1724%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-11T15:25:49.045Z",
+      "checkedAt": "2026-12-11T20:59:15.717Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "published": "2026-12-11T18:56:18.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+          "published": "2026-12-11T18:47:24.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "published": "2026-12-11T17:03:26.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
+          "title": "What to know about the new US ban on popular hemp products",
+          "published": "2026-12-11T16:54:17.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "published": "2026-12-11T16:43:48.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
           "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
@@ -857,17 +900,10 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-          "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+          "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
           "published": "2026-12-11T14:55:06.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-          "published": "2026-12-11T14:22:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
@@ -875,13 +911,6 @@
           "published": "2026-12-11T12:32:25.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-          "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
-          "published": "2026-12-11T12:20:40.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8795/live/37785870-f562-11f1-a11e-7d1d67700488.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
@@ -912,13 +941,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c33/live/804ccb00-f4cf-11f1-a11e-7d1d67700488.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
-          "published": "2026-12-11T08:02:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
           "title": "Cubans' mental health at breaking point as US blockade bites",
           "published": "2026-12-11T06:03:06.000Z",
@@ -938,20 +960,6 @@
           "published": "2026-12-11T04:44:15.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "published": "2026-12-11T04:17:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
-          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-          "published": "2026-12-11T00:57:03.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg"
         }
       ]
     }
