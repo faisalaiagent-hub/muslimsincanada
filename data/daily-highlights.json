@@ -1398,6 +1398,34 @@
           "image": "/media/volunteers.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T15:25:49.136Z",
+      "items": [
+        {
+          "id": "e1fb09653416",
+          "kind": "talk",
+          "title": "The Qur'an's Greatest Mystery",
+          "summary": "Make time for a recent conversation from Dr. Yasir Qadhi. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=3b45a_BrpLk",
+          "sourceId": "yasir",
+          "source": "Dr. Yasir Qadhi",
+          "image": "https://i.ytimg.com/vi/3b45a_BrpLk/hqdefault.jpg",
+          "published": "2026-12-09T17:00:06.000Z"
+        },
+        {
+          "id": "58e5231683b9",
+          "kind": "news",
+          "title": "Bangladesh cuts deaths linked to unsafe water by 60 percent",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/bangladesh-cuts-deaths-linked-to-unsafe-water-by-60-percent/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-juan-moccagatta-2159466094-39695848.jpg",
+          "published": "2026-12-11T07:15:52.000Z"
+        }
+      ]
     }
   ]
 }
