@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-11T20:59:12.653Z",
+      "checkedAt": "2026-12-12T09:46:52.117Z",
       "items": [
         {
           "id": "R3o9NkmQPoU",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-11T20:59:12.900Z",
+      "checkedAt": "2026-12-12T09:46:52.205Z",
       "items": [
         {
           "id": "SlsRHCRxZHI",
@@ -159,86 +159,79 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-11T20:59:15.469Z",
+      "checkedAt": "2026-12-12T09:46:53.133Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/new-east-turkestan-rules-entrench-chinas-ideological-control/",
+          "title": "New East Turkestan rules entrench China’s ideological control",
+          "published": "2026-12-12T08:05:59.000Z",
+          "url": "https://www.muslimnetwork.tv/new-east-turkestan-rules-entrench-chinas-ideological-control/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2023/07/AFP-TV_20221203_POL_FRA_UyghurRights_32YC7B8_en-3.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/massie-presses-trump-to-sign-epstein-files-transparency-bill/",
+          "title": "Massie presses Trump to sign Epstein files transparency bill",
+          "published": "2026-12-12T08:03:13.000Z",
+          "url": "https://www.muslimnetwork.tv/massie-presses-trump-to-sign-epstein-files-transparency-bill/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Thomas_Massie_9912282126-1.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/mamdani-rules-out-2028-run-cites-constitution-and-nyc-focus/",
+          "title": "Mamdani rules out 2028 run, cites Constitution and NYC focus",
+          "published": "2026-12-12T08:01:25.000Z",
+          "url": "https://www.muslimnetwork.tv/mamdani-rules-out-2028-run-cites-constitution-and-nyc-focus/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/11/AA-20251105-39618641-39618619-MAMDANI_ADDRESSED_HIS_SUPPORTERS_THE_MAYORELECT_OF_NEW_YORK_CITY_AFTER_HIS_HISTORIC_VICTORY.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/sanders-to-israels-new-pm-end-gaza-genocide-to-mend-ties/",
+          "title": "Sanders to Israel’s new PM: end Gaza genocide to mend ties",
+          "published": "2026-12-12T08:00:04.000Z",
+          "url": "https://www.muslimnetwork.tv/sanders-to-israels-new-pm-end-gaza-genocide-to-mend-ties/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/03/AA-20250306-37262820-37262803-SENATE_DEMS_EDUCATION_PRESSER.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/el-sayed-hails-netanyahu-ouster-demands-accountability/",
+          "title": "El-Sayed hails Netanyahu ouster, demands accountability",
+          "published": "2026-12-12T07:58:53.000Z",
+          "url": "https://www.muslimnetwork.tv/el-sayed-hails-netanyahu-ouster-demands-accountability/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261103-42946778-42946770-CAMPAIGN_RALLY_HELD_AHEAD_OF_US_MIDTERM_ELECTIONS.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/2-killed-in-suspected-right-wing-terrorist-attack-targeting-muslim-community-in-wisconsin/",
+          "title": "2 killed in suspected right-wing terrorist attack targeting Muslim community in Wisconsin",
+          "published": "2026-12-12T07:53:27.000Z",
+          "url": "https://www.muslimnetwork.tv/2-killed-in-suspected-right-wing-terrorist-attack-targeting-muslim-community-in-wisconsin/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/05/AA-20260520-41435674-41435644-COMMUNITY_HOLDS_VIGIL_AFTER_DEADLY_MOSQUE_SHOOTING_IN_SAN_DIEGO.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/canada-targets-iran-with-fresh-sanctions/",
+          "title": "Canada Targets Iran With Fresh Sanctions",
+          "published": "2026-12-11T23:16:25.000Z",
+          "url": "https://www.muslimnetwork.tv/canada-targets-iran-with-fresh-sanctions/"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/narendra-modi-lands-in-canada-as-protesters-face-off-outside-rally-venue-in-toronto/",
+          "title": "Narendra Modi Lands in Canada as Protesters Face Off Outside Rally Venue in Toronto",
+          "published": "2026-12-11T23:13:25.000Z",
+          "url": "https://www.muslimnetwork.tv/narendra-modi-lands-in-canada-as-protesters-face-off-outside-rally-venue-in-toronto/"
+        },
         {
           "id": "https://www.muslimnetwork.tv/two-years-after-assad-millions-of-syrian-refugees-hesitate/",
           "title": "Two years after Assad, millions of Syrian refugees hesitate",
           "published": "2026-12-11T20:41:50.000Z",
-          "url": "https://www.muslimnetwork.tv/two-years-after-assad-millions-of-syrian-refugees-hesitate/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Damaged-infrastructure-insecurity-and-economic-hardship-continue-complicating-returns-despite-political-transition-and-millions-already-displaced-abroad.webp"
+          "url": "https://www.muslimnetwork.tv/two-years-after-assad-millions-of-syrian-refugees-hesitate/"
         },
         {
           "id": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/",
           "title": "Israeli forces detain young Syrian man amid incursion",
           "published": "2026-12-11T20:40:06.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Incursion-into-Daraa-village-involved-searches-of-residential-properties-extending-Israeli-military-operations-across-southern-Syria.webp"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/winter-storms-kill-more-palestinians-amid-israels-genocide-in-gaza/",
-          "title": "Winter storms kill more Palestinians amid Israel’s genocide in Gaza",
-          "published": "2026-12-11T20:38:38.000Z",
-          "url": "https://www.muslimnetwork.tv/winter-storms-kill-more-palestinians-amid-israels-genocide-in-gaza/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Newborn-dies-from-exposure-as-severe-weather-floods-displacement-camps-destroys-tents-and-compounds-humanitarian-suffering-across-besieged-territory.webp"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/bangladesh-cuts-deaths-linked-to-unsafe-water-by-60-percent/",
-          "title": "Bangladesh cuts deaths linked to unsafe water by 60 percent",
-          "published": "2026-12-11T07:15:52.000Z",
-          "url": "https://www.muslimnetwork.tv/bangladesh-cuts-deaths-linked-to-unsafe-water-by-60-percent/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-juan-moccagatta-2159466094-39695848.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/indian-muslim-army-officer-wins-world-bodybuilding-championship/",
-          "title": "Indian Muslim army officer wins world bodybuilding championship",
-          "published": "2026-12-11T07:14:04.000Z",
-          "url": "https://www.muslimnetwork.tv/indian-muslim-army-officer-wins-world-bodybuilding-championship/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-mralpha-13451974.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/india-deletes-thousands-of-voters-after-demolishing-muslim-neighborhood/",
-          "title": "India deletes thousands of voters after demolishing Muslim neighborhood",
-          "published": "2026-12-11T07:10:34.000Z",
-          "url": "https://www.muslimnetwork.tv/india-deletes-thousands-of-voters-after-demolishing-muslim-neighborhood/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/02/pexels-shantanu09-12276559.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/sri-lankas-commercial-bank-expands-islamic-banking-services/",
-          "title": "Sri Lanka’s Commercial Bank expands Islamic banking services",
-          "published": "2026-12-11T07:07:16.000Z",
-          "url": "https://www.muslimnetwork.tv/sri-lankas-commercial-bank-expands-islamic-banking-services/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/british-premier-expresses-hope-eisenkot-government-can-help-end-gaza-crisis/",
-          "title": "British premier expresses hope Eisenkot government can help end Gaza crisis",
-          "published": "2026-12-11T04:55:52.000Z",
-          "url": "https://www.muslimnetwork.tv/british-premier-expresses-hope-eisenkot-government-can-help-end-gaza-crisis/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/senator-sanders-urges-israels-new-prime-minister-to-end-gaza-genocide-to-repair-ties-with-us/",
-          "title": "Senator Sanders urges Israel’s new prime minister to end Gaza genocide to repair ties with US",
-          "published": "2026-12-11T04:51:25.000Z",
-          "url": "https://www.muslimnetwork.tv/senator-sanders-urges-israels-new-prime-minister-to-end-gaza-genocide-to-repair-ties-with-us/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/us-house-approves-resolution-directing-trump-to-withdraw-forces-from-hostilities-with-iran/",
-          "title": "US House approves resolution directing Trump to withdraw forces from hostilities with Iran",
-          "published": "2026-12-11T04:47:47.000Z",
-          "url": "https://www.muslimnetwork.tv/us-house-approves-resolution-directing-trump-to-withdraw-forces-from-hostilities-with-iran/"
+          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-11T20:59:15.672Z",
+      "checkedAt": "2026-12-12T09:46:53.609Z",
       "items": [
-        {
-          "id": "https://muslimmatters.org/2026/12/10/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
-          "title": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
-          "published": "2026-12-10T16:32:32.000Z",
-          "url": "https://muslimmatters.org/2026/12/10/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
-          "image": "https://muslimmatters.org/wp-content/uploads/94_5-3.webp"
-        },
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
           "title": "Selective Conscience: Why Muslim American Advocates Can No Longer Look Away from Pakistan",
@@ -266,6 +259,13 @@
           "published": "2026-11-22T02:27:02.000Z",
           "url": "https://muslimmatters.org/2026/11/21/not-so-easy-at-suez-the-lustre-and-limitations-of-an-anticolonial-watershed/",
           "image": "https://muslimmatters.org/wp-content/uploads/free-officers-300x179.jpg"
+        },
+        {
+          "id": "https://muslimmatters.org/2026/11/18/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
+          "title": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
+          "published": "2026-11-18T16:32:32.000Z",
+          "url": "https://muslimmatters.org/2026/11/18/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
+          "image": "https://muslimmatters.org/wp-content/uploads/94_5-3.webp"
         },
         {
           "id": "https://muslimmatters.org/2026/11/16/chris-van-hollen-the-pakistan-born-senator-too-principled-for-pakistans-powerful/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-11T20:59:12.306Z",
+      "checkedAt": "2026-12-12T09:46:52.046Z",
       "items": [
         {
           "id": "Qvr-CjwwscQ",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-11T20:59:13.272Z",
+      "checkedAt": "2026-12-12T09:46:52.334Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -524,8 +524,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-11T20:59:13.506Z",
+      "checkedAt": "2026-12-12T09:46:52.419Z",
       "items": [
+        {
+          "id": "6FicOeoIpLM",
+          "title": "Join Shaykha for Umrah in the New Year!",
+          "published": "2026-12-11T23:07:29.000Z",
+          "url": "https://www.youtube.com/watch?v=6FicOeoIpLM",
+          "image": "https://i.ytimg.com/vi/6FicOeoIpLM/hqdefault.jpg"
+        },
         {
           "id": "8pRHnFFkIWo",
           "title": "When you feel you are a stranger",
@@ -623,18 +630,11 @@
           "published": "2026-11-05T05:00:34.000Z",
           "url": "https://www.youtube.com/watch?v=rspoLMvkacM",
           "image": "https://i.ytimg.com/vi/rspoLMvkacM/hqdefault.jpg"
-        },
-        {
-          "id": "RlTs-fUs-Cs",
-          "title": "How to Be Detached from Materialism | Dr Haifaa Younis | Jannah Institute",
-          "published": "2026-11-03T16:00:17.000Z",
-          "url": "https://www.youtube.com/watch?v=RlTs-fUs-Cs",
-          "image": "https://i.ytimg.com/vi/RlTs-fUs-Cs/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-11T20:59:13.859Z",
+      "checkedAt": "2026-12-12T09:46:52.427Z",
       "items": [
         {
           "id": "3b45a_BrpLk",
@@ -744,14 +744,77 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-11T20:59:15.502Z",
+      "checkedAt": "2026-12-12T09:46:53.328Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/player/play/9.7458688",
+          "title": "Why Toronto stopped building condos | About That",
+          "published": "2026-12-12T00:24:47.000Z",
+          "url": "https://www.cbc.ca/player/play/9.7458688",
+          "image": "https://i.cbc.ca/ais/7f8e5143-360f-4912-867f-4dac4ec6c4c8,1797033667488/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/ottawa-raccoon-stuck-in-boarded-up-window-finally-back-on-solid-ground-9.7458610",
+          "title": "Ottawa raccoon stuck in boarded-up window finally back on solid ground",
+          "published": "2026-12-11T23:51:51.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-raccoon-stuck-in-boarded-up-window-finally-back-on-solid-ground-9.7458610",
+          "image": "https://i.cbc.ca/ais/eae52353-8c90-4569-9fdd-e127d8662858,1797028187191/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/sudbury/north-bay-christmas-tree-memorial-9.7458367",
+          "title": "City of North Bay backtracks, lets memorial Christmas tree for man's son stay decorated after public outcry",
+          "published": "2026-12-11T23:09:19.000Z",
+          "url": "https://www.cbc.ca/news/canada/sudbury/north-bay-christmas-tree-memorial-9.7458367",
+          "image": "https://i.cbc.ca/ais/3c73ef53-1468-4eb2-96a1-5695c95115d7,1797029187315/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C185%2C480%2C270%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/concerning-trend-of-vehicle-pedestrian-collisions-9.7458218",
+          "title": "Rising trend of vehicle-pedestrian collisions in B.C. is 'really concerning,' police say",
+          "published": "2026-12-11T22:40:39.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/concerning-trend-of-vehicle-pedestrian-collisions-9.7458218",
+          "image": "https://i.cbc.ca/ais/ac129873-4efb-4a28-a421-e9b941a5731c,1797023463289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C96%2C1200%2C675%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/netflix-malbaie-quebec-french-language-series-9.7458271",
+          "title": "Netflix gives go-ahead to its 1st French-language scripted series out of Quebec",
+          "published": "2026-12-11T22:33:27.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/netflix-malbaie-quebec-french-language-series-9.7458271",
+          "image": "https://i.cbc.ca/ais/6fae45ab-c70f-479d-a9b0-5b738ab6f3a3,1797025720732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5760%2C3240%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/guns-and-pokemon-cards-seized-in-province-wide-drug-bust-9.7457884",
+          "title": "Criminals used over $20K in Pokémon, trading cards to hold drug trafficking money, police in Ontario say",
+          "published": "2026-12-11T20:48:47.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/guns-and-pokemon-cards-seized-in-province-wide-drug-bust-9.7457884",
+          "image": "https://i.cbc.ca/ais/ff7160e1-ac97-42ab-b0ef-ace04dea3a7a,1797023971356/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/king-resentenced-9.7457989",
+          "title": "Crown seeks 5 years in prison for convoy organizer Pat King",
+          "published": "2026-12-11T20:27:57.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/king-resentenced-9.7457989",
+          "image": "https://i.cbc.ca/ais/1.7462753,1739983118000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/edmonton-man-who-left-dying-girlfriend-in-septic-tank-handed-10-year-sentence-9.7458087",
+          "title": "Edmonton man who left dying girlfriend in septic tank handed 10-year sentence",
+          "published": "2026-12-11T20:23:16.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-man-who-left-dying-girlfriend-in-septic-tank-handed-10-year-sentence-9.7458087",
+          "image": "https://i.cbc.ca/ais/1.7354561,1794618231087/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C7%2C1920%2C1080%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
           "title": "What does Parks Canada save by cutting search and rescue dog program? About $19K a year",
           "published": "2026-12-11T17:56:10.000Z",
           "url": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
           "image": "https://i.cbc.ca/ais/c5e1bd7f-1400-4d00-ad08-619f7cd5293d,1796946848657/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C1704%2C958%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/cody-chubey-verdict-murder-danielle-dobersheck-melfort-9.7457658",
+          "title": "'I will never forgive you,' murder victim's daughter tells her dad",
+          "published": "2026-12-11T17:31:05.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/cody-chubey-verdict-murder-danielle-dobersheck-melfort-9.7457658",
+          "image": "https://i.cbc.ca/ais/86fa002c-4aa6-4cd4-8057-f41a15b1613e,1797024163796/full/max/0/default.jpg?im=Crop%2Crect%3D%281201%2C1373%2C1480%2C832%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/hamilton/india-colours-narendra-modi-canada-visit-9.7457517",
@@ -768,11 +831,18 @@
           "image": "https://i.cbc.ca/ais/315431d8-2d00-4fa7-b07d-bbdc7b35d46f,1796943480101/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C748%2C5712%2C3213%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-struck-and-killed-by-school-bus-9.7457149",
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-killed-in-collision-with-school-bus-9.7457149",
           "title": "Alberta town grieves 2 young brothers fatally struck in crosswalk by school bus",
           "published": "2026-12-11T13:55:23.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-struck-and-killed-by-school-bus-9.7457149",
-          "image": "https://i.cbc.ca/ais/ffd84f08-d7f2-498b-859e-82a15edc629e,1796996142248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C966%2C543%29%3B"
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-killed-in-collision-with-school-bus-9.7457149",
+          "image": "https://i.cbc.ca/ais/ab149789-24b8-473e-a1be-3d474ba6f0b6,1797023637836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1500%2C843%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/oakridge-ellisdon-charges-prosecution-9.7454851",
+          "title": "Contractor on multibillion-dollar Vancouver project charged with health and safety violations",
+          "published": "2026-12-11T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/oakridge-ellisdon-charges-prosecution-9.7454851",
+          "image": "https://i.cbc.ca/ais/61b888f9-bb04-409e-9130-095ca712bf86,1796850680629/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/manitoba/sex-assault-acquittal-appeals-court-9.7455837",
@@ -780,82 +850,89 @@
           "published": "2026-12-11T10:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/manitoba/sex-assault-acquittal-appeals-court-9.7455837",
           "image": "https://i.cbc.ca/ais/1.7062155,1702838718000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C152%2C3008%2C1692%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/sudbury/prayer-cochrane-council-meeting-9.7456618",
-          "title": "'Not done in bad faith': Mayor of northern Ontario town apologizes for prayer at inaugural meeting",
-          "published": "2026-12-11T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/sudbury/prayer-cochrane-council-meeting-9.7456618",
-          "image": "https://i.cbc.ca/ais/e784f1e8-446a-471c-ab4f-32b1d3a8eae2,1796941640468/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/n-w-t-files-dispute-with-alberta-over-oilsands-tailings-plans-9.7456963",
-          "title": "N.W.T. files dispute with Alberta over oilsands tailings plans",
-          "published": "2026-12-11T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/n-w-t-files-dispute-with-alberta-over-oilsands-tailings-plans-9.7456963",
-          "image": "https://i.cbc.ca/ais/1.7354345,1763692350746/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C410%2C5184%2C2916%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-detox-rehab-wait-times-9.7448531",
-          "title": "Gap between detox and rehab a huge hurdle to sobriety, says N.L. woman",
-          "published": "2026-12-11T09:30:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-detox-rehab-wait-times-9.7448531",
-          "image": "https://i.cbc.ca/ais/b7ea17ad-3d87-4cfb-89fa-44796746abbc,1796405423183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/frank-stronach-conviction-sentence-9.7453903",
-          "title": "Frank Stronach sentencing postponed",
-          "published": "2026-12-11T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/frank-stronach-conviction-sentence-9.7453903",
-          "image": "https://i.cbc.ca/ais/503a8985-16e7-4e04-b35f-a5cc8ac977ea,1796825625493/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C107%2C2054%2C1155%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/thunder-bay/ohrc-anti-indigenous-racism-health-care-9.7456461",
-          "title": "Ontario Human Rights Commission highlights anti-Indigenous racism in health-care system",
-          "published": "2026-12-11T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/thunder-bay/ohrc-anti-indigenous-racism-health-care-9.7456461",
-          "image": "https://i.cbc.ca/ais/57af8288-483f-4306-8d54-3faec994e40b,1796938491041/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/science/2026-geminid-meteor-shower-9.7455907",
-          "title": "How and when to watch the Geminids, the 'granddaddy' of meteor showers",
-          "published": "2026-12-11T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/science/2026-geminid-meteor-shower-9.7455907",
-          "image": "https://i.cbc.ca/ais/b1f111c8-e434-4290-a90f-29165aeeb84f,1796921798212/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C184%2C900%2C506%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/avi-lewis-ndp-leader-byelection-seat-house-of-commons-2027-9.7456500",
-          "title": "NDP Leader Avi Lewis says he's preparing to run for a seat in House of Commons",
-          "published": "2026-12-11T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/avi-lewis-ndp-leader-byelection-seat-house-of-commons-2027-9.7456500",
-          "image": "https://i.cbc.ca/ais/b8481d03-fd75-4ab8-8797-1349616556e2,1796938962836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C264%2C3500%2C1968%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/dollarama-groceries-inflation-shoppers-9.7456364",
-          "title": "Dollarama sees sales boom as shoppers in Canada cut back at major grocers",
-          "published": "2026-12-11T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/business/dollarama-groceries-inflation-shoppers-9.7456364",
-          "image": "https://i.cbc.ca/ais/477766f2-ad01-43bc-815b-87d25047d2c7,1796933089601/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
-          "title": "Federal officials to release details about board of inquiry investigating deadly fire at CFB Wainwright",
-          "published": "2026-12-11T04:13:37.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/federal-officials-inquiry-board-cfb-wainwright-fire-9.7456992",
-          "image": "https://i.cbc.ca/ais/6c5b3aeb-86bc-46b3-b96e-9c28f1e11a7b,1792310354877/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C430%2C8256%2C4644%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942",
-          "title": "Stellantis, Unifor, Ontario, federal government sign 3-year deal to redevelop Brampton assembly plant",
-          "published": "2026-12-11T01:50:20.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942",
-          "image": "https://i.cbc.ca/ais/f2765eb0-da67-4f4a-97ed-4a721416571c,1786734150949/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C433%2C5127%2C2883%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-11T20:59:15.717Z",
+      "checkedAt": "2026-12-12T09:46:53.761Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "published": "2026-12-12T07:42:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "published": "2026-12-12T07:37:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "published": "2026-12-12T06:02:14.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "published": "2026-12-12T03:54:14.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
+          "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+          "published": "2026-12-12T03:26:49.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "published": "2026-12-12T01:25:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+          "published": "2026-12-12T00:32:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "published": "2026-12-11T23:37:14.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
+          "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+          "published": "2026-12-11T23:09:01.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "published": "2026-12-11T20:56:01.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
+          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+          "published": "2026-12-11T19:32:10.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
           "title": "Eritreans flee to the mountains as military call-up intensifies",
@@ -864,11 +941,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-          "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-          "published": "2026-12-11T18:47:24.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
+          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+          "published": "2026-12-11T17:48:41.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
@@ -878,88 +955,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
-          "title": "What to know about the new US ban on popular hemp products",
-          "published": "2026-12-11T16:54:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
           "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
           "published": "2026-12-11T16:43:48.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-          "published": "2026-12-11T15:11:21.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8f6/live/7e670ce0-f544-11f1-9603-853cf5de6bc0.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-          "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-          "published": "2026-12-11T14:55:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
-          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-          "published": "2026-12-11T12:32:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "published": "2026-12-11T11:40:39.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "published": "2026-12-11T11:15:53.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-          "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-          "published": "2026-12-11T09:45:23.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce22/live/b3ba4080-f551-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
-          "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-          "published": "2026-12-11T08:58:59.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c33/live/804ccb00-f4cf-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
-          "title": "Cubans' mental health at breaking point as US blockade bites",
-          "published": "2026-12-11T06:03:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o",
-          "title": "Africa's $10bn startup boom in question as firms close shop",
-          "published": "2026-12-11T04:57:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/755e/live/5ee1a8a0-de90-11f1-9afe-1f03bfe02283.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "published": "2026-12-11T04:44:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg"
         }
       ]
     }
