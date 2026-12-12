@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-12T09:46:52.117Z",
+      "checkedAt": "2026-12-12T19:44:55.111Z",
       "items": [
         {
           "id": "R3o9NkmQPoU",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-12T09:46:52.205Z",
+      "checkedAt": "2026-12-12T19:44:55.134Z",
       "items": [
         {
           "id": "SlsRHCRxZHI",
@@ -159,8 +159,15 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-12T09:46:53.133Z",
+      "checkedAt": "2026-12-12T19:44:57.886Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/dawud-alston-21-took-imams-rifle-and-saved-his-mosque/",
+          "title": "Dawud Alston, 21, took imam’s rifle and saved his mosque",
+          "published": "2026-12-12T14:06:25.000Z",
+          "url": "https://www.muslimnetwork.tv/dawud-alston-21-took-imams-rifle-and-saved-his-mosque/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/images-34.jpeg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/new-east-turkestan-rules-entrench-chinas-ideological-control/",
           "title": "New East Turkestan rules entrench China’s ideological control",
@@ -200,8 +207,7 @@
           "id": "https://www.muslimnetwork.tv/2-killed-in-suspected-right-wing-terrorist-attack-targeting-muslim-community-in-wisconsin/",
           "title": "2 killed in suspected right-wing terrorist attack targeting Muslim community in Wisconsin",
           "published": "2026-12-12T07:53:27.000Z",
-          "url": "https://www.muslimnetwork.tv/2-killed-in-suspected-right-wing-terrorist-attack-targeting-muslim-community-in-wisconsin/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/05/AA-20260520-41435674-41435644-COMMUNITY_HOLDS_VIGIL_AFTER_DEADLY_MOSQUE_SHOOTING_IN_SAN_DIEGO.jpg"
+          "url": "https://www.muslimnetwork.tv/2-killed-in-suspected-right-wing-terrorist-attack-targeting-muslim-community-in-wisconsin/"
         },
         {
           "id": "https://www.muslimnetwork.tv/canada-targets-iran-with-fresh-sanctions/",
@@ -220,17 +226,11 @@
           "title": "Two years after Assad, millions of Syrian refugees hesitate",
           "published": "2026-12-11T20:41:50.000Z",
           "url": "https://www.muslimnetwork.tv/two-years-after-assad-millions-of-syrian-refugees-hesitate/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/",
-          "title": "Israeli forces detain young Syrian man amid incursion",
-          "published": "2026-12-11T20:40:06.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-young-syrian-man-amid-incursion/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-12T09:46:53.609Z",
+      "checkedAt": "2026-12-12T19:45:00.257Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-12T09:46:52.046Z",
+      "checkedAt": "2026-12-12T19:44:55.009Z",
       "items": [
         {
           "id": "Qvr-CjwwscQ",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-12T09:46:52.334Z",
+      "checkedAt": "2026-12-12T19:44:55.293Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-12T09:46:52.419Z",
+      "checkedAt": "2026-12-12T19:44:55.317Z",
       "items": [
         {
           "id": "6FicOeoIpLM",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-12T09:46:52.427Z",
+      "checkedAt": "2026-12-12T19:44:55.416Z",
       "items": [
         {
           "id": "3b45a_BrpLk",
@@ -744,8 +744,78 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-12T09:46:53.328Z",
+      "checkedAt": "2026-12-12T19:44:58.098Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/supervised-consumption-site-ban-unconstitutional-judge-says-9.7459164",
+          "title": "Judge deems Ontario's supervised consumption site ban unconstitutional",
+          "published": "2026-12-12T17:39:33.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/supervised-consumption-site-ban-unconstitutional-judge-says-9.7459164",
+          "image": "https://i.cbc.ca/ais/757cfc42-aa34-4a1a-bd69-45f5ba628d5a,1797096764741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C274%2C8358%2C4701%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573",
+          "title": "European Union makes critical-minerals mine near Prince George a strategic priority",
+          "published": "2026-12-12T14:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573",
+          "image": "https://i.cbc.ca/ais/cf3f701a-3603-493d-b5b6-49804172c10b,1797030903392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C54%2C546%2C307%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/christmas-tree-farms-lose-trees-to-drought-9.7455227",
+          "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
+          "published": "2026-12-12T13:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/christmas-tree-farms-lose-trees-to-drought-9.7455227",
+          "image": "https://i.cbc.ca/ais/df12f4a9-7d14-41d2-86c6-5547c98e0ed3,1797019928918/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1442%2C5272%2C2965%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/north/photos-from-1960s-kugaaruk-film-returned-to-community-after-decades-long-detour-9.7454636",
+          "title": "Photos from 1960s Kugaaruk film returned to community after decades-long detour",
+          "published": "2026-12-12T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/photos-from-1960s-kugaaruk-film-returned-to-community-after-decades-long-detour-9.7454636",
+          "image": "https://i.cbc.ca/ais/73223326-32bf-4cc0-99f1-357bce4d87f6,1796928902227/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C268%2C2856%2C1606%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/sco-waywayseecappo-review-9.7458053",
+          "title": "Case manager responsible for 4-year-old who died in care had 'little CFS experience': review",
+          "published": "2026-12-12T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/sco-waywayseecappo-review-9.7458053",
+          "image": "https://i.cbc.ca/ais/1.4546896,1663184857000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1000%2C562%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-saturday-dec-12-9.7458935",
+          "title": "Central Newfoundland begins to shovel out after first winter wallop of the season",
+          "published": "2026-12-12T10:48:15.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-saturday-dec-12-9.7458935",
+          "image": "https://i.cbc.ca/ais/23b2adfa-7366-4c7d-b093-e8522b77e576,1797097783759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/private-blood-clinics-see-surge-amid-nova-scotia-health-booking-crunch-9.7457529",
+          "title": "Private blood clinics see surge amid Nova Scotia Health booking crunch",
+          "published": "2026-12-12T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/private-blood-clinics-see-surge-amid-nova-scotia-health-booking-crunch-9.7457529",
+          "image": "https://i.cbc.ca/ais/ce931e8a-e8c0-4f66-a361-27b3a685792c,1797007224975/full/max/0/default.jpg?im=Crop%2Crect%3D%2875%2C0%2C1116%2C627%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/quebec-winter-tourism-financial-stakes-9.7449484",
+          "title": "The risky financial stakes of snow delays for Quebec winter tourism",
+          "published": "2026-12-12T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/quebec-winter-tourism-financial-stakes-9.7449484",
+          "image": "https://i.cbc.ca/ais/cbc95adf-e7b3-4ee7-a5e2-bf151ef90158,1796753140973/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/ontario-defibrillator-registry-non-profit-lawsuit-9.7457809",
+          "title": "Ontario gave a non-profit $2M for a defibrillator registry. 2 years later, its owners are fighting in court",
+          "published": "2026-12-12T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/ontario-defibrillator-registry-non-profit-lawsuit-9.7457809",
+          "image": "https://i.cbc.ca/ais/4bdf640f-ee66-470e-ba58-5ab28a88e8d7,1797013361030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C694%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/mpox-increase-cases-montreal-9.7457958",
+          "title": "Mpox cases in Montreal are rising. But doctors, outreach workers say there’s no need to panic",
+          "published": "2026-12-12T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/mpox-increase-cases-montreal-9.7457958",
+          "image": "https://i.cbc.ca/ais/1.7268301,1721334161000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C621%2C4032%2C2268%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/player/play/9.7458688",
           "title": "Why Toronto stopped building condos | About That",
@@ -780,95 +850,88 @@
           "published": "2026-12-11T22:33:27.000Z",
           "url": "https://www.cbc.ca/news/canada/montreal/netflix-malbaie-quebec-french-language-series-9.7458271",
           "image": "https://i.cbc.ca/ais/6fae45ab-c70f-479d-a9b0-5b738ab6f3a3,1797025720732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5760%2C3240%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/guns-and-pokemon-cards-seized-in-province-wide-drug-bust-9.7457884",
-          "title": "Criminals used over $20K in Pokémon, trading cards to hold drug trafficking money, police in Ontario say",
-          "published": "2026-12-11T20:48:47.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/guns-and-pokemon-cards-seized-in-province-wide-drug-bust-9.7457884",
-          "image": "https://i.cbc.ca/ais/ff7160e1-ac97-42ab-b0ef-ace04dea3a7a,1797023971356/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/ottawa/king-resentenced-9.7457989",
-          "title": "Crown seeks 5 years in prison for convoy organizer Pat King",
-          "published": "2026-12-11T20:27:57.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/king-resentenced-9.7457989",
-          "image": "https://i.cbc.ca/ais/1.7462753,1739983118000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/edmonton-man-who-left-dying-girlfriend-in-septic-tank-handed-10-year-sentence-9.7458087",
-          "title": "Edmonton man who left dying girlfriend in septic tank handed 10-year sentence",
-          "published": "2026-12-11T20:23:16.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-man-who-left-dying-girlfriend-in-septic-tank-handed-10-year-sentence-9.7458087",
-          "image": "https://i.cbc.ca/ais/1.7354561,1794618231087/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C7%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
-          "title": "What does Parks Canada save by cutting search and rescue dog program? About $19K a year",
-          "published": "2026-12-11T17:56:10.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
-          "image": "https://i.cbc.ca/ais/c5e1bd7f-1400-4d00-ad08-619f7cd5293d,1796946848657/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C1704%2C958%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatchewan/cody-chubey-verdict-murder-danielle-dobersheck-melfort-9.7457658",
-          "title": "'I will never forgive you,' murder victim's daughter tells her dad",
-          "published": "2026-12-11T17:31:05.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatchewan/cody-chubey-verdict-murder-danielle-dobersheck-melfort-9.7457658",
-          "image": "https://i.cbc.ca/ais/86fa002c-4aa6-4cd4-8057-f41a15b1613e,1797024163796/full/max/0/default.jpg?im=Crop%2Crect%3D%281201%2C1373%2C1480%2C832%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/hamilton/india-colours-narendra-modi-canada-visit-9.7457517",
-          "title": "Niagara Falls to be lit orange, white and green on Friday night in honour of Indian PM's controversial visit",
-          "published": "2026-12-11T17:28:06.000Z",
-          "url": "https://www.cbc.ca/news/canada/hamilton/india-colours-narendra-modi-canada-visit-9.7457517",
-          "image": "https://i.cbc.ca/ais/1.4002038,1488240212000/full/max/0/default.jpg?im=Crop%2Crect%3D%28463%2C210%2C3537%2C1989%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/thunder-bay/neskantaga-first-nation-queens-park-9.7456659",
-          "title": "Neskantaga First Nation leaders say 'we refuse to be puppets' to bills fast-tracking development in Ontario",
-          "published": "2026-12-11T15:23:05.000Z",
-          "url": "https://www.cbc.ca/news/canada/thunder-bay/neskantaga-first-nation-queens-park-9.7456659",
-          "image": "https://i.cbc.ca/ais/315431d8-2d00-4fa7-b07d-bbdc7b35d46f,1796943480101/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C748%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-killed-in-collision-with-school-bus-9.7457149",
-          "title": "Alberta town grieves 2 young brothers fatally struck in crosswalk by school bus",
-          "published": "2026-12-11T13:55:23.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-town-grieves-after-2-young-brothers-killed-in-collision-with-school-bus-9.7457149",
-          "image": "https://i.cbc.ca/ais/ab149789-24b8-473e-a1be-3d474ba6f0b6,1797023637836/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1500%2C843%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/oakridge-ellisdon-charges-prosecution-9.7454851",
-          "title": "Contractor on multibillion-dollar Vancouver project charged with health and safety violations",
-          "published": "2026-12-11T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/oakridge-ellisdon-charges-prosecution-9.7454851",
-          "image": "https://i.cbc.ca/ais/61b888f9-bb04-409e-9130-095ca712bf86,1796850680629/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/sex-assault-acquittal-appeals-court-9.7455837",
-          "title": "Sex assault acquittal overturned by Manitoba appeals court after judge 'inserted doubt' into evidence",
-          "published": "2026-12-11T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/sex-assault-acquittal-appeals-court-9.7455837",
-          "image": "https://i.cbc.ca/ais/1.7062155,1702838718000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C152%2C3008%2C1692%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-12T09:46:53.761Z",
+      "checkedAt": "2026-12-12T19:45:00.353Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "published": "2026-12-12T19:36:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "published": "2026-12-12T19:03:04.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "published": "2026-12-12T18:35:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "published": "2026-12-12T18:15:40.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo",
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "published": "2026-12-12T17:59:21.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "published": "2026-12-12T14:21:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "published": "2026-12-12T13:56:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "published": "2026-12-12T12:44:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "published": "2026-12-12T11:33:13.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "published": "2026-12-12T11:14:55.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
           "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
           "published": "2026-12-12T07:42:08.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "published": "2026-12-12T07:37:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
@@ -878,25 +941,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "published": "2026-12-12T03:54:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
           "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
           "published": "2026-12-12T03:26:49.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "published": "2026-12-12T01:25:30.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
@@ -911,55 +960,6 @@
           "published": "2026-12-11T23:37:14.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
-          "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-          "published": "2026-12-11T23:09:01.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "published": "2026-12-11T20:56:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
-          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-          "published": "2026-12-11T19:32:10.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
-          "published": "2026-12-11T18:56:18.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
-          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-          "published": "2026-12-11T17:48:41.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "published": "2026-12-11T17:03:26.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-          "published": "2026-12-11T16:43:48.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg"
         }
       ]
     }
