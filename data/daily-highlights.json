@@ -1453,6 +1453,33 @@
           "image": "/media/community-friends.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T19:11:55.536Z",
+      "items": [
+        {
+          "id": "69a06e9f5c25",
+          "kind": "guide",
+          "title": "Find mosques and halal food near you",
+          "summary": "Use MIC’s area search and optional location to discover nearby places, starting in the GTA.",
+          "url": "/guides/find-mosques-halal-food-near-you",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/prayer-space.jpg"
+        },
+        {
+          "id": "fa6594fd3325",
+          "kind": "talk",
+          "title": "How do I know that it's my period?",
+          "summary": "Make time for a recent conversation from Dr. Haifaa Younis. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=OmJ7CEyRgDc",
+          "sourceId": "haifaa",
+          "source": "Dr. Haifaa Younis",
+          "image": "https://i.ytimg.com/vi/OmJ7CEyRgDc/hqdefault.jpg",
+          "published": "2026-12-13T15:04:28.000Z"
+        }
+      ]
     }
   ]
 }

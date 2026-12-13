@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-13T04:42:12.131Z",
+      "checkedAt": "2026-12-13T19:11:50.529Z",
       "items": [
         {
           "id": "R3o9NkmQPoU",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-13T04:42:12.244Z",
+      "checkedAt": "2026-12-13T19:11:50.543Z",
       "items": [
         {
           "id": "SlsRHCRxZHI",
@@ -145,7 +145,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-13T04:42:13.972Z",
+      "checkedAt": "2026-12-13T19:11:52.953Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/dawud-alston-21-took-imams-rifle-and-saved-his-mosque/",
@@ -216,8 +216,15 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-13T04:42:14.166Z",
+      "checkedAt": "2026-12-13T19:11:55.267Z",
       "items": [
+        {
+          "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
+          "title": "Tributes Abound For Martyred Volunteer Who Fought Terror attack On Milwaukee Mosque",
+          "published": "2026-12-13T04:23:57.000Z",
+          "url": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
+          "image": "https://muslimmatters.org/wp-content/uploads/fitterer-1-180x300.jpg"
+        },
         {
           "id": "https://muslimmatters.org/2026/12/04/selective-conscience-why-muslim-american-advocates-can-no-longer-look-away-from-pakistan/",
           "title": "Selective Conscience: Why Muslim American Advocates Can No Longer Look Away from Pakistan",
@@ -279,18 +286,11 @@
           "published": "2026-09-27T01:48:57.000Z",
           "url": "https://muslimmatters.org/2026/09/26/criticism-for-canadas-conflation-of-anti-zionism-with-anti-semitism/",
           "image": "https://muslimmatters.org/wp-content/uploads/avilewis-300x226.jpg"
-        },
-        {
-          "id": "https://muslimmatters.org/2026/09/26/invisible-heroes-muslim-immigrants-and-refugees-in-our-community/",
-          "title": "Invisible Heroes: Muslim Immigrants And Refugees In Our Community",
-          "published": "2026-09-26T16:00:44.000Z",
-          "url": "https://muslimmatters.org/2026/09/26/invisible-heroes-muslim-immigrants-and-refugees-in-our-community/",
-          "image": "https://muslimmatters.org/wp-content/uploads/40_39.png"
         }
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-13T04:42:12.067Z",
+      "checkedAt": "2026-12-13T19:11:50.428Z",
       "items": [
         {
           "id": "Qvr-CjwwscQ",
@@ -400,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-13T04:42:12.375Z",
+      "checkedAt": "2026-12-13T19:11:50.629Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -510,8 +510,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-13T04:42:12.382Z",
+      "checkedAt": "2026-12-13T19:11:50.637Z",
       "items": [
+        {
+          "id": "OmJ7CEyRgDc",
+          "title": "How do I know that it's my period?",
+          "published": "2026-12-13T15:04:28.000Z",
+          "url": "https://www.youtube.com/watch?v=OmJ7CEyRgDc",
+          "image": "https://i.ytimg.com/vi/OmJ7CEyRgDc/hqdefault.jpg"
+        },
         {
           "id": "6FicOeoIpLM",
           "title": "Join Shaykha for Umrah in the New Year!",
@@ -609,18 +616,11 @@
           "published": "2026-11-05T20:00:25.000Z",
           "url": "https://www.youtube.com/watch?v=iseuyCGETgs",
           "image": "https://i.ytimg.com/vi/iseuyCGETgs/hqdefault.jpg"
-        },
-        {
-          "id": "rspoLMvkacM",
-          "title": "Washing the Deceased: Would You Know How to Do It? | Dr Haifaa Younis | Jannah Institute",
-          "published": "2026-11-05T05:00:34.000Z",
-          "url": "https://www.youtube.com/watch?v=rspoLMvkacM",
-          "image": "https://i.ytimg.com/vi/rspoLMvkacM/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-13T04:42:12.451Z",
+      "checkedAt": "2026-12-13T19:11:50.792Z",
       "items": [
         {
           "id": "A5z8LI79cpQ",
@@ -730,131 +730,180 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-13T04:42:14.071Z",
+      "checkedAt": "2026-12-13T19:11:53.036Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/montreal-college-student-to-be-deported-before-graduating-9.7459671",
+          "title": "Montreal college student to be deported before graduating",
+          "published": "2026-12-13T17:35:18.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/montreal-college-student-to-be-deported-before-graduating-9.7459671",
+          "image": "https://i.cbc.ca/ais/6ead8f62-de0c-43c0-94ef-12ca2835833b,1797168355196/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/serval-cat-trapped-after-several-days-on-the-loose-in-halifax-neighbourhood-9.7459789",
+          "title": "Serval cat trapped after several days on the loose in Halifax neighbourhood",
+          "published": "2026-12-13T16:18:42.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/serval-cat-trapped-after-several-days-on-the-loose-in-halifax-neighbourhood-9.7459789",
+          "image": "https://i.cbc.ca/ais/afc1d5cc-3bab-4921-9ed3-7dfe5db3b69d,1797178088890/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/prince-edward-island/pei-west-prince-rcmp-investigation-suspected-drug-lab-9.7459680",
+          "title": "Residences evacuated as P.E.I. RCMP dismantle suspected meth lab",
+          "published": "2026-12-13T14:07:41.000Z",
+          "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-west-prince-rcmp-investigation-suspected-drug-lab-9.7459680",
+          "image": "https://i.cbc.ca/ais/d52a71ee-6d2b-479a-a260-c0e2830d3f2d,1797183361605/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C146%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/volleyball-coach-quits-over-families-being-priced-out-9.7455145",
+          "title": "Cost of playing on school teams increasingly out of reach for some kids: B.C. volleyball coach",
+          "published": "2026-12-13T13:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/volleyball-coach-quits-over-families-being-priced-out-9.7455145",
+          "image": "https://i.cbc.ca/ais/bee8dc0a-4b07-49dc-a77a-a5b780a089f0,1797001366690/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C36%2C720%2C405%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/hinton-shelter-closed-rural-funding-federal-homelessness-9.7458020",
+          "title": "Rural funding gap left this Alberta town without a homeless shelter",
+          "published": "2026-12-13T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/hinton-shelter-closed-rural-funding-federal-homelessness-9.7458020",
+          "image": "https://i.cbc.ca/ais/a46f9333-4439-4029-83af-0c6ec447878f,1797017391876/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/menopause-medication-shortage-9.7455980",
+          "title": "National menopause medication shortage leaves Manitoba patients counting patches, seeking alternatives",
+          "published": "2026-12-13T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/menopause-medication-shortage-9.7455980",
+          "image": "https://i.cbc.ca/ais/06d9197f-f18d-41ab-9b14-6a3f7040d9f4,1796926034459/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/mn-s-annual-assembly-9.7457175",
+          "title": "Métis Nation–Saskatchewan holding annual general assembly after 6-year hiatus",
+          "published": "2026-12-13T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/mn-s-annual-assembly-9.7457175",
+          "image": "https://i.cbc.ca/ais/4efdaa06-b8a5-4203-8643-6c6014c71ed4,1797002404378/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/calgary-police-extortion-progress-december-9.7457773",
+          "title": "Calgary police chief says South Asian extortions have stopped. Community says it’s a relief",
+          "published": "2026-12-13T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/calgary-police-extortion-progress-december-9.7457773",
+          "image": "https://i.cbc.ca/ais/8dcff3a7-5e5a-49a5-a29f-dc48d6d9aed6,1775570910371/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/first-responders-death-notifications-ai-training-9.7457456",
+          "title": "New AI training helps Winnipeg first responders learn to deliver tough news to grieving families",
+          "published": "2026-12-13T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/first-responders-death-notifications-ai-training-9.7457456",
+          "image": "https://i.cbc.ca/ais/ffc744bd-5d9b-4622-83fe-02f94b2f61e1,1797006206913/full/max/0/default.jpg?im=Crop%2Crect%3D%28360%2C94%2C1526%2C858%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/rum-newfoundland-labrador-history-atlantic-voice-9.7457103",
+          "title": "What a bygone era of rum says about N.L. — then and now",
+          "published": "2026-12-13T09:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/rum-newfoundland-labrador-history-atlantic-voice-9.7457103",
+          "image": "https://i.cbc.ca/ais/f1243102-b9e4-4f79-8b25-d3af516f9d69,1797001921058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C189%2C2016%2C1134%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/hamilton/food-for-life-make-the-season-kind-9.7457956",
+          "title": "Inside the industrial effort to feed Halton and Hamilton residents amid rising food insecurity",
+          "published": "2026-12-13T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/hamilton/food-for-life-make-the-season-kind-9.7457956",
+          "image": "https://i.cbc.ca/ais/0130b238-a63b-43c5-80db-8fa8a62b1e14,1797016166169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4240%2C2385%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/if-this-quebec-woman-were-a-man-her-childhood-sexual-abuser-would-face-more-prison-time-9.7456069",
+          "title": "If this Quebec woman were a man, her childhood sex abuser would have faced more prison time",
+          "published": "2026-12-13T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/if-this-quebec-woman-were-a-man-her-childhood-sexual-abuser-would-face-more-prison-time-9.7456069",
+          "image": "https://i.cbc.ca/ais/ed9d8dd0-faba-42bf-93e2-beeeaa44fef8,1797183739518/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301",
+          "title": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
+          "published": "2026-12-13T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301",
+          "image": "https://i.cbc.ca/ais/ffc33307-bd21-4dc6-81fa-44686bd3db1f,1797111038212/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C71%2C4094%2C2302%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/permanent-daylight-time-ski-9.7459411",
+          "title": "Darker mornings, later starts: How permanent daylight time is changing B.C. ski days",
+          "published": "2026-12-13T01:14:30.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/permanent-daylight-time-ski-9.7459411",
+          "image": "https://i.cbc.ca/ais/6d89aea2-9f3c-4dd1-ae3f-3b042e0a6418,1797122319225/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C5240%2C2947%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/north/power-outage-yellowknife-9.7459454",
           "title": "Power restored to all areas of Yellowknife",
           "published": "2026-12-13T00:34:14.000Z",
           "url": "https://www.cbc.ca/news/canada/north/power-outage-yellowknife-9.7459454",
           "image": "https://i.cbc.ca/ais/1.7397604,1732919139000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C364%2C5184%2C2916%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/ai-psychosis-9.7459307",
-          "title": "What is AI psychosis and who is vulnerable?",
-          "published": "2026-12-12T22:12:42.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/ai-psychosis-9.7459307",
-          "image": "https://i.cbc.ca/ais/0dc0cb5d-4ba3-4fc0-a0f2-7fd82afa9ee5,1797111901898/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C182%2C3500%2C1968%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/winnipeg-chinese-community-rallies-nyc-subway-attack-9.7459195",
-          "title": "Winnipeg's Chinese community rallies in support of man killed after NYC subway attack",
-          "published": "2026-12-12T22:08:13.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-chinese-community-rallies-nyc-subway-attack-9.7459195",
-          "image": "https://i.cbc.ca/ais/0e65367d-91cb-4f24-b636-c98c08d55286,1797114763592/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C2892%2C1626%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/supervised-consumption-site-ban-unconstitutional-judge-says-9.7459164",
-          "title": "Judge deems Ontario's supervised consumption site ban unconstitutional",
-          "published": "2026-12-12T17:39:33.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/supervised-consumption-site-ban-unconstitutional-judge-says-9.7459164",
-          "image": "https://i.cbc.ca/ais/757cfc42-aa34-4a1a-bd69-45f5ba628d5a,1797096764741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C274%2C8358%2C4701%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573",
-          "title": "European Union makes critical-minerals mine near Prince George a strategic priority",
-          "published": "2026-12-12T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573",
-          "image": "https://i.cbc.ca/ais/cf3f701a-3603-493d-b5b6-49804172c10b,1797030903392/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C54%2C546%2C307%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/christmas-tree-farms-lose-trees-to-drought-9.7455227",
-          "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
-          "published": "2026-12-12T13:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/christmas-tree-farms-lose-trees-to-drought-9.7455227",
-          "image": "https://i.cbc.ca/ais/df12f4a9-7d14-41d2-86c6-5547c98e0ed3,1797019928918/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1442%2C5272%2C2965%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/photos-from-1960s-kugaaruk-film-returned-to-community-after-decades-long-detour-9.7454636",
-          "title": "Photos from 1960s Kugaaruk film returned to community after decades-long detour",
-          "published": "2026-12-12T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/photos-from-1960s-kugaaruk-film-returned-to-community-after-decades-long-detour-9.7454636",
-          "image": "https://i.cbc.ca/ais/73223326-32bf-4cc0-99f1-357bce4d87f6,1796928902227/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C268%2C2856%2C1606%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/sco-waywayseecappo-review-9.7458053",
-          "title": "Case manager responsible for 4-year-old who died in care had 'little CFS experience': review",
-          "published": "2026-12-12T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/sco-waywayseecappo-review-9.7458053",
-          "image": "https://i.cbc.ca/ais/1.4546896,1663184857000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1000%2C562%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-saturday-dec-12-9.7458935",
-          "title": "Central Newfoundland begins to shovel out after first winter wallop of the season",
-          "published": "2026-12-12T10:48:15.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/winter-storm-saturday-dec-12-9.7458935",
-          "image": "https://i.cbc.ca/ais/23b2adfa-7366-4c7d-b093-e8522b77e576,1797097783759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/private-blood-clinics-see-surge-amid-nova-scotia-health-booking-crunch-9.7457529",
-          "title": "Private blood clinics see surge amid Nova Scotia Health booking crunch",
-          "published": "2026-12-12T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/private-blood-clinics-see-surge-amid-nova-scotia-health-booking-crunch-9.7457529",
-          "image": "https://i.cbc.ca/ais/ce931e8a-e8c0-4f66-a361-27b3a685792c,1797007224975/full/max/0/default.jpg?im=Crop%2Crect%3D%2875%2C0%2C1116%2C627%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/quebec-winter-tourism-financial-stakes-9.7449484",
-          "title": "The risky financial stakes of snow delays for Quebec winter tourism",
-          "published": "2026-12-12T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-winter-tourism-financial-stakes-9.7449484",
-          "image": "https://i.cbc.ca/ais/cbc95adf-e7b3-4ee7-a5e2-bf151ef90158,1796753140973/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/ontario-defibrillator-registry-non-profit-lawsuit-9.7457809",
-          "title": "Ontario gave a non-profit $2M for a defibrillator registry. 2 years later, its owners are fighting in court",
-          "published": "2026-12-12T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/ontario-defibrillator-registry-non-profit-lawsuit-9.7457809",
-          "image": "https://i.cbc.ca/ais/4bdf640f-ee66-470e-ba58-5ab28a88e8d7,1797013361030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C694%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/mpox-increase-cases-montreal-9.7457958",
-          "title": "Mpox cases in Montreal are rising. But doctors, outreach workers say there’s no need to panic",
-          "published": "2026-12-12T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/mpox-increase-cases-montreal-9.7457958",
-          "image": "https://i.cbc.ca/ais/1.7268301,1721334161000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C621%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/player/play/9.7458688",
-          "title": "Why Toronto stopped building condos | About That",
-          "published": "2026-12-12T00:24:47.000Z",
-          "url": "https://www.cbc.ca/player/play/9.7458688",
-          "image": "https://i.cbc.ca/ais/7f8e5143-360f-4912-867f-4dac4ec6c4c8,1797033667488/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/ottawa/ottawa-raccoon-stuck-in-boarded-up-window-finally-back-on-solid-ground-9.7458610",
-          "title": "Ottawa raccoon stuck in boarded-up window finally back on solid ground",
-          "published": "2026-12-11T23:51:51.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-raccoon-stuck-in-boarded-up-window-finally-back-on-solid-ground-9.7458610",
-          "image": "https://i.cbc.ca/ais/eae52353-8c90-4569-9fdd-e127d8662858,1797028187191/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-13T04:42:14.292Z",
+      "checkedAt": "2026-12-13T19:11:55.415Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
-          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "published": "2026-12-13T02:09:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
+          "title": "TV actor Lee Majors dies aged 87",
+          "published": "2026-12-13T16:43:12.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "published": "2026-12-13T11:33:40.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "published": "2026-12-13T10:38:08.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+          "title": "What we know about the deadly Serbia factory blast",
+          "published": "2026-12-13T06:34:05.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "published": "2026-12-13T04:13:21.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "published": "2026-12-13T03:36:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "published": "2026-12-13T02:25:54.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
-          "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
           "published": "2026-12-13T00:33:20.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "published": "2026-12-13T00:27:57.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
@@ -862,6 +911,13 @@
           "published": "2026-12-13T00:13:23.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
+          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "published": "2026-12-13T00:02:27.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
@@ -885,67 +941,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "published": "2026-12-12T18:35:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo",
-          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-          "published": "2026-12-12T17:59:21.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
           "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
           "published": "2026-12-12T14:21:38.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-          "published": "2026-12-12T13:56:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "published": "2026-12-12T12:44:39.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "published": "2026-12-12T11:33:13.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "published": "2026-12-12T11:14:55.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
-          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-          "published": "2026-12-12T07:42:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "published": "2026-12-12T06:02:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
         }
       ]
     }
