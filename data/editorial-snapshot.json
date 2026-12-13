@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-13T19:11:50.529Z",
+      "checkedAt": "2026-12-13T21:57:46.669Z",
       "items": [
         {
           "id": "R3o9NkmQPoU",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-13T19:11:50.543Z",
+      "checkedAt": "2026-12-13T21:57:46.706Z",
       "items": [
         {
           "id": "SlsRHCRxZHI",
@@ -145,7 +145,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-13T19:11:52.953Z",
+      "checkedAt": "2026-12-13T21:57:48.997Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/dawud-alston-21-took-imams-rifle-and-saved-his-mosque/",
@@ -216,7 +216,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-13T19:11:55.267Z",
+      "checkedAt": "2026-12-13T21:57:49.532Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -290,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-13T19:11:50.428Z",
+      "checkedAt": "2026-12-13T21:57:46.592Z",
       "items": [
         {
           "id": "Qvr-CjwwscQ",
@@ -400,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-13T19:11:50.629Z",
+      "checkedAt": "2026-12-13T21:57:46.794Z",
       "items": [
         {
           "id": "2ODO42GnrI4",
@@ -510,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-13T19:11:50.637Z",
+      "checkedAt": "2026-12-13T21:57:46.806Z",
       "items": [
         {
           "id": "OmJ7CEyRgDc",
@@ -620,7 +620,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-13T19:11:50.792Z",
+      "checkedAt": "2026-12-13T21:57:46.815Z",
       "items": [
         {
           "id": "A5z8LI79cpQ",
@@ -730,8 +730,22 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-13T19:11:53.036Z",
+      "checkedAt": "2026-12-13T21:57:49.192Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070",
+          "title": "Former PM Paul Martin, remembered for balancing federal budget, is dead at 88",
+          "published": "2026-12-13T21:33:18.000Z",
+          "url": "https://www.cbc.ca/news/politics/paul-martin-former-prime-minister-dead-88-years-old-9.7460070",
+          "image": "https://i.cbc.ca/ais/4c4df57f-01ac-4085-a96e-a90fdb0ff1b6,1797197067466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C69%2C4214%2C2370%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/stabbing-abbotsford-prison-9.7459965",
+          "title": "Two inmates, one guard injured in Abbotsford, B.C., prison stabbing",
+          "published": "2026-12-13T18:42:44.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/stabbing-abbotsford-prison-9.7459965",
+          "image": "https://i.cbc.ca/ais/4773510a-caa6-43f0-853c-5f9bb721006c,1797186765714/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C347%2C6661%2C3746%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/montreal/montreal-college-student-to-be-deported-before-graduating-9.7459671",
           "title": "Montreal college student to be deported before graduating",
@@ -752,6 +766,13 @@
           "published": "2026-12-13T14:07:41.000Z",
           "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-west-prince-rcmp-investigation-suspected-drug-lab-9.7459680",
           "image": "https://i.cbc.ca/ais/d52a71ee-6d2b-479a-a260-c0e2830d3f2d,1797183361605/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C146%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/fogo-island-storm-9.7459668",
+          "title": "It could be days before power is restored to Fogo Island after winter storm, says mayor",
+          "published": "2026-12-13T13:57:20.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/fogo-island-storm-9.7459668",
+          "image": "https://i.cbc.ca/ais/d4df4d78-9c47-487e-b6fa-6fbff8e6ede8,1797169490140/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C415%2C1179%2C663%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/volleyball-coach-quits-over-families-being-priced-out-9.7455145",
@@ -815,33 +836,40 @@
           "published": "2026-12-13T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/montreal/if-this-quebec-woman-were-a-man-her-childhood-sexual-abuser-would-face-more-prison-time-9.7456069",
           "image": "https://i.cbc.ca/ais/ed9d8dd0-faba-42bf-93e2-beeeaa44fef8,1797183739518/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301",
-          "title": "Supreme Court ruling on case of random police stops in Quebec coming Dec. 18",
-          "published": "2026-12-13T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/supreme-court-of-canada-to-rule-on-quebec-random-stops-case-9.7459301",
-          "image": "https://i.cbc.ca/ais/ffc33307-bd21-4dc6-81fa-44686bd3db1f,1797111038212/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C71%2C4094%2C2302%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/permanent-daylight-time-ski-9.7459411",
-          "title": "Darker mornings, later starts: How permanent daylight time is changing B.C. ski days",
-          "published": "2026-12-13T01:14:30.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/permanent-daylight-time-ski-9.7459411",
-          "image": "https://i.cbc.ca/ais/6d89aea2-9f3c-4dd1-ae3f-3b042e0a6418,1797122319225/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C5240%2C2947%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/power-outage-yellowknife-9.7459454",
-          "title": "Power restored to all areas of Yellowknife",
-          "published": "2026-12-13T00:34:14.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/power-outage-yellowknife-9.7459454",
-          "image": "https://i.cbc.ca/ais/1.7397604,1732919139000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C364%2C5184%2C2916%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-13T19:11:55.415Z",
+      "checkedAt": "2026-12-13T21:57:49.663Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "published": "2026-12-13T20:59:41.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo",
+          "title": "Journey drummer Deen Castronovo dies aged 62",
+          "published": "2026-12-13T20:10:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "published": "2026-12-13T19:22:18.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "published": "2026-12-13T19:02:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4aa/live/52a78b60-f540-11f1-8195-9b194497d3ab.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
           "title": "TV actor Lee Majors dies aged 87",
@@ -862,13 +890,6 @@
           "published": "2026-12-13T10:38:08.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
-          "title": "What we know about the deadly Serbia factory blast",
-          "published": "2026-12-13T06:34:05.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
@@ -906,13 +927,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-          "published": "2026-12-13T00:13:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
           "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
           "published": "2026-12-13T00:02:27.000Z",
@@ -932,20 +946,6 @@
           "published": "2026-12-12T19:36:43.000Z",
           "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-          "title": "Belgium's prime minister resigns after failed budget negotiations",
-          "published": "2026-12-12T19:03:04.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "published": "2026-12-12T14:21:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
         }
       ]
     }
