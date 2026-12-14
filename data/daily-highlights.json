@@ -1480,6 +1480,33 @@
           "published": "2026-12-13T15:04:28.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-14T14:33:10.058Z",
+      "items": [
+        {
+          "id": "c438da8f8f32",
+          "kind": "news",
+          "title": "Dawud Alston, 21, took imam’s rifle and saved his mosque",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/dawud-alston-21-took-imams-rifle-and-saved-his-mosque/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/images-34.jpeg",
+          "published": "2026-12-12T14:06:25.000Z"
+        },
+        {
+          "id": "5a7ad270d01b",
+          "kind": "guide",
+          "title": "Give your skills and small business a community home",
+          "summary": "A practical guide to creating a community marketplace offering and what happens after you submit it.",
+          "url": "/guides/share-your-business-on-mic",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/shared-table.jpg"
+        }
+      ]
     }
   ]
 }
