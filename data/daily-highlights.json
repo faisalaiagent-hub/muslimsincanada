@@ -1507,6 +1507,34 @@
           "image": "/media/shared-table.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-15T14:11:22.301Z",
+      "items": [
+        {
+          "id": "8fcb2db52461",
+          "kind": "talk",
+          "title": "Lesson 50- Book of Purification - [Hadith 537-544] -Mishkat al-Masabih -Shaykh Ilyas Patel",
+          "summary": "Make time for a recent conversation from Faraz Rabbani & SeekersGuidance. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=Ozaza3GsNIo",
+          "sourceId": "seekers",
+          "source": "Faraz Rabbani & SeekersGuidance",
+          "image": "https://i.ytimg.com/vi/Ozaza3GsNIo/hqdefault.jpg",
+          "published": "2026-12-15T14:04:29.000Z"
+        },
+        {
+          "id": "2b37c4aea712",
+          "kind": "news",
+          "title": "Pakistani students win Future Innovators title at robot olympiad",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/pakistani-students-win-future-innovators-title-at-robot-olympiad/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-pavel-danilyuk-8294792.jpg",
+          "published": "2026-12-15T10:02:28.000Z"
+        }
+      ]
     }
   ]
 }
