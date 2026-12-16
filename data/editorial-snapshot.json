@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-16T08:43:07.560Z",
+      "checkedAt": "2026-12-16T15:27:14.506Z",
       "items": [
+        {
+          "id": "1qEbmHgqTCQ",
+          "title": "Lesson 51- Book of Purification - [Hadith 545-556] -Mishkat al-Masabih -Shaykh Ilyas Patel",
+          "published": "2026-12-16T14:02:12.000Z",
+          "url": "https://www.youtube.com/watch?v=1qEbmHgqTCQ",
+          "image": "https://i.ytimg.com/vi/1qEbmHgqTCQ/hqdefault.jpg"
+        },
         {
           "id": "Ozaza3GsNIo",
           "title": "50 - Book of Purification - [Hadith 537-544] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,18 +108,11 @@
           "published": "2026-11-24T03:43:09.000Z",
           "url": "https://www.youtube.com/watch?v=iTVnxIlNZjg",
           "image": "https://i.ytimg.com/vi/iTVnxIlNZjg/hqdefault.jpg"
-        },
-        {
-          "id": "eNFkZ3oraiI",
-          "title": "721 - Sura al-Shuʿaraʾ - 21 - 29 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
-          "published": "2026-11-23T20:27:12.000Z",
-          "url": "https://www.youtube.com/watch?v=eNFkZ3oraiI",
-          "image": "https://i.ytimg.com/vi/eNFkZ3oraiI/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-16T08:43:07.584Z",
+      "checkedAt": "2026-12-16T15:27:14.523Z",
       "items": [
         {
           "id": "p83S2b-7TkI",
@@ -145,78 +145,78 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-16T08:43:13.026Z",
+      "checkedAt": "2026-12-16T15:27:20.935Z",
       "items": [
         {
-          "id": "https://www.muslimnetwork.tv/death-toll-in-india-coal-mine-blast-rises-to-18/",
-          "title": "Death toll in India coal mine blast rises to 18",
-          "published": "2026-12-16T06:53:41.000Z",
-          "url": "https://www.muslimnetwork.tv/death-toll-in-india-coal-mine-blast-rises-to-18/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/india-coalmine.webp"
+          "id": "https://www.muslimnetwork.tv/hundreds-of-muslims-forcibly-driven-out-of-indias-assam/",
+          "title": "Hundreds of Muslims forcibly driven out of India’s Assam",
+          "published": "2026-12-16T11:59:23.000Z",
+          "url": "https://www.muslimnetwork.tv/hundreds-of-muslims-forcibly-driven-out-of-indias-assam/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-srabon-shaikh-2165997233-41242756.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/us-to-send-troops-to-guantanamo-bay-as-pressure-on-cuba-mounts-report/",
-          "title": "US to send troops to Guantanamo Bay as pressure on Cuba mounts: report",
-          "published": "2026-12-16T06:45:18.000Z",
-          "url": "https://www.muslimnetwork.tv/us-to-send-troops-to-guantanamo-bay-as-pressure-on-cuba-mounts-report/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_225fb7d5d0dd94b64bc4b56cae08d101.webp"
+          "id": "https://www.muslimnetwork.tv/indias-rajasthan-passes-uniform-civil-code-overriding-muslim-personal-laws/",
+          "title": "India’s Rajasthan passes uniform civil code overriding Muslim personal laws",
+          "published": "2026-12-16T11:57:31.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-rajasthan-passes-uniform-civil-code-overriding-muslim-personal-laws/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-manishjangid-36470626.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/trump-claims-us-essentially-won-the-war-in-iran-vows-it-will-never-have-nuclear-weapon/",
-          "title": "Trump claims US ‘essentially won the war’ in Iran, vows it will ‘never’ have nuclear weapon",
-          "published": "2026-12-16T06:36:22.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-claims-us-essentially-won-the-war-in-iran-vows-it-will-never-have-nuclear-weapon/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260912-42449871-42449870-US_PRESIDENT_TRUMP_IN_DUBLIN.jpg"
+          "id": "https://www.muslimnetwork.tv/indias-muslim-law-board-mulls-citizenship-curbs-on-membership/",
+          "title": "India’s Muslim law board mulls citizenship curbs on membership",
+          "published": "2026-12-16T11:46:25.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-muslim-law-board-mulls-citizenship-curbs-on-membership/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Logo_of_All_India_Muslim_Personal_Law_Board.png"
         },
         {
-          "id": "https://www.muslimnetwork.tv/israeli-drone-strike-kills-palestinian-in-central-gaza/",
-          "title": "Israeli drone strike kills Palestinian in central Gaza",
-          "published": "2026-12-16T06:31:00.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-drone-strike-kills-palestinian-in-central-gaza/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260903-42378548-42378535-ISRAEL_LAUNCHES_DEADLY_AIRSTRIKE_ON_GAZA_DESPITE_CEASEFIRE.jpg"
+          "id": "https://www.muslimnetwork.tv/un-warns-of-renewed-genocide-calls-against-rohingya-in-burma/",
+          "title": "UN warns of renewed genocide calls against Rohingya in Burma",
+          "published": "2026-12-16T11:44:32.000Z",
+          "url": "https://www.muslimnetwork.tv/un-warns-of-renewed-genocide-calls-against-rohingya-in-burma/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/Heavy-rain-triggered-deadly-slope-collapses-across-three-refugee-camps-in-Coxs-Bazar-exposing-recurring-monsoon-risks-facing-displaced-Rohingya-families.webp"
         },
         {
-          "id": "https://www.muslimnetwork.tv/trump-qatari-prime-minister-discuss-middle-east-de-escalation-efforts/",
-          "title": "Trump, Qatari prime minister discuss Middle East de-escalation efforts",
-          "published": "2026-12-16T06:27:19.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-qatari-prime-minister-discuss-middle-east-de-escalation-efforts/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_a5699e92095cc94cc0730c98f954232f.webp"
+          "id": "https://www.muslimnetwork.tv/turkiye-seeks-strategic-role-as-digital-bridge-linking-europe-asia-and-middle-east/",
+          "title": "Türkiye seeks strategic role as digital bridge linking Europe, Asia and Middle East",
+          "published": "2026-12-16T11:42:22.000Z",
+          "url": "https://www.muslimnetwork.tv/turkiye-seeks-strategic-role-as-digital-bridge-linking-europe-asia-and-middle-east/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/digital-turkiye.webp"
         },
         {
-          "id": "https://www.muslimnetwork.tv/pakistani-students-win-future-innovators-title-at-robot-olympiad/",
-          "title": "Pakistani students win Future Innovators title at robot olympiad",
-          "published": "2026-12-15T10:02:28.000Z",
-          "url": "https://www.muslimnetwork.tv/pakistani-students-win-future-innovators-title-at-robot-olympiad/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-pavel-danilyuk-8294792.jpg"
+          "id": "https://www.muslimnetwork.tv/turkiye-champions-independent-diplomacy-and-regional-cooperation-amid-global-polarization/",
+          "title": "Türkiye champions independent diplomacy and regional cooperation amid global polarization",
+          "published": "2026-12-16T11:39:43.000Z",
+          "url": "https://www.muslimnetwork.tv/turkiye-champions-independent-diplomacy-and-regional-cooperation-amid-global-polarization/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/turkiye.webp"
         },
         {
-          "id": "https://www.muslimnetwork.tv/uk-inquiry-to-examine-photos-in-afghan-civilian-deaths-case/",
-          "title": "UK inquiry to examine photos in Afghan civilian deaths case",
-          "published": "2026-12-15T09:27:49.000Z",
-          "url": "https://www.muslimnetwork.tv/uk-inquiry-to-examine-photos-in-afghan-civilian-deaths-case/"
+          "id": "https://www.muslimnetwork.tv/syria-grants-spacex-nationwide-license-for-starlink-internet/",
+          "title": "Syria grants SpaceX nationwide license for Starlink internet",
+          "published": "2026-12-16T11:31:02.000Z",
+          "url": "https://www.muslimnetwork.tv/syria-grants-spacex-nationwide-license-for-starlink-internet/"
         },
         {
-          "id": "https://www.muslimnetwork.tv/ilhan-omar-fires-back-as-attacks-on-her-identity-intensify/",
-          "title": "Ilhan Omar fires back as attacks on her identity intensify",
-          "published": "2026-12-15T09:26:34.000Z",
-          "url": "https://www.muslimnetwork.tv/ilhan-omar-fires-back-as-attacks-on-her-identity-intensify/"
+          "id": "https://www.muslimnetwork.tv/syrian-women-turn-ornamental-plants-into-home-businesses/",
+          "title": "Syrian women turn ornamental plants into home businesses",
+          "published": "2026-12-16T11:29:36.000Z",
+          "url": "https://www.muslimnetwork.tv/syrian-women-turn-ornamental-plants-into-home-businesses/"
         },
         {
-          "id": "https://www.muslimnetwork.tv/mamdani-islamophobia-rhetoric-creating-permission-structure/",
-          "title": "Mamdani: Islamophobia rhetoric creating ‘permission structure’",
-          "published": "2026-12-15T09:25:12.000Z",
-          "url": "https://www.muslimnetwork.tv/mamdani-islamophobia-rhetoric-creating-permission-structure/"
+          "id": "https://www.muslimnetwork.tv/moroccan-women-reclaim-their-place-in-traditional-melhoun-music/",
+          "title": "Moroccan women reclaim their place in traditional Melhoun music",
+          "published": "2026-12-16T11:28:13.000Z",
+          "url": "https://www.muslimnetwork.tv/moroccan-women-reclaim-their-place-in-traditional-melhoun-music/"
         },
         {
-          "id": "https://www.muslimnetwork.tv/congresswoman-grace-meng-warns-islamophobic-rhetoric-is-fueling-mosque-violence/",
-          "title": "Congresswoman Grace Meng warns Islamophobic rhetoric is fueling mosque violence",
-          "published": "2026-12-15T09:23:57.000Z",
-          "url": "https://www.muslimnetwork.tv/congresswoman-grace-meng-warns-islamophobic-rhetoric-is-fueling-mosque-violence/"
+          "id": "https://www.muslimnetwork.tv/morocco-appoints-ambassador-to-israel-prompting-hamas-condemnation/",
+          "title": "Morocco appoints ambassador to Israel, prompting Hamas condemnation",
+          "published": "2026-12-16T11:27:00.000Z",
+          "url": "https://www.muslimnetwork.tv/morocco-appoints-ambassador-to-israel-prompting-hamas-condemnation/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-16T08:43:13.651Z",
+      "checkedAt": "2026-12-16T15:27:29.694Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -243,8 +243,7 @@
           "id": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
           "title": "Storm Brewing: Tim Hortons Data Leak To Israeli Spy Vets’ Firm Exposed",
           "published": "2026-11-25T00:54:32.000Z",
-          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/",
-          "image": "https://muslimmatters.org/wp-content/uploads/timhortons.jpg"
+          "url": "https://muslimmatters.org/2026/11/24/storm-brewing-tim-hortons-data-leak-to-israeli-spy-vets-firm-exposed/"
         },
         {
           "id": "https://muslimmatters.org/2026/11/21/not-so-easy-at-suez-the-lustre-and-limitations-of-an-anticolonial-watershed/",
@@ -290,8 +289,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-16T08:43:07.483Z",
+      "checkedAt": "2026-12-16T15:27:14.310Z",
       "items": [
+        {
+          "id": "tzcKV6dADVs",
+          "title": "Christ Behind Christmas",
+          "published": "2026-12-16T13:53:44.000Z",
+          "url": "https://www.youtube.com/watch?v=tzcKV6dADVs",
+          "image": "https://i.ytimg.com/vi/tzcKV6dADVs/hqdefault.jpg"
+        },
         {
           "id": "zTnRmHPzBtY",
           "title": "Jesus's Birthday Date is Unknown",
@@ -389,19 +395,40 @@
           "published": "2026-12-04T16:17:56.000Z",
           "url": "https://www.youtube.com/watch?v=QiTgiD8HSFs",
           "image": "https://i.ytimg.com/vi/QiTgiD8HSFs/hqdefault.jpg"
-        },
-        {
-          "id": "D-HRUFtqglg",
-          "title": "Does God Show Mercy to Those Who Differ?",
-          "published": "2026-12-03T16:12:34.000Z",
-          "url": "https://www.youtube.com/watch?v=D-HRUFtqglg",
-          "image": "https://i.ytimg.com/vi/D-HRUFtqglg/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-16T08:43:07.656Z",
+      "checkedAt": "2026-12-16T15:27:14.752Z",
       "items": [
+        {
+          "id": "5zQRUD7bLsY",
+          "title": "Change begins with me (Quran 13:11)",
+          "published": "2026-12-16T12:54:31.000Z",
+          "url": "https://www.youtube.com/watch?v=5zQRUD7bLsY",
+          "image": "https://i.ytimg.com/vi/5zQRUD7bLsY/hqdefault.jpg"
+        },
+        {
+          "id": "xsWt1k_GSwY",
+          "title": "I did something bad vs I am bad",
+          "published": "2026-12-16T12:51:54.000Z",
+          "url": "https://www.youtube.com/watch?v=xsWt1k_GSwY",
+          "image": "https://i.ytimg.com/vi/xsWt1k_GSwY/hqdefault.jpg"
+        },
+        {
+          "id": "ijCsf69Llj8",
+          "title": "House on fire (triggers)",
+          "published": "2026-12-16T12:50:21.000Z",
+          "url": "https://www.youtube.com/watch?v=ijCsf69Llj8",
+          "image": "https://i.ytimg.com/vi/ijCsf69Llj8/hqdefault.jpg"
+        },
+        {
+          "id": "Ovfy54XcUbI",
+          "title": "Gentle not harsh",
+          "published": "2026-12-16T12:22:16.000Z",
+          "url": "https://www.youtube.com/watch?v=Ovfy54XcUbI",
+          "image": "https://i.ytimg.com/vi/Ovfy54XcUbI/hqdefault.jpg"
+        },
         {
           "id": "mkt7EQilqxI",
           "title": "The deeper purpose of Marriage",
@@ -478,39 +505,11 @@
           "published": "2026-10-01T12:40:46.000Z",
           "url": "https://www.youtube.com/watch?v=4oa5Lb9DoLk",
           "image": "https://i.ytimg.com/vi/4oa5Lb9DoLk/hqdefault.jpg"
-        },
-        {
-          "id": "ufQGu-7ONL0",
-          "title": "What Allah Wants You to Understand About Your Anxiety | Ust Yasmin Mogahed",
-          "published": "2026-09-17T02:09:33.000Z",
-          "url": "https://www.youtube.com/watch?v=ufQGu-7ONL0",
-          "image": "https://i.ytimg.com/vi/ufQGu-7ONL0/hqdefault.jpg"
-        },
-        {
-          "id": "quKCJvTHju8",
-          "title": "Sabr, Boundaries & Letting Go, What Islam Says About It | Ust Yasmin Mogahed",
-          "published": "2026-08-22T14:56:16.000Z",
-          "url": "https://www.youtube.com/watch?v=quKCJvTHju8",
-          "image": "https://i.ytimg.com/vi/quKCJvTHju8/hqdefault.jpg"
-        },
-        {
-          "id": "QWfakP3jWC4",
-          "title": "How to stop suffering",
-          "published": "2026-07-23T21:05:16.000Z",
-          "url": "https://www.youtube.com/watch?v=QWfakP3jWC4",
-          "image": "https://i.ytimg.com/vi/QWfakP3jWC4/hqdefault.jpg"
-        },
-        {
-          "id": "W2VxPIx5QQM",
-          "title": "How to have a healthy heart",
-          "published": "2026-07-18T18:19:07.000Z",
-          "url": "https://www.youtube.com/watch?v=W2VxPIx5QQM",
-          "image": "https://i.ytimg.com/vi/W2VxPIx5QQM/hqdefault.jpg"
         }
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-16T08:43:07.675Z",
+      "checkedAt": "2026-12-16T15:27:14.969Z",
       "items": [
         {
           "id": "OmJ7CEyRgDc",
@@ -620,7 +619,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-16T08:43:07.692Z",
+      "checkedAt": "2026-12-16T15:27:14.984Z",
       "items": [
         {
           "id": "6VAHNa6011o",
@@ -730,11 +729,67 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-16T08:43:13.194Z",
+      "checkedAt": "2026-12-16T15:27:21.003Z",
       "items": [
         {
+          "id": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587",
+          "title": "Ford pushes Carney for stronger home invasion self-defence rules in letter",
+          "published": "2026-12-16T14:16:41.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587",
+          "image": "https://i.cbc.ca/ais/41b6b0c0-aa5f-4943-82a4-b74186633538,1797427521030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C148%2C5512%2C3100%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/persian-baddie-escort-extortion-9.7424314",
+          "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations",
+          "published": "2026-12-16T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/persian-baddie-escort-extortion-9.7424314",
+          "image": "https://i.cbc.ca/ais/1156fe5c-4c54-45b6-865e-a4e7396aa169,1797376995458/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/commercial-fishing-northwest-9.7462301",
+          "title": "Super El Niño melts away Christmas money for Sask. commercial fishermen",
+          "published": "2026-12-16T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/commercial-fishing-northwest-9.7462301",
+          "image": "https://i.cbc.ca/ais/ffe206e6-d435-442a-a2a0-4d5d71315c1f,1797349053186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/world/ai-agents-private-investigators-dossiers-9.7463245",
+          "title": "AI agents can now dig up everything from your home address to your secret affair, researchers say",
+          "published": "2026-12-16T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/world/ai-agents-private-investigators-dossiers-9.7463245",
+          "image": "https://i.cbc.ca/ais/13fd0546-5983-457c-81d0-26c5c96a820f,1797386103853/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C268%2C5152%2C2898%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312",
+          "title": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs",
+          "published": "2026-12-16T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312",
+          "image": "https://i.cbc.ca/ais/07963ee0-7002-47fc-8b5f-fc9115f202e9,1797356129752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/housing-unaffordable-prices-dropping-9.7463053",
+          "title": "Home prices are falling. So why is housing still so unaffordable?",
+          "published": "2026-12-16T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/business/housing-unaffordable-prices-dropping-9.7463053",
+          "image": "https://i.cbc.ca/ais/726d57e5-5687-4b3a-b632-5f38e3c10102,1797372835386/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C279%2C7435%2C4182%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ontario/chemical-valley-pipelines-future-9.7461270",
+          "title": "Ontario's 'Chemical Valley' residents divided over oil industry as pipeline decisions loom",
+          "published": "2026-12-16T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ontario/chemical-valley-pipelines-future-9.7461270",
+          "image": "https://i.cbc.ca/ais/746c709f-7763-4251-834f-e97cdbe689a5,1797369334010/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3267%2C1837%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/squishies-needoh-top-toy-christmas-9.7457991",
+          "title": "From salted butter to NeeDoh, here's why 2026 is the 'year of the squishy'",
+          "published": "2026-12-16T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/squishies-needoh-top-toy-christmas-9.7457991",
+          "image": "https://i.cbc.ca/ais/936e8430-22af-402a-8d08-eb634c68547d,1797353113610/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C4032%2C2268%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/british-columbia/jackson-henry-doyle-murder-trial-9.7463316",
-          "title": "Son accused of murdering father on the Sunshine Coast testifies in own defence",
+          "title": "Son accused of murdering father on B.C.'s Sunshine Coast testifies in own defence",
           "published": "2026-12-16T02:27:38.000Z",
           "url": "https://www.cbc.ca/news/canada/british-columbia/jackson-henry-doyle-murder-trial-9.7463316",
           "image": "https://i.cbc.ca/ais/1.6979401,1796340262340/full/max/0/default.jpg?im=Crop%2Crect%3D%2869%2C992%2C2448%2C1377%29%3B"
@@ -780,81 +835,95 @@
           "published": "2026-12-15T22:22:42.000Z",
           "url": "https://www.cbc.ca/radio/asithappens/soleiman-faqiri-10-years-9.7462927",
           "image": "https://i.cbc.ca/ais/1.3906277,1700505403000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C353%2C607%2C341%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatchewan/martensville-protest-ai-nude-images-9.7462996",
-          "title": "Protesters say Martensville High School protected alleged suspect over victims of fake AI nudes",
-          "published": "2026-12-15T22:12:56.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatchewan/martensville-protest-ai-nude-images-9.7462996",
-          "image": "https://i.cbc.ca/ais/0b7f3d65-d43b-4772-aa69-ed6c4692d125,1797370300765/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C233%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/science/top-10-extreme-weather-events-2026-9.7462785",
-          "title": "Wildfires, record-breaking rainfall and heat waves: The top 10 weather events of 2026",
-          "published": "2026-12-15T21:51:55.000Z",
-          "url": "https://www.cbc.ca/news/science/top-10-extreme-weather-events-2026-9.7462785",
-          "image": "https://i.cbc.ca/ais/3cb01a22-e33e-4ba7-adbf-835ad88a48bf,1797371206350/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/indigenous-leaders-remember-former-pm-paul-martin-9.7462594",
-          "title": "Indigenous leaders say former PM Paul Martin paved way for changed relations",
-          "published": "2026-12-15T21:33:38.000Z",
-          "url": "https://www.cbc.ca/news/politics/indigenous-leaders-remember-former-pm-paul-martin-9.7462594",
-          "image": "https://i.cbc.ca/ais/e2480a28-54eb-43ef-b18c-48acece7ee18,1797368565623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C2730%2C1535%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/same-2-people-charged-u-s-consulate-shooting-bakery-shootings-9.7462706",
-          "title": "2 people linked to U.S. Consulate shooting charged in shootings of Jewish-owned bakeries: police",
-          "published": "2026-12-15T21:13:54.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/same-2-people-charged-u-s-consulate-shooting-bakery-shootings-9.7462706",
-          "image": "https://i.cbc.ca/ais/d2f04c03-5c24-4e88-9164-2a44cb75bb2e,1785086084520/full/max/0/default.jpg?im=Crop%2Crect%3D%2815%2C0%2C1742%2C979%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/transport-canada-loosens-rules-for-northern-airlines-allowing-longer-shifts-for-pilots-9.7462759",
-          "title": "Transport Canada loosens rules for northern airlines, allowing longer shifts for pilots",
-          "published": "2026-12-15T20:25:03.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/transport-canada-loosens-rules-for-northern-airlines-allowing-longer-shifts-for-pilots-9.7462759",
-          "image": "https://i.cbc.ca/ais/1.6163251,1637889730000/full/max/0/default.jpg?im=Crop%2Crect%3D%28235%2C316%2C933%2C524%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/onilne-safety-campaign-ai-9.7462543",
-          "title": "N.L. education minister launches online safety campaign, but admits he doesn't understand AI",
-          "published": "2026-12-15T20:11:15.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/onilne-safety-campaign-ai-9.7462543",
-          "image": "https://i.cbc.ca/ais/a0328e66-827f-4f1b-8be9-22f1dc0dfb48,1797356254834/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C196%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735",
-          "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
-          "published": "2026-12-15T20:06:24.000Z",
-          "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735",
-          "image": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/quebec-warm-temperature-records-9.7462219",
-          "title": "Decades-old daily temperature records broken across southern Quebec during warm spell",
-          "published": "2026-12-15T18:41:05.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-warm-temperature-records-9.7462219",
-          "image": "https://i.cbc.ca/ais/765d1fdd-78b8-4bbf-8211-8f24be103899,1797353797372/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C6665%2C3749%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-16T08:43:13.885Z",
+      "checkedAt": "2026-12-16T15:27:29.891Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "published": "2026-12-16T15:24:44.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "published": "2026-12-16T14:22:58.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
+          "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+          "published": "2026-12-16T14:21:56.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
+          "title": "Florida couple charged after pet raccoon kills baby at nursery",
+          "published": "2026-12-16T14:08:06.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "published": "2026-12-16T13:27:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
+          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+          "published": "2026-12-16T11:44:47.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
           "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "published": "2026-12-16T05:53:15.000Z",
+          "published": "2026-12-16T10:02:36.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "published": "2026-12-16T07:38:40.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
+          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+          "published": "2026-12-16T06:09:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro",
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "published": "2026-12-16T05:41:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/044f/live/6ed0cf40-f90f-11f1-aa03-45dfc36afd8b.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
-          "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+          "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
           "published": "2026-12-16T04:54:22.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo",
+          "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+          "published": "2026-12-16T02:42:29.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/549c/live/f0b6fa10-f8f7-11f1-8fc1-71aec3919f46.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
@@ -876,76 +945,6 @@
           "published": "2026-12-16T00:23:55.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fc4/live/ed217350-ee9b-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "published": "2026-12-15T21:32:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo",
-          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-          "published": "2026-12-15T19:32:53.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "published": "2026-12-15T18:22:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-          "published": "2026-12-15T18:02:43.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
-          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-          "published": "2026-12-15T17:42:03.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "published": "2026-12-15T17:32:27.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f87c/live/f3e54fe0-f8a5-11f1-8663-919d455a81d5.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
-          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-          "published": "2026-12-15T17:02:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
-          "title": "Belgium confirms raids on houses linked to DR Congo president",
-          "published": "2026-12-15T16:49:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd7a/live/8323bca0-f89c-11f1-bf9a-b5a2f62eb40e.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-          "published": "2026-12-15T16:49:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-          "title": "Israel and EU's top diplomats promise to repair strained relations",
-          "published": "2026-12-15T14:46:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg"
         }
       ]
     }
