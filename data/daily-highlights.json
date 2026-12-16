@@ -1535,6 +1535,34 @@
           "published": "2026-12-15T10:02:28.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-16T08:43:14.059Z",
+      "items": [
+        {
+          "id": "35003523c2e4",
+          "kind": "news",
+          "title": "Death toll in India coal mine blast rises to 18",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/death-toll-in-india-coal-mine-blast-rises-to-18/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/india-coalmine.webp",
+          "published": "2026-12-16T06:53:41.000Z"
+        },
+        {
+          "id": "ff5787f3771b",
+          "kind": "talk",
+          "title": "Jesus's Birthday Date is Unknown",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=zTnRmHPzBtY",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/zTnRmHPzBtY/hqdefault.jpg",
+          "published": "2026-12-15T18:25:48.000Z"
+        }
+      ]
     }
   ]
 }

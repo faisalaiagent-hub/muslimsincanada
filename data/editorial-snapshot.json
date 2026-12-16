@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-16T00:28:00.768Z",
+      "checkedAt": "2026-12-16T08:43:07.560Z",
       "items": [
         {
           "id": "Ozaza3GsNIo",
           "title": "50 - Book of Purification - [Hadith 537-544] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-15T14:04:29.000Z",
+          "published": "2026-12-16T02:44:12.000Z",
           "url": "https://www.youtube.com/watch?v=Ozaza3GsNIo",
           "image": "https://i.ytimg.com/vi/Ozaza3GsNIo/hqdefault.jpg"
         },
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-16T00:28:01.101Z",
+      "checkedAt": "2026-12-16T08:43:07.584Z",
       "items": [
         {
           "id": "p83S2b-7TkI",
@@ -145,8 +145,43 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-16T00:28:04.693Z",
+      "checkedAt": "2026-12-16T08:43:13.026Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/death-toll-in-india-coal-mine-blast-rises-to-18/",
+          "title": "Death toll in India coal mine blast rises to 18",
+          "published": "2026-12-16T06:53:41.000Z",
+          "url": "https://www.muslimnetwork.tv/death-toll-in-india-coal-mine-blast-rises-to-18/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/india-coalmine.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/us-to-send-troops-to-guantanamo-bay-as-pressure-on-cuba-mounts-report/",
+          "title": "US to send troops to Guantanamo Bay as pressure on Cuba mounts: report",
+          "published": "2026-12-16T06:45:18.000Z",
+          "url": "https://www.muslimnetwork.tv/us-to-send-troops-to-guantanamo-bay-as-pressure-on-cuba-mounts-report/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_225fb7d5d0dd94b64bc4b56cae08d101.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-claims-us-essentially-won-the-war-in-iran-vows-it-will-never-have-nuclear-weapon/",
+          "title": "Trump claims US ‘essentially won the war’ in Iran, vows it will ‘never’ have nuclear weapon",
+          "published": "2026-12-16T06:36:22.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-claims-us-essentially-won-the-war-in-iran-vows-it-will-never-have-nuclear-weapon/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260912-42449871-42449870-US_PRESIDENT_TRUMP_IN_DUBLIN.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-drone-strike-kills-palestinian-in-central-gaza/",
+          "title": "Israeli drone strike kills Palestinian in central Gaza",
+          "published": "2026-12-16T06:31:00.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-drone-strike-kills-palestinian-in-central-gaza/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260903-42378548-42378535-ISRAEL_LAUNCHES_DEADLY_AIRSTRIKE_ON_GAZA_DESPITE_CEASEFIRE.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-qatari-prime-minister-discuss-middle-east-de-escalation-efforts/",
+          "title": "Trump, Qatari prime minister discuss Middle East de-escalation efforts",
+          "published": "2026-12-16T06:27:19.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-qatari-prime-minister-discuss-middle-east-de-escalation-efforts/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_a5699e92095cc94cc0730c98f954232f.webp"
+        },
         {
           "id": "https://www.muslimnetwork.tv/pakistani-students-win-future-innovators-title-at-robot-olympiad/",
           "title": "Pakistani students win Future Innovators title at robot olympiad",
@@ -158,65 +193,30 @@
           "id": "https://www.muslimnetwork.tv/uk-inquiry-to-examine-photos-in-afghan-civilian-deaths-case/",
           "title": "UK inquiry to examine photos in Afghan civilian deaths case",
           "published": "2026-12-15T09:27:49.000Z",
-          "url": "https://www.muslimnetwork.tv/uk-inquiry-to-examine-photos-in-afghan-civilian-deaths-case/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2022/04/AA-20220419-27610640-27610631-AT_LEAST_6_KILLED_IN_KABUL_SCHOOL_BLASTS-scaled.jpg"
+          "url": "https://www.muslimnetwork.tv/uk-inquiry-to-examine-photos-in-afghan-civilian-deaths-case/"
         },
         {
           "id": "https://www.muslimnetwork.tv/ilhan-omar-fires-back-as-attacks-on-her-identity-intensify/",
           "title": "Ilhan Omar fires back as attacks on her identity intensify",
           "published": "2026-12-15T09:26:34.000Z",
-          "url": "https://www.muslimnetwork.tv/ilhan-omar-fires-back-as-attacks-on-her-identity-intensify/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/01/Rep._Ilhan_Omar_-_Press_Conference_Ahead_of_August_Primary_Election_50196131897.jpg"
+          "url": "https://www.muslimnetwork.tv/ilhan-omar-fires-back-as-attacks-on-her-identity-intensify/"
         },
         {
           "id": "https://www.muslimnetwork.tv/mamdani-islamophobia-rhetoric-creating-permission-structure/",
           "title": "Mamdani: Islamophobia rhetoric creating ‘permission structure’",
           "published": "2026-12-15T09:25:12.000Z",
-          "url": "https://www.muslimnetwork.tv/mamdani-islamophobia-rhetoric-creating-permission-structure/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/10/AA-20251024-39503613-39503583-MAMDANI_STANDS_FOR_JUSTICE_FOR_NEW_YORK_ATTORNEY_GENERAL_JAMES.jpg"
+          "url": "https://www.muslimnetwork.tv/mamdani-islamophobia-rhetoric-creating-permission-structure/"
         },
         {
           "id": "https://www.muslimnetwork.tv/congresswoman-grace-meng-warns-islamophobic-rhetoric-is-fueling-mosque-violence/",
           "title": "Congresswoman Grace Meng warns Islamophobic rhetoric is fueling mosque violence",
           "published": "2026-12-15T09:23:57.000Z",
-          "url": "https://www.muslimnetwork.tv/congresswoman-grace-meng-warns-islamophobic-rhetoric-is-fueling-mosque-violence/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/03/AA-20240312-33968102-33968099-ISLAMOPHOBIA_SPIKE_MOSQUE_BREAKINS_LONDONS_MUSLIMS_START_RAMADAN_FEARING_FOR_THEIR_SAFETY.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israel-arrests-al-jazeera-correspondent-in-occupied-west-bank/",
-          "title": "Israel arrests Al Jazeera correspondent in occupied West Bank",
-          "published": "2026-12-15T06:30:05.000Z",
-          "url": "https://www.muslimnetwork.tv/israel-arrests-al-jazeera-correspondent-in-occupied-west-bank/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/08/AA-20260820-42258014-42258005-THREE_PALESTINIANS_INJURED_IN_ISRAELI_RAIDS_IN_THE_WEST_BANK.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israel-kills-3-palestinians-in-latest-attacks-across-gaza/",
-          "title": "Israel kills 3 Palestinians in latest attacks across Gaza",
-          "published": "2026-12-15T05:45:48.000Z",
-          "url": "https://www.muslimnetwork.tv/israel-kills-3-palestinians-in-latest-attacks-across-gaza/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/saudi-arabia-briefly-issues-threat-alerts-for-riyadh-eastern-province/",
-          "title": "Saudi Arabia briefly issues threat alerts for Riyadh, Eastern Province",
-          "published": "2026-12-15T05:39:00.000Z",
-          "url": "https://www.muslimnetwork.tv/saudi-arabia-briefly-issues-threat-alerts-for-riyadh-eastern-province/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/gaza-health-ministry-warns-4-hospitals-face-shutdown-as-fuel-runs-out/",
-          "title": "Gaza Health Ministry warns 4 hospitals face shutdown as fuel runs out",
-          "published": "2026-12-15T05:36:18.000Z",
-          "url": "https://www.muslimnetwork.tv/gaza-health-ministry-warns-4-hospitals-face-shutdown-as-fuel-runs-out/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-struck-mines-east-of-hormuz/",
-          "title": "Iran says 2 more oil tankers struck mines east of Hormuz",
-          "published": "2026-12-15T05:29:02.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-struck-mines-east-of-hormuz/"
+          "url": "https://www.muslimnetwork.tv/congresswoman-grace-meng-warns-islamophobic-rhetoric-is-fueling-mosque-violence/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-16T00:28:05.626Z",
+      "checkedAt": "2026-12-16T08:43:13.651Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -290,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-16T00:28:00.134Z",
+      "checkedAt": "2026-12-16T08:43:07.483Z",
       "items": [
         {
           "id": "zTnRmHPzBtY",
@@ -400,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-16T00:28:01.635Z",
+      "checkedAt": "2026-12-16T08:43:07.656Z",
       "items": [
         {
           "id": "mkt7EQilqxI",
@@ -510,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-16T00:28:01.986Z",
+      "checkedAt": "2026-12-16T08:43:07.675Z",
       "items": [
         {
           "id": "OmJ7CEyRgDc",
@@ -620,7 +620,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-16T00:28:02.582Z",
+      "checkedAt": "2026-12-16T08:43:07.692Z",
       "items": [
         {
           "id": "6VAHNa6011o",
@@ -730,8 +730,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-16T00:28:04.843Z",
+      "checkedAt": "2026-12-16T08:43:13.194Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/jackson-henry-doyle-murder-trial-9.7463316",
+          "title": "Son accused of murdering father on the Sunshine Coast testifies in own defence",
+          "published": "2026-12-16T02:27:38.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/jackson-henry-doyle-murder-trial-9.7463316",
+          "image": "https://i.cbc.ca/ais/1.6979401,1796340262340/full/max/0/default.jpg?im=Crop%2Crect%3D%2869%2C992%2C2448%2C1377%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378",
+          "title": "2 air traffic controllers fired after jet-truck crash that killed 2 Air Canada pilots",
+          "published": "2026-12-16T01:36:23.000Z",
+          "url": "https://www.cbc.ca/news/world/laguardia-controllers-fired-deadly-crash-9.7463378",
+          "image": "https://i.cbc.ca/ais/532770ba-3597-4f65-bdef-f46db9a125de,1797384308866/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C600%2C6000%2C3375%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/medical-assistance-in-dying-canada-numbers-report-health-canada-9.7463181",
+          "title": "Report finds nearly 18,000 people received MAID in 2025, annual number may be stabilizing",
+          "published": "2026-12-16T01:05:34.000Z",
+          "url": "https://www.cbc.ca/news/politics/medical-assistance-in-dying-canada-numbers-report-health-canada-9.7463181",
+          "image": "https://i.cbc.ca/ais/80a54b80-2c05-4ecc-ba03-d773f3b327b4,1797376477705/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C1278%2C718%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208",
           "title": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
@@ -810,38 +831,52 @@
           "image": "https://i.cbc.ca/ais/ab0211b7-d372-4d0d-bee0-c6443b0dd92a,1797364753860/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C456%2C4943%2C2780%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/entertainment/alanis-morissette-countersuit-tour-manager-9.7462541",
-          "title": "Alanis Morissette's ex-staffer files counterclaim, says bag with drugs was the singer's",
-          "published": "2026-12-15T19:13:29.000Z",
-          "url": "https://www.cbc.ca/news/entertainment/alanis-morissette-countersuit-tour-manager-9.7462541",
-          "image": "https://i.cbc.ca/ais/1f23dcf9-9cca-4b0a-b441-fd00fc5fbca1,1797364345044/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C194%2C4001%2C2250%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/montreal/quebec-warm-temperature-records-9.7462219",
           "title": "Decades-old daily temperature records broken across southern Quebec during warm spell",
           "published": "2026-12-15T18:41:05.000Z",
           "url": "https://www.cbc.ca/news/canada/montreal/quebec-warm-temperature-records-9.7462219",
           "image": "https://i.cbc.ca/ais/765d1fdd-78b8-4bbf-8211-8f24be103899,1797353797372/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C39%2C6665%2C3749%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/windsor/stellantis-carney-jobs-windsor-pause-9.7462481",
-          "title": "Carney says Stellantis deal preserves 7,000 jobs despite Windsor, Ont., production pause",
-          "published": "2026-12-15T17:51:16.000Z",
-          "url": "https://www.cbc.ca/news/canada/windsor/stellantis-carney-jobs-windsor-pause-9.7462481",
-          "image": "https://i.cbc.ca/ais/9d168412-79bb-497e-9593-a6c107004db1,1797356067696/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351",
-          "title": "Porter Airlines pilots 'making progress' to avert holiday strike, union says",
-          "published": "2026-12-15T16:50:00.000Z",
-          "url": "https://www.cbc.ca/news/business/porter-airlines-strike-9.7462351",
-          "image": "https://i.cbc.ca/ais/74d97691-1540-40ba-a2bb-fb4c609a0fb8,1797353411570/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C224%2C4302%2C2419%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-16T00:28:05.742Z",
+      "checkedAt": "2026-12-16T08:43:13.885Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "published": "2026-12-16T05:53:15.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+          "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+          "published": "2026-12-16T04:54:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "published": "2026-12-16T01:44:27.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
+          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+          "published": "2026-12-16T00:25:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f83/live/ca107440-f889-11f1-9640-53a78e398cb4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
+          "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+          "published": "2026-12-16T00:23:55.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fc4/live/ed217350-ee9b-11f1-a094-5fdc692f3e33.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -911,41 +946,6 @@
           "published": "2026-12-15T14:46:47.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "published": "2026-12-15T12:51:18.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1239/live/13233070-f888-11f1-9640-53a78e398cb4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
-          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-          "published": "2026-12-15T11:32:52.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41ad/live/74e2bfd0-f877-11f1-8602-43a0ec90194e.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
-          "title": "Top court asks for Air India crash report to be submitted confidentially",
-          "published": "2026-12-15T11:29:12.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/855f1fc0-f872-11f1-aaf2-df08abe20933.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "published": "2026-12-15T11:21:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
-          "title": "South Africa's poet laureate Wally Serote dies aged 82",
-          "published": "2026-12-15T11:19:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593e/live/cc22a280-f875-11f1-8602-43a0ec90194e.jpg"
         }
       ]
     }
