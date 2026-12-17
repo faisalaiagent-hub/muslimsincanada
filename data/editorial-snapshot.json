@@ -145,8 +145,22 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-16T21:15:37.282Z",
+      "checkedAt": "2026-12-17T06:09:57.788Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-2/",
+          "title": "Saudi-led coalition intercepts 2 Houthi ballistic missiles",
+          "published": "2026-12-17T06:07:14.000Z",
+          "url": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-2/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_0abfc05101b3de3ec67e89f1ac07f4bc.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/",
+          "title": "Trump vetoes new Epstein files bill ahead of midnight deadline",
+          "published": "2026-12-17T06:05:07.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260708-41927370-41927355-NATO_ANKARA_SUMMIT.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/indian-muslims-promote-climate-action-plan-rooted-in-islamic-teachings/",
           "title": "Indian Muslims promote climate action plan rooted in Islamic teachings",
@@ -179,15 +193,13 @@
           "id": "https://www.muslimnetwork.tv/bangladeshi-students-protest-gang-rape-of-compatriot-in-indian-custody/",
           "title": "Bangladeshi students protest gang rape of compatriot in Indian custody",
           "published": "2026-12-16T17:35:49.000Z",
-          "url": "https://www.muslimnetwork.tv/bangladeshi-students-protest-gang-rape-of-compatriot-in-indian-custody/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-supritam-karmakar-2154060011-33039815.jpg"
+          "url": "https://www.muslimnetwork.tv/bangladeshi-students-protest-gang-rape-of-compatriot-in-indian-custody/"
         },
         {
           "id": "https://www.muslimnetwork.tv/mauritania-rolls-out-digital-system-to-improve-health-workers-management/",
           "title": "Mauritania rolls out digital system to improve health workers’ management",
           "published": "2026-12-16T17:33:44.000Z",
-          "url": "https://www.muslimnetwork.tv/mauritania-rolls-out-digital-system-to-improve-health-workers-management/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-laye-photographe-1913410511-33952951.jpg"
+          "url": "https://www.muslimnetwork.tv/mauritania-rolls-out-digital-system-to-improve-health-workers-management/"
         },
         {
           "id": "https://www.muslimnetwork.tv/oman-turns-summer-monsoon-into-growing-tourism-attraction/",
@@ -200,23 +212,11 @@
           "title": "Jordan expands digital economy, cybersecurity initiatives across key sectors",
           "published": "2026-12-16T17:30:11.000Z",
           "url": "https://www.muslimnetwork.tv/jordan-expands-digital-economy-cybersecurity-initiatives-across-key-sectors/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/ancient-mesopotamian-traditions-continue-shaping-iraqi-culture/",
-          "title": "Ancient Mesopotamian traditions continue shaping Iraqi culture",
-          "published": "2026-12-16T17:28:51.000Z",
-          "url": "https://www.muslimnetwork.tv/ancient-mesopotamian-traditions-continue-shaping-iraqi-culture/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iraq-electoral-commission-formalizes-cooperation-with-international-idea/",
-          "title": "Iraq electoral commission formalizes cooperation with International IDEA",
-          "published": "2026-12-16T17:27:35.000Z",
-          "url": "https://www.muslimnetwork.tv/iraq-electoral-commission-formalizes-cooperation-with-international-idea/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-16T21:15:37.904Z",
+      "checkedAt": "2026-12-17T06:09:58.582Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -730,8 +730,78 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-16T21:15:37.332Z",
+      "checkedAt": "2026-12-17T06:09:58.148Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
+          "title": "Pet names and executors among information exposed in Willful data breach",
+          "published": "2026-12-17T00:10:01.000Z",
+          "url": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
+          "image": "https://i.cbc.ca/ais/28d8d2e0-a5de-4e55-90b8-0f8b8ec2d8ee,1797461767907/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C169%2C5000%2C2812%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/hamilton/public-safety-white-supremacists-home-invasions-niagara-falls-9.7464625",
+          "title": "Growth of white supremacist activity in Niagara, Hamilton under scrutiny, Ontario's solicitor general says",
+          "published": "2026-12-17T00:00:21.000Z",
+          "url": "https://www.cbc.ca/news/canada/hamilton/public-safety-white-supremacists-home-invasions-niagara-falls-9.7464625",
+          "image": "https://i.cbc.ca/ais/e6dac7f1-abee-43ae-8d3b-572a8e4ac2fe,1797465314830/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C84%2C4240%2C2385%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-does-not-rule-out-book-bans-as-his-government-reviews-learning-material-in-schools-9.7464769",
+          "title": "B.C. premier does not rule out book bans as his government reviews learning material in schools",
+          "published": "2026-12-16T23:24:54.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-does-not-rule-out-book-bans-as-his-government-reviews-learning-material-in-schools-9.7464769",
+          "image": "https://i.cbc.ca/ais/3359391e-679d-4aaa-a29a-17fad046a328,1795809594384/full/max/0/default.jpg?im=Crop%2Crect%3D%2869%2C0%2C1625%2C914%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-time-change-traffic-change-9.7464720",
+          "title": "Alberta to monitor traffic deaths, injuries after province ditched time changes",
+          "published": "2026-12-16T22:55:44.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-time-change-traffic-change-9.7464720",
+          "image": "https://i.cbc.ca/ais/d11cd001-8a4d-4666-98e0-e7c593935701,1797460050002/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C494%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatoon/kyle-hameluck-breach-probation-guilty-9.7464735",
+          "title": "Notorious voyeur convicted of breaching probation by buying cellphone, hours after leaving jail",
+          "published": "2026-12-16T22:46:30.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatoon/kyle-hameluck-breach-probation-guilty-9.7464735",
+          "image": "https://i.cbc.ca/ais/da2ca816-8d3f-488f-9de6-e43364490ff3,1771182389824/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C127%2C714%2C401%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/indigenous-identity-policy-coming-university-9.7464630",
+          "title": "New Indigenous identity policy at University of Manitoba to take effect this spring",
+          "published": "2026-12-16T22:34:41.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/indigenous-identity-policy-coming-university-9.7464630",
+          "image": "https://i.cbc.ca/ais/3a774ada-c7b2-4111-912e-22961c53e2d9,1797456713333/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C91%2C2611%2C1468%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/anne-nguyen-parti-quebecois-harvard-resume-9.7464704",
+          "title": "Quebec minister says allegations she embellished her résumé are a smear campaign",
+          "published": "2026-12-16T22:16:31.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/anne-nguyen-parti-quebecois-harvard-resume-9.7464704",
+          "image": "https://i.cbc.ca/ais/8044bc37-84c3-42c2-9389-cbb9b1ce36fc,1797458445915/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C4500%2C2531%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/sentencing-old-montreal-fire-that-killed-2-9.7464269",
+          "title": "2 men sentenced for involvement in Old Montreal fire that killed mother, daughter",
+          "published": "2026-12-16T21:49:14.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/sentencing-old-montreal-fire-that-killed-2-9.7464269",
+          "image": "https://i.cbc.ca/ais/452ca4c7-6dd3-44f4-8df2-4647398f298a,1797446443254/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C151%2C3000%2C1687%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/civilian-pleads-guilty-to-extortion-plot-uncovered-in-project-south-wiretaps-9.7464511",
+          "title": "Civilian pleads guilty to extortion plot uncovered in Toronto police corruption investigation wiretaps",
+          "published": "2026-12-16T21:39:41.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/civilian-pleads-guilty-to-extortion-plot-uncovered-in-project-south-wiretaps-9.7464511",
+          "image": "https://i.cbc.ca/ais/9ffd51ea-dd28-4240-a936-a89e3aa08dc9,1797454806155/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-readiness-9.7464254",
+          "title": "Alberta gov't hit by cyberattack, personal data accessed: minister",
+          "published": "2026-12-16T21:30:05.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-readiness-9.7464254",
+          "image": "https://i.cbc.ca/ais/0aeac859-a897-4d11-9c04-8fc071cb7281,1797454968332/full/max/0/default.jpg?im=Crop%2Crect%3D%2880%2C0%2C3839%2C2159%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
           "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
@@ -766,92 +836,99 @@
           "published": "2026-12-16T20:04:41.000Z",
           "url": "https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244",
           "image": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/toronto-man-prison-sentence-child-luring-9.7464325",
-          "title": "Toronto man given indeterminate prison sentence for sexual crimes against children",
-          "published": "2026-12-16T19:55:52.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/toronto-man-prison-sentence-child-luring-9.7464325",
-          "image": "https://i.cbc.ca/ais/1.6266746,1638212511000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C50%2C1600%2C900%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/unusual-warmth-disrupts-ski-season-raises-safety-operating-concerns-9.7463861",
-          "title": "Unusual warm weather disrupts ski season, raises safety concerns in Jasper region",
-          "published": "2026-12-16T18:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/unusual-warmth-disrupts-ski-season-raises-safety-operating-concerns-9.7463861",
-          "image": "https://i.cbc.ca/ais/d718b1a8-f888-405b-960a-dbf606fb3381,1797442027661/full/max/0/default.jpg?im=Crop%2Crect%3D%28522%2C301%2C4627%2C2602%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126",
-          "title": "Senate passes Carney's major projects bill without amendments",
-          "published": "2026-12-16T17:45:43.000Z",
-          "url": "https://www.cbc.ca/news/politics/senate-passes-bill-c39-9.7464126",
-          "image": "https://i.cbc.ca/ais/adaf6cb3-ebec-4e7a-8018-19ceb0cca4f9,1797442738533/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C660%2C7709%2C4336%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/makeshift-shelters-house-montreal-s-growing-homeless-population-9.7463930",
-          "title": "Inside the makeshift shelters housing Montreal's growing homeless population",
-          "published": "2026-12-16T17:38:49.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/makeshift-shelters-house-montreal-s-growing-homeless-population-9.7463930",
-          "image": "https://i.cbc.ca/ais/dbe12f56-309b-480b-ba23-0dc0d2148571,1797440172424/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/military-delivers-generators-in-rankin-inlet-as-nunavut-extends-state-of-emergency-9.7463867",
-          "title": "Military delivers generators in Rankin Inlet as Nunavut extends state of emergency",
-          "published": "2026-12-16T17:36:36.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/military-delivers-generators-in-rankin-inlet-as-nunavut-extends-state-of-emergency-9.7463867",
-          "image": "https://i.cbc.ca/ais/eda43ce0-d470-4d4e-a536-aced621b00a8,1797438238858/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C82%2C1600%2C900%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/kahnawa-ke-judges-justice-act-barnes-sandiford-9.7463929",
-          "title": "Kahnawà:ke swears in its 1st judges under Justice Act",
-          "published": "2026-12-16T17:33:15.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/kahnawa-ke-judges-justice-act-barnes-sandiford-9.7463929",
-          "image": "https://i.cbc.ca/ais/38bf9ef5-9cf5-42a7-b530-c846b391720e,1797439827816/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C800%2C450%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854",
-          "title": "Airport privatization closer to reality after Ottawa tables new oversight measures",
-          "published": "2026-12-16T16:21:12.000Z",
-          "url": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854",
-          "image": "https://i.cbc.ca/ais/12b7d686-dde2-4bb9-a8e6-82d6e6a00407,1797435930426/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C273%2C5311%2C2987%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587",
-          "title": "Ford pushes Carney for stronger home invasion self-defence rules in letter",
-          "published": "2026-12-16T14:16:41.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/ford-carney-letter-self-defence-home-invasions-9.7463587",
-          "image": "https://i.cbc.ca/ais/41b6b0c0-aa5f-4943-82a4-b74186633538,1797427521030/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C148%2C5512%2C3100%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/persian-baddie-escort-extortion-9.7424314",
-          "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations",
-          "published": "2026-12-16T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/persian-baddie-escort-extortion-9.7424314",
-          "image": "https://i.cbc.ca/ais/1156fe5c-4c54-45b6-865e-a4e7396aa169,1797376995458/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatchewan/commercial-fishing-northwest-9.7462301",
-          "title": "Super El Niño melts away Christmas money for Sask. commercial fishermen",
-          "published": "2026-12-16T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatchewan/commercial-fishing-northwest-9.7462301",
-          "image": "https://i.cbc.ca/ais/ffe206e6-d435-442a-a2a0-4d5d71315c1f,1797349053186/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-16T21:15:38.180Z",
+      "checkedAt": "2026-12-17T06:09:58.746Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "published": "2026-12-17T05:07:15.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
           "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "published": "2026-12-16T20:46:34.000Z",
+          "published": "2026-12-17T04:43:02.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+          "published": "2026-12-17T02:00:49.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cqe877nn938no",
+          "title": "Two catchy songs, one familiar tune and a $10m dispute",
+          "published": "2026-12-17T01:51:07.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee0b/live/a9e08420-f9bb-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko",
+          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "published": "2026-12-17T01:42:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f4/live/d956aca0-f91d-11f1-82c0-4df17a7fd7e0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+          "title": "Young Africans hired to play video games for Chinese players",
+          "published": "2026-12-17T01:28:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "published": "2026-12-17T00:59:09.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "published": "2026-12-17T00:30:57.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a28/live/8fe2fc80-f581-11f1-9aeb-93c1e64a38f2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
+          "title": "Latvian security guard jailed for spying for Russia",
+          "published": "2026-12-16T22:15:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "published": "2026-12-16T21:50:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
+          "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+          "published": "2026-12-16T21:30:21.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o",
+          "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+          "published": "2026-12-16T21:19:43.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c66/live/18c1ca00-f996-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-          "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
           "published": "2026-12-16T19:26:16.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
@@ -869,83 +946,6 @@
           "published": "2026-12-16T17:46:06.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "published": "2026-12-16T17:45:34.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "published": "2026-12-16T16:54:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
-          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-          "published": "2026-12-16T16:02:12.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko",
-          "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-          "published": "2026-12-16T15:46:04.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55f/live/23d44e60-f967-11f1-a177-cdd300155b36.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "published": "2026-12-16T14:22:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
-          "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-          "published": "2026-12-16T14:21:56.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
-          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-          "published": "2026-12-16T13:27:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
-          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-          "published": "2026-12-16T11:44:47.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "published": "2026-12-16T10:02:36.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "published": "2026-12-16T07:38:40.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
-          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-          "published": "2026-12-16T06:09:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg"
         }
       ]
     }
