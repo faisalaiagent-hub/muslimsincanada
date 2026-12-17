@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-16T21:15:33.987Z",
+      "checkedAt": "2026-12-17T11:00:31.409Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
           "title": "51- Book of Purification - [Hadith 545-556] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-16T14:02:12.000Z",
+          "published": "2026-12-17T02:54:03.000Z",
           "url": "https://www.youtube.com/watch?v=1qEbmHgqTCQ",
           "image": "https://i.ytimg.com/vi/1qEbmHgqTCQ/hqdefault.jpg"
         },
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-16T21:15:34.006Z",
+      "checkedAt": "2026-12-17T11:00:31.770Z",
       "items": [
         {
           "id": "p83S2b-7TkI",
@@ -145,8 +145,29 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-17T06:09:57.788Z",
+      "checkedAt": "2026-12-17T11:00:35.655Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-fire-kills-four-nepalese-peacekeepers-in-syria/",
+          "title": "Israeli fire kills four Nepalese peacekeepers in Syria",
+          "published": "2026-12-17T07:38:44.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-fire-kills-four-nepalese-peacekeepers-in-syria/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/02/UN-extends-peacekeeping-mission-in-Lebanon-as-China-Russia-abstain.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-orders-seizure-of-23-acres-of-land-in-occupied-west-banks-jenin/",
+          "title": "Israeli orders seizure of 23 acres of land in occupied West Bank’s Jenin",
+          "published": "2026-12-17T06:13:02.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-orders-seizure-of-23-acres-of-land-in-occupied-west-banks-jenin/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/New-E1-tenders-could-deepen-West-Bank-fragmentation-while-Palestinian-officials-and-international-governments-warn-of-serious-legal-and-political-consequences.webp"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/rights-groups-urge-us-to-secure-release-of-detained-gaza-doctor/",
+          "title": "Rights groups urge US to secure release of detained Gaza doctor",
+          "published": "2026-12-17T06:10:38.000Z",
+          "url": "https://www.muslimnetwork.tv/rights-groups-urge-us-to-secure-release-of-detained-gaza-doctor/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/husam.webp"
+        },
         {
           "id": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-2/",
           "title": "Saudi-led coalition intercepts 2 Houthi ballistic missiles",
@@ -172,51 +193,30 @@
           "id": "https://www.muslimnetwork.tv/indian-authorities-demolish-muslim-property-amid-anti-muslim-violence/",
           "title": "Indian authorities demolish Muslim property amid anti-Muslim violence",
           "published": "2026-12-16T17:40:10.000Z",
-          "url": "https://www.muslimnetwork.tv/indian-authorities-demolish-muslim-property-amid-anti-muslim-violence/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-shantumsingh-32366614.jpg"
+          "url": "https://www.muslimnetwork.tv/indian-authorities-demolish-muslim-property-amid-anti-muslim-violence/"
         },
         {
           "id": "https://www.muslimnetwork.tv/muslims-and-tamils-protest-proposed-anti-terrorism-law-in-sri-lanka/",
           "title": "Muslims and Tamils protest proposed anti-terrorism law in Sri Lanka",
           "published": "2026-12-16T17:38:49.000Z",
-          "url": "https://www.muslimnetwork.tv/muslims-and-tamils-protest-proposed-anti-terrorism-law-in-sri-lanka/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-srkportraits-10850849.jpg"
+          "url": "https://www.muslimnetwork.tv/muslims-and-tamils-protest-proposed-anti-terrorism-law-in-sri-lanka/"
         },
         {
           "id": "https://www.muslimnetwork.tv/maldives-passes-bill-on-homeschooling-for-children-with-disabilities/",
           "title": "Maldives passes bill on homeschooling for children with disabilities",
           "published": "2026-12-16T17:37:19.000Z",
-          "url": "https://www.muslimnetwork.tv/maldives-passes-bill-on-homeschooling-for-children-with-disabilities/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-asadphoto-1268892.jpg"
+          "url": "https://www.muslimnetwork.tv/maldives-passes-bill-on-homeschooling-for-children-with-disabilities/"
         },
         {
           "id": "https://www.muslimnetwork.tv/bangladeshi-students-protest-gang-rape-of-compatriot-in-indian-custody/",
           "title": "Bangladeshi students protest gang rape of compatriot in Indian custody",
           "published": "2026-12-16T17:35:49.000Z",
           "url": "https://www.muslimnetwork.tv/bangladeshi-students-protest-gang-rape-of-compatriot-in-indian-custody/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/mauritania-rolls-out-digital-system-to-improve-health-workers-management/",
-          "title": "Mauritania rolls out digital system to improve health workers’ management",
-          "published": "2026-12-16T17:33:44.000Z",
-          "url": "https://www.muslimnetwork.tv/mauritania-rolls-out-digital-system-to-improve-health-workers-management/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/oman-turns-summer-monsoon-into-growing-tourism-attraction/",
-          "title": "Oman turns summer monsoon into growing tourism attraction",
-          "published": "2026-12-16T17:31:42.000Z",
-          "url": "https://www.muslimnetwork.tv/oman-turns-summer-monsoon-into-growing-tourism-attraction/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/jordan-expands-digital-economy-cybersecurity-initiatives-across-key-sectors/",
-          "title": "Jordan expands digital economy, cybersecurity initiatives across key sectors",
-          "published": "2026-12-16T17:30:11.000Z",
-          "url": "https://www.muslimnetwork.tv/jordan-expands-digital-economy-cybersecurity-initiatives-across-key-sectors/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-17T06:09:58.582Z",
+      "checkedAt": "2026-12-17T11:00:36.521Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -290,7 +290,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-16T21:15:33.396Z",
+      "checkedAt": "2026-12-17T11:00:31.170Z",
       "items": [
         {
           "id": "tzcKV6dADVs",
@@ -400,7 +400,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-16T21:15:34.195Z",
+      "checkedAt": "2026-12-17T11:00:31.986Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -510,7 +510,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-16T21:15:34.837Z",
+      "checkedAt": "2026-12-17T11:00:32.629Z",
       "items": [
         {
           "id": "OmJ7CEyRgDc",
@@ -620,7 +620,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-16T21:15:35.018Z",
+      "checkedAt": "2026-12-17T11:00:32.831Z",
       "items": [
         {
           "id": "6VAHNa6011o",
@@ -730,8 +730,43 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-17T06:09:58.148Z",
+      "checkedAt": "2026-12-17T11:00:35.755Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/why-should-you-use-a-password-manager-9.7464753",
+          "title": "Why experts recommend password managers to shield against cyberattacks",
+          "published": "2026-12-17T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/why-should-you-use-a-password-manager-9.7464753",
+          "image": "https://i.cbc.ca/ais/f7f99bb4-e4b7-4d4f-8801-24ce3456d6bf,1797465235018/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C58%2C3000%2C1687%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/computer-repair-man-intimate-images-investigation-women-speaking-out-9.7464680",
+          "title": "Computer repair man under investigation in intimate images case involving more than 100 alleged victims",
+          "published": "2026-12-17T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/computer-repair-man-intimate-images-investigation-women-speaking-out-9.7464680",
+          "image": "https://i.cbc.ca/ais/8d5ece7b-115c-485a-bc02-5dfdd4b8cd90,1797462407962/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/firefighter-union-canadian-airports-staffing-shortages-9.7463951",
+          "title": "Airport firefighters say staffing levels could lead to tragedy on Canada's runways",
+          "published": "2026-12-17T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/firefighter-union-canadian-airports-staffing-shortages-9.7463951",
+          "image": "https://i.cbc.ca/ais/a00a1bbe-0d28-4f4c-9c28-ed94cdbcf640,1797453250182/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C121%2C550%2C309%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/ottawa-elementary-school-institutes-cartwheel-crackdown-9.7463492",
+          "title": "Ottawa elementary school institutes cartwheel crackdown",
+          "published": "2026-12-17T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-elementary-school-institutes-cartwheel-crackdown-9.7463492",
+          "image": "https://i.cbc.ca/ais/e12b0d1c-e7a1-4b2a-bdf2-c8319d78d9c5,1797441619761/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C1614%2C907%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671",
+          "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
+          "published": "2026-12-17T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671",
+          "image": "https://i.cbc.ca/ais/55a68020-dc85-4603-be5e-a3ad339890be,1797473755385/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C4032%2C2268%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/business/willful-cyberattack-data-breach-9.7464819",
           "title": "Pet names and executors among information exposed in Willful data breach",
@@ -801,53 +836,67 @@
           "published": "2026-12-16T21:30:05.000Z",
           "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-readiness-9.7464254",
           "image": "https://i.cbc.ca/ais/0aeac859-a897-4d11-9c04-8fc071cb7281,1797454968332/full/max/0/default.jpg?im=Crop%2Crect%3D%2880%2C0%2C3839%2C2159%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
-          "title": "No Victoria Cross for Canada's Afghan war heroes, review concludes",
-          "published": "2026-12-16T21:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/war-medals-review-victoria-cross-canada-9.7464346",
-          "image": "https://i.cbc.ca/ais/914c8056-4e66-4dc9-b43f-a1e565164587,1797451751095/full/max/0/default.jpg?im=Crop%2Crect%3D%28575%2C694%2C715%2C402%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-deficit-14b-finance-minister-9.7464515",
-          "title": "B.C.'s deficit — now $14B — will take years to fix: finance minister",
-          "published": "2026-12-16T20:56:20.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-deficit-14b-finance-minister-9.7464515",
-          "image": "https://i.cbc.ca/ais/05cf3374-5b60-4ad2-9d9b-ba8a088ac758,1797453809851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C314%2C6720%2C3780%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/lake-ontario-word-of-the-year-9.7464369",
-          "title": "'Lake Ontario' is the 2026 Canadian Word of the Year after Trump tried to rename it",
-          "published": "2026-12-16T20:37:38.000Z",
-          "url": "https://www.cbc.ca/news/canada/lake-ontario-word-of-the-year-9.7464369",
-          "image": "https://i.cbc.ca/ais/4bfc5476-4f01-4d52-b22a-8e054acdff30,1797448960862/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5013%2C2819%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/lemay-forest-orphanage-cemetery-pedophile-winnipeg-9.7464098",
-          "title": "Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage",
-          "published": "2026-12-16T20:08:09.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/lemay-forest-orphanage-cemetery-pedophile-winnipeg-9.7464098",
-          "image": "https://i.cbc.ca/ais/1.7428927,1744657557000/full/max/0/default.jpg?im=Crop%2Crect%3D%28106%2C0%2C2847%2C1601%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244",
-          "title": "Canada's population grew 0.1% in 3rd quarter — the second-lowest rate ever for that time frame",
-          "published": "2026-12-16T20:04:41.000Z",
-          "url": "https://www.cbc.ca/news/business/canada-population-growth-second-slowest-9.7464244",
-          "image": "https://i.cbc.ca/ais/2cff35f4-8e35-4a33-bece-3b5ea4e31a6d,1797450790751/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C461%2C4431%2C2492%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-17T06:09:58.746Z",
+      "checkedAt": "2026-12-17T11:00:36.655Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "published": "2026-12-17T10:58:14.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+          "published": "2026-12-17T10:55:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+          "title": "Nigeria hit by nationwide blackout after power grid collapse",
+          "published": "2026-12-17T09:33:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
           "title": "Trump vetoes Epstein files bill minutes before deadline",
-          "published": "2026-12-17T05:07:15.000Z",
+          "published": "2026-12-17T09:31:08.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
+          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+          "published": "2026-12-17T07:58:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
+          "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "published": "2026-12-17T07:52:54.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "published": "2026-12-17T06:22:05.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqlykk99401eo",
+          "title": "Former fighter pilot extradited from Australia to face charges in US",
+          "published": "2026-12-17T06:05:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d586/live/075ae5c0-393a-11f1-879d-1b2f5c3919b8.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
@@ -896,56 +945,7 @@
           "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
           "published": "2026-12-17T00:30:57.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a28/live/8fe2fc80-f581-11f1-9aeb-93c1e64a38f2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-          "title": "Latvian security guard jailed for spying for Russia",
-          "published": "2026-12-16T22:15:30.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-          "published": "2026-12-16T21:50:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
-          "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-          "published": "2026-12-16T21:30:21.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o",
-          "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-          "published": "2026-12-16T21:19:43.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c66/live/18c1ca00-f996-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-          "published": "2026-12-16T19:26:16.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
-          "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-          "published": "2026-12-16T18:10:29.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
-          "title": "Florida couple charged after pet raccoon kills baby at nursery",
-          "published": "2026-12-16T17:46:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     }
