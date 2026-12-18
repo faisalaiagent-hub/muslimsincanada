@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-18T10:37:33.419Z",
+      "checkedAt": "2026-12-18T13:02:57.121Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-18T10:37:33.686Z",
+      "checkedAt": "2026-12-18T13:02:57.135Z",
       "items": [
         {
           "id": "O13byEGWG7c",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-18T10:37:36.144Z",
+      "checkedAt": "2026-12-18T13:02:58.965Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/3-killed-13-injured-in-russia-ukraine-overnight-strikes/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-18T10:37:44.153Z",
+      "checkedAt": "2026-12-18T13:03:00.014Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-18T10:37:32.806Z",
+      "checkedAt": "2026-12-18T13:02:56.834Z",
       "items": [
         {
           "id": "0tmIuXypzIc",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-18T10:37:34.218Z",
+      "checkedAt": "2026-12-18T13:02:57.247Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-18T10:37:34.535Z",
+      "checkedAt": "2026-12-18T13:02:57.567Z",
       "items": [
         {
           "id": "-UByESzlvkY",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-18T10:37:35.052Z",
+      "checkedAt": "2026-12-18T13:02:57.578Z",
       "items": [
         {
           "id": "6p2l3CPyW0k",
@@ -737,8 +737,15 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-18T10:37:36.201Z",
+      "checkedAt": "2026-12-18T13:02:59.232Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-banff-competition-monopoly-9.7465241",
+          "title": "Alberta asks feds to increase tourism industry competition in Banff, Jasper",
+          "published": "2026-12-18T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-banff-competition-monopoly-9.7465241",
+          "image": "https://i.cbc.ca/ais/1.6930565,1797556493467/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C5195%2C2922%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/health/peptides-young-men-boys-9.7464073",
           "title": "Many injectable peptides aren't approved or backed by science. But men and boys are flocking to them",
@@ -752,6 +759,27 @@
           "published": "2026-12-18T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916",
           "image": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805",
+          "title": "Supreme Court to rule today on random police stops in landmark Quebec case",
+          "published": "2026-12-18T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805",
+          "image": "https://i.cbc.ca/ais/4c205dfd-21a1-46b7-8cd5-06ec262a4335,1797434381234/full/max/0/default.jpg?im=Crop%2Crect%3D%28230%2C489%2C3554%2C1999%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956",
+          "title": "Rising deportations in Montreal's Park Ex leave asylum seekers in fear",
+          "published": "2026-12-18T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956",
+          "image": "https://i.cbc.ca/ais/65d31361-5976-4703-ada6-7e3e06e8a73c,1797532463321/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C1309%2C736%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261",
+          "title": "The Vancouver Whitecaps are a win away from becoming MLS champions. But their future is still in doubt",
+          "published": "2026-12-18T09:00:00.000Z",
+          "url": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261",
+          "image": "https://i.cbc.ca/ais/506889f5-5bfd-4387-b3c9-d0fc91747dd8,1797540785289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4200%2C2362%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/trapped-orcas-prince-rupert-9.7466808",
@@ -815,53 +843,53 @@
           "published": "2026-12-17T21:20:55.000Z",
           "url": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004",
           "image": "https://i.cbc.ca/ais/abe0a66c-3b55-4f0b-8a90-2331a6e5a4a7,1797537002923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C5472%2C3078%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175",
-          "title": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
-          "published": "2026-12-17T20:42:11.000Z",
-          "url": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175",
-          "image": "https://i.cbc.ca/ais/afff96be-89b7-47d3-89dc-5d69b1748978,1797539711324/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C369%2C7373%2C4147%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-ottawa-extend-daycare-deal-9.7466178",
-          "title": "Alberta, Ottawa sign second, one-year extension of $15 daycare deal",
-          "published": "2026-12-17T20:31:58.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-ottawa-extend-daycare-deal-9.7466178",
-          "image": "https://i.cbc.ca/ais/1.7543907,1795063094362/full/max/0/default.jpg?im=Crop%2Crect%3D%28259%2C44%2C1610%2C905%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697",
-          "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
-          "published": "2026-12-17T17:50:17.000Z",
-          "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697",
-          "image": "https://i.cbc.ca/ais/41c6e73d-d594-4a59-bae0-113a2325483b,1797556569228/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C3550%2C1996%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/merasty-missing-9.7465232",
-          "title": "$40,000 reward offered in search for Cree woman who vanished from Edmonton",
-          "published": "2026-12-17T17:30:22.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/merasty-missing-9.7465232",
-          "image": "https://i.cbc.ca/ais/1.7589137,1752879208000/full/max/0/default.jpg?im=Crop%2Crect%3D%28255%2C452%2C5422%2C3049%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-18T10:37:44.254Z",
+      "checkedAt": "2026-12-18T13:03:00.088Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "published": "2026-12-18T09:47:36.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+          "title": "German states back commission to assess possible AfD ban",
+          "published": "2026-12-18T12:44:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+          "title": "Eight people die as floods hit Tanzanian capital",
+          "published": "2026-12-18T12:34:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+          "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+          "published": "2026-12-18T11:57:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "published": "2026-12-18T11:56:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
           "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "published": "2026-12-18T09:30:56.000Z",
+          "published": "2026-12-18T10:55:10.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "published": "2026-12-18T10:44:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
@@ -869,13 +897,6 @@
           "published": "2026-12-18T08:22:27.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "published": "2026-12-18T08:12:12.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
@@ -913,13 +934,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "published": "2026-12-18T02:02:10.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
           "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
           "published": "2026-12-18T01:30:09.000Z",
@@ -934,25 +948,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "published": "2026-12-18T00:32:48.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
           "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
           "published": "2026-12-18T00:17:57.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c4/live/eb11ca40-fa2d-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
-          "title": "Amazon versus Walmart – the race for faster delivery",
-          "published": "2026-12-18T00:02:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg"
         }
       ]
     }
