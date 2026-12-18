@@ -1590,6 +1590,34 @@
           "image": "/media/community-friends.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T05:38:54.346Z",
+      "items": [
+        {
+          "id": "c76fbed4149c",
+          "kind": "talk",
+          "title": "Mary Example for Humankind",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=0tmIuXypzIc",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/0tmIuXypzIc/hqdefault.jpg",
+          "published": "2026-12-17T19:15:43.000Z"
+        },
+        {
+          "id": "5957b0a21c78",
+          "kind": "news",
+          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "summary": "A recent headline from BBC News · World. Follow the original reporting for the full story and context.",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+          "sourceId": "bbc-world",
+          "source": "BBC News · World",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+          "published": "2026-12-18T02:38:57.000Z"
+        }
+      ]
     }
   ]
 }

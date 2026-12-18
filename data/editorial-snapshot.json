@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-17T22:16:09.342Z",
+      "checkedAt": "2026-12-18T05:38:52.318Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-17T22:16:09.492Z",
+      "checkedAt": "2026-12-18T05:38:52.339Z",
       "items": [
+        {
+          "id": "O13byEGWG7c",
+          "title": "What Makes A Superhero? | Dr. Omar Suleiman",
+          "published": "2026-12-18T03:11:29.000Z",
+          "url": "https://www.youtube.com/watch?v=O13byEGWG7c",
+          "image": "https://i.ytimg.com/vi/O13byEGWG7c/hqdefault.jpg"
+        },
         {
           "id": "p83S2b-7TkI",
           "title": "How Will You Know Who The Mahdi Is? | Signs of the Hour Ep. 30 | Dr. Omar Suleiman",
@@ -145,8 +152,22 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-17T22:16:12.735Z",
+      "checkedAt": "2026-12-18T05:38:54.058Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/international-report-warns-of-declining-civic-freedoms-in-canada/",
+          "title": "International Report Warns Of Declining Civic Freedoms In Canada",
+          "published": "2026-12-17T22:51:16.000Z",
+          "url": "https://www.muslimnetwork.tv/international-report-warns-of-declining-civic-freedoms-in-canada/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-39052245-Palestine.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/canadas-catholic-orphanage-scandal-deepens/",
+          "title": "Canada’s Catholic Orphanage Scandal Deepens",
+          "published": "2026-12-17T22:44:29.000Z",
+          "url": "https://www.muslimnetwork.tv/canadas-catholic-orphanage-scandal-deepens/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/abbe-gandos.png"
+        },
         {
           "id": "https://www.muslimnetwork.tv/global-journalist-imprisonments-reach-341-as-press-freedom-declines/",
           "title": "Global journalist imprisonments reach 341 as press freedom declines",
@@ -179,15 +200,13 @@
           "id": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-2/",
           "title": "Saudi-led coalition intercepts 2 Houthi ballistic missiles",
           "published": "2026-12-17T06:07:14.000Z",
-          "url": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-2/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_0abfc05101b3de3ec67e89f1ac07f4bc.webp"
+          "url": "https://www.muslimnetwork.tv/saudi-led-coalition-intercepts-2-houthi-ballistic-missiles-2/"
         },
         {
           "id": "https://www.muslimnetwork.tv/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/",
           "title": "Trump vetoes new Epstein files bill ahead of midnight deadline",
           "published": "2026-12-17T06:05:07.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260708-41927370-41927355-NATO_ANKARA_SUMMIT.jpg"
+          "url": "https://www.muslimnetwork.tv/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/"
         },
         {
           "id": "https://www.muslimnetwork.tv/indian-muslims-promote-climate-action-plan-rooted-in-islamic-teachings/",
@@ -200,23 +219,11 @@
           "title": "Indian authorities demolish Muslim property amid anti-Muslim violence",
           "published": "2026-12-16T17:40:10.000Z",
           "url": "https://www.muslimnetwork.tv/indian-authorities-demolish-muslim-property-amid-anti-muslim-violence/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/muslims-and-tamils-protest-proposed-anti-terrorism-law-in-sri-lanka/",
-          "title": "Muslims and Tamils protest proposed anti-terrorism law in Sri Lanka",
-          "published": "2026-12-16T17:38:49.000Z",
-          "url": "https://www.muslimnetwork.tv/muslims-and-tamils-protest-proposed-anti-terrorism-law-in-sri-lanka/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/maldives-passes-bill-on-homeschooling-for-children-with-disabilities/",
-          "title": "Maldives passes bill on homeschooling for children with disabilities",
-          "published": "2026-12-16T17:37:19.000Z",
-          "url": "https://www.muslimnetwork.tv/maldives-passes-bill-on-homeschooling-for-children-with-disabilities/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-17T22:16:13.847Z",
+      "checkedAt": "2026-12-18T05:38:54.230Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -290,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-17T22:16:09.133Z",
+      "checkedAt": "2026-12-18T05:38:52.099Z",
       "items": [
         {
           "id": "0tmIuXypzIc",
@@ -400,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-17T22:16:09.725Z",
+      "checkedAt": "2026-12-18T05:38:52.349Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -510,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-17T22:16:09.840Z",
+      "checkedAt": "2026-12-18T05:38:52.419Z",
       "items": [
         {
           "id": "-UByESzlvkY",
@@ -620,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-17T22:16:10.062Z",
+      "checkedAt": "2026-12-18T05:38:52.477Z",
       "items": [
         {
           "id": "ea7vXZI-KuE",
@@ -730,8 +737,50 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-17T22:16:12.910Z",
+      "checkedAt": "2026-12-18T05:38:54.131Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/trapped-orcas-prince-rupert-9.7466808",
+          "title": "Body condition of trapped orcas near Prince Rupert, B.C., declining: researchers",
+          "published": "2026-12-18T01:55:31.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/trapped-orcas-prince-rupert-9.7466808",
+          "image": "https://i.cbc.ca/ais/c2c866c2-9e3b-4e2c-9d09-c662215efb91,1797555249540/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C107%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-government-court-riding-maps-constitutionality-9.7466749",
+          "title": "Alberta government asks province's top court to weigh in on constitutionality of new riding maps",
+          "published": "2026-12-18T00:31:07.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-court-riding-maps-constitutionality-9.7466749",
+          "image": "https://i.cbc.ca/ais/26d36d16-733e-40c7-aae8-1757e264b874,1782882252548/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/disappearing-island-josh-johnson-where-is-it-now-9.7466509",
+          "title": "Island that disappeared then reappeared in northern B.C. now falling apart, says B.C. Hydro",
+          "published": "2026-12-18T00:29:39.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/disappearing-island-josh-johnson-where-is-it-now-9.7466509",
+          "image": "https://i.cbc.ca/ais/24e99d04-76a0-42e6-b2f7-85b7a4a330f9,1797549208897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/landing-zones-lockheed-martin-medicine-hat-9.7466208",
+          "title": "Medicine Hat-based drone company doubling in size with new defence partnership",
+          "published": "2026-12-17T23:33:58.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/landing-zones-lockheed-martin-medicine-hat-9.7466208",
+          "image": "https://i.cbc.ca/ais/a7d4b5dc-e872-4395-bd38-97f0949f7b6a,1797547052061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3366%2C1893%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413",
+          "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+          "published": "2026-12-17T22:41:48.000Z",
+          "url": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413",
+          "image": "https://i.cbc.ca/ais/d50284f7-c97b-4bae-8ae5-675e39a1c016,1797544335027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C8%2C2132%2C1199%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485",
+          "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+          "published": "2026-12-17T22:38:04.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485",
+          "image": "https://i.cbc.ca/ais/1cea52ad-a298-479a-b498-4bdf2de23bbb,1796252519511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C181%2C6720%2C3780%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/saskatchewan/sask-bill-137-challenge-9.7466239",
           "title": "Challenge of Sask.'s pronoun legislation no longer headed to Supreme Court",
@@ -772,14 +821,7 @@
           "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
           "published": "2026-12-17T17:50:17.000Z",
           "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697",
-          "image": "https://i.cbc.ca/ais/41c6e73d-d594-4a59-bae0-113a2325483b,1797526780809/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C3550%2C1996%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652",
-          "title": "Back from G20, Carney jokes about how Trump's name was everywhere",
-          "published": "2026-12-17T17:32:30.000Z",
-          "url": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652",
-          "image": "https://i.cbc.ca/ais/2bd7d89d-ac72-4a76-b366-da5353f328cb,1797525831741/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C153%2C2952%2C1660%29%3B"
+          "image": "https://i.cbc.ca/ais/41c6e73d-d594-4a59-bae0-113a2325483b,1797556569228/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C202%2C3550%2C1996%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/merasty-missing-9.7465232",
@@ -789,18 +831,11 @@
           "image": "https://i.cbc.ca/ais/1.7589137,1752879208000/full/max/0/default.jpg?im=Crop%2Crect%3D%28255%2C452%2C5422%2C3049%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/st-marys-smell-forecast-9.7462211",
-          "title": "As fish sauce plant gets demolished, St. Mary's, N.L., lures tourists with 'smell forecasts'",
-          "published": "2026-12-17T13:30:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/st-marys-smell-forecast-9.7462211",
-          "image": "https://i.cbc.ca/ais/8dc63747-1cf5-4a79-9dae-c1fe70735676,1797353710181/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C730%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/namgis-specific-claim-51-million-settlement-9.7464636",
-          "title": "'Namgis Nation plans community consultations on how to use $51M settlement",
-          "published": "2026-12-17T13:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/namgis-specific-claim-51-million-settlement-9.7464636",
-          "image": "https://i.cbc.ca/ais/2d243636-8950-4854-b482-7c5e92937cb5,1797460800496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C1024%2C576%29%3B"
+          "id": "https://www.cbc.ca/news/canada/north/aklavik-declares-state-of-emergency-over-ongoing-power-outage-9.7465687",
+          "title": "N.W.T. community declares state of emergency over ongoing power outage",
+          "published": "2026-12-17T17:14:19.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/aklavik-declares-state-of-emergency-over-ongoing-power-outage-9.7465687",
+          "image": "https://i.cbc.ca/ais/1.5486096,1710262708000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/negotiating-team-irc-9.7465106",
@@ -808,40 +843,68 @@
           "published": "2026-12-17T12:48:03.000Z",
           "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/negotiating-team-irc-9.7465106",
           "image": "https://i.cbc.ca/ais/6368c7ec-7c2a-47ea-913d-2f6b3c17bbe9,1797526994004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C531%2C5472%2C3078%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744",
-          "title": "Blood Tribe accepts $842M settlement in land claim suit after nearly 50-year fight",
-          "published": "2026-12-17T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744",
-          "image": "https://i.cbc.ca/ais/1.2946180,1529627338000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/craft-folk-site-verifying-images-stories-canadian-crafters-9.7463692",
-          "title": "This site says it sells handmade crafts, but the details don’t add up",
-          "published": "2026-12-17T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/craft-folk-site-verifying-images-stories-canadian-crafters-9.7463692",
-          "image": "https://i.cbc.ca/ais/ca976acc-7f52-4499-b199-d9de971cc00e,1797533907116/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/north/inuktitut-language-school-resolute-bay-9.7462585",
-          "title": "Resolute Bay, Nunavut, principal proud as school implements new way of teaching Inuktitut",
-          "published": "2026-12-17T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/inuktitut-language-school-resolute-bay-9.7462585",
-          "image": "https://i.cbc.ca/ais/fd67f5a5-a381-4420-8b79-ac3c266925df,1797358231484/full/max/0/default.jpg?im=Crop%2Crect%3D%283%2C0%2C1906%2C1072%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/waywayseecappo-death-long-plain-supervisor-removal-9.7464777",
-          "title": "Case worker flagged concerns weeks before Manitoba child's death in CFS care: former staffers",
-          "published": "2026-12-17T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/waywayseecappo-death-long-plain-supervisor-removal-9.7464777",
-          "image": "https://i.cbc.ca/ais/1.6248207,1744147289000/full/max/0/default.jpg?im=Crop%2Crect%3D%2828%2C0%2C795%2C447%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-17T22:16:14.065Z",
+      "checkedAt": "2026-12-18T05:38:54.265Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "published": "2026-12-18T02:38:57.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "published": "2026-12-18T02:02:10.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+          "published": "2026-12-18T00:34:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "published": "2026-12-18T00:32:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
+          "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+          "published": "2026-12-18T00:17:57.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60c4/live/eb11ca40-fa2d-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+          "title": "Amazon versus Walmart – the race for faster delivery",
+          "published": "2026-12-18T00:02:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "published": "2026-12-17T23:57:19.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+          "published": "2026-12-17T23:22:33.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
           "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
@@ -850,32 +913,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-          "published": "2026-12-17T21:51:52.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "published": "2026-12-17T21:20:29.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
           "title": "At least 13 killed by mudslide in Peruvian Andes",
           "published": "2026-12-17T20:51:07.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-          "published": "2026-12-17T18:26:09.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
@@ -890,13 +932,6 @@
           "published": "2026-12-17T16:38:34.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
-          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-          "published": "2026-12-17T15:55:52.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
@@ -918,34 +953,6 @@
           "published": "2026-12-17T14:42:20.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "published": "2026-12-17T14:03:48.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
-          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-          "published": "2026-12-17T13:52:29.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
-          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-          "published": "2026-12-17T12:55:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "published": "2026-12-17T11:20:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg"
         }
       ]
     }
