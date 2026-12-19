@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-19T12:33:10.267Z",
+      "checkedAt": "2026-12-19T21:29:57.927Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-19T12:33:10.393Z",
+      "checkedAt": "2026-12-19T21:29:58.294Z",
       "items": [
         {
           "id": "yZlidF5QFSQ",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-19T12:33:13.198Z",
+      "checkedAt": "2026-12-19T21:30:01.782Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-19T12:33:13.925Z",
+      "checkedAt": "2026-12-19T21:30:02.464Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-19T12:33:10.149Z",
+      "checkedAt": "2026-12-19T21:29:57.811Z",
       "items": [
         {
           "id": "qXiVA1HcyGk",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-19T12:33:10.498Z",
+      "checkedAt": "2026-12-19T21:29:58.469Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,8 +517,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-19T12:33:10.679Z",
+      "checkedAt": "2026-12-19T21:29:58.740Z",
       "items": [
+        {
+          "id": "MpYa6DGZYDc",
+          "title": "Give every thing its due time and focus",
+          "published": "2026-12-19T15:06:27.000Z",
+          "url": "https://www.youtube.com/watch?v=MpYa6DGZYDc",
+          "image": "https://i.ytimg.com/vi/MpYa6DGZYDc/hqdefault.jpg"
+        },
         {
           "id": "UHqD9jEvMDY",
           "title": "Do I need to repeat my salah if I see discharge after salah?",
@@ -616,19 +623,19 @@
           "published": "2026-11-28T15:10:44.000Z",
           "url": "https://www.youtube.com/watch?v=Q4jSe4hio7w",
           "image": "https://i.ytimg.com/vi/Q4jSe4hio7w/hqdefault.jpg"
-        },
-        {
-          "id": "djQaxHShCVI",
-          "title": "Minor Signs of the Day of Judgement (Part 2) I Dr. Haifaa Younis I Jannah Institute",
-          "published": "2026-11-18T22:07:17.000Z",
-          "url": "https://www.youtube.com/watch?v=djQaxHShCVI",
-          "image": "https://i.ytimg.com/vi/djQaxHShCVI/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-19T12:33:10.860Z",
+      "checkedAt": "2026-12-19T21:29:58.904Z",
       "items": [
+        {
+          "id": "0iakx7hFThE",
+          "title": "It's Time to Stop Being Afraid",
+          "published": "2026-12-19T17:00:06.000Z",
+          "url": "https://www.youtube.com/watch?v=0iakx7hFThE",
+          "image": "https://i.ytimg.com/vi/0iakx7hFThE/hqdefault.jpg"
+        },
         {
           "id": "6p2l3CPyW0k",
           "title": "When bad news hits, is Allah your first thought or your last resort?",
@@ -726,135 +733,170 @@
           "published": "2026-11-25T11:06:23.000Z",
           "url": "https://www.youtube.com/watch?v=P3bHrAO3O1w",
           "image": "https://i.ytimg.com/vi/P3bHrAO3O1w/hqdefault.jpg"
-        },
-        {
-          "id": "Aw6FwNBB2KU",
-          "title": "Tests in this life don't mean Allah has stopped loving you. Sometimes, He wants to bring you closer.",
-          "published": "2026-11-24T11:02:51.000Z",
-          "url": "https://www.youtube.com/watch?v=Aw6FwNBB2KU",
-          "image": "https://i.ytimg.com/vi/Aw6FwNBB2KU/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-19T12:33:13.394Z",
+      "checkedAt": "2026-12-19T21:30:01.864Z",
       "items": [
         {
-          "id": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-final-dec-18-9.7468599",
-          "title": "Laborda scores winner as Whitecaps top Revolution to win franchise's 1st MLS Cup",
-          "published": "2026-12-19T04:28:58.000Z",
-          "url": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-final-dec-18-9.7468599",
-          "image": "https://i.cbc.ca/ais/aa355628-ebbf-425c-b8f4-e20043c3f62d,1797656000477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C267%2C5113%2C2876%29%3B"
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/gus-is-back-after-surgery-9.7468951",
+          "title": "Halifax's beloved 104-year-old gopher tortoise returns to public life after surgery",
+          "published": "2026-12-19T20:31:13.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/gus-is-back-after-surgery-9.7468951",
+          "image": "https://i.cbc.ca/ais/7b9eb4e8-135e-4dc6-bbe9-12097fd61567,1797709473632/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/southwest-bc-orphaned-bear-rescue-9.7468488",
-          "title": "After resident pushback, B.C. allows wildlife charity to rescue orphaned bear cubs",
-          "published": "2026-12-19T01:14:56.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/southwest-bc-orphaned-bear-rescue-9.7468488",
-          "image": "https://i.cbc.ca/ais/ad65193b-7d45-493a-b88e-6aad0cc63933,1797640375148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C2048%2C1152%29%3B"
+          "id": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
+          "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+          "published": "2026-12-19T19:37:02.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
+          "image": "https://i.cbc.ca/ais/236cd68c-ed64-4f4d-b84e-54ac1b51e3e2,1797704770691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C304%2C5829%2C3278%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250",
-          "title": "B.C. vacancy tax brings in $77M in 2025, as provincial review underway",
-          "published": "2026-12-18T22:55:09.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250",
-          "image": "https://i.cbc.ca/ais/36a17356-fb0b-4fd8-a4ae-ca7c7e0aae6d,1797633797312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C520%2C5000%2C2812%29%3B"
+          "id": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831",
+          "title": "Flight headed to Aklavik, N.W.T., to fix power after 2-day outage",
+          "published": "2026-12-19T17:49:14.000Z",
+          "url": "https://www.cbc.ca/news/canada/aklavik-nwt-power-outage-9.7468831",
+          "image": "https://i.cbc.ca/ais/51b8203e-e956-4a39-b80e-2ce44eeb4e71,1797702150477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C117%2C1265%2C711%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/accused-father-son-murder-jackson-doyle-9.7468114",
-          "title": "Son accused of killing father finishes testifying at own murder trial",
-          "published": "2026-12-18T22:41:23.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/accused-father-son-murder-jackson-doyle-9.7468114",
-          "image": "https://i.cbc.ca/ais/1e0f22d8-f907-43a1-bd8d-70297cfbf00a,1797628648749/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C125%2C1057%2C594%29%3B"
+          "id": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767",
+          "title": "Video shows moments before train crashes into semi trailer near Portage la Prairie, Man.",
+          "published": "2026-12-19T15:28:14.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767",
+          "image": "https://i.cbc.ca/ais/e6a7d21a-5114-4fbb-a557-b711ce237aeb,1797696832453/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/dripa-undrip-bc-mining-gitxaala-9.7468111",
-          "title": "B.C. granted delay in top court mineral claims case ahead of planned DRIPA repeal",
-          "published": "2026-12-18T22:17:38.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/dripa-undrip-bc-mining-gitxaala-9.7468111",
-          "image": "https://i.cbc.ca/ais/1.3538116,1460749537000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C103%2C1113%2C626%29%3B"
+          "id": "https://www.cbc.ca/news/canada/toronto/toronto-police-2026-chief-talks-year-end-9.7465719",
+          "title": "Home invasions, guns-for-hire and cops in handcuffs: Toronto's police chief on the force's dramatic year",
+          "published": "2026-12-19T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-2026-chief-talks-year-end-9.7465719",
+          "image": "https://i.cbc.ca/ais/7f3dc26a-5e09-48ba-abcb-44c3bdfd912d,1797526552608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C361%2C6928%2C3897%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/north/parks-canada-job-cuts-800-employees-union-9.7467914",
-          "title": "At least 800 Parks Canada jobs safe from cuts, union says",
-          "published": "2026-12-18T21:23:47.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/parks-canada-job-cuts-800-employees-union-9.7467914",
-          "image": "https://i.cbc.ca/ais/580609cb-326e-4b52-ac03-4709be536bbe,1797628608536/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/pwhl-2026-27-nova-scotians-ava-adam-sara-stewart-9.7467696",
+          "title": "New crop of Nova Scotian PWHLers aim to inspire next generation",
+          "published": "2026-12-19T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/pwhl-2026-27-nova-scotians-ava-adam-sara-stewart-9.7467696",
+          "image": "https://i.cbc.ca/ais/44132b44-6b2b-4cdc-b4cb-5ca3d36b3e5f,1797623462420/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C177%2C4373%2C2459%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/world/new-hampshire-manhunt-plane-quebec-9.7467774",
-          "title": "No sign of American fugitive in Canada after plane found abandoned in Quebec",
-          "published": "2026-12-18T20:56:27.000Z",
-          "url": "https://www.cbc.ca/news/world/new-hampshire-manhunt-plane-quebec-9.7467774",
-          "image": "https://i.cbc.ca/ais/53e41bda-e02f-4c91-a9b3-4ae249da5256,1797626251106/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C118%2C5621%2C3161%29%3B"
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/support-local-buy-canadian-movement-trade-war-9.7466115",
+          "title": "N.S. shoppers support local this holiday season amid ongoing U.S. trade tensions",
+          "published": "2026-12-19T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/support-local-buy-canadian-movement-trade-war-9.7466115",
+          "image": "https://i.cbc.ca/ais/cb03269e-673b-4bb6-a316-9956f4f2c4fe,1797678908719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473",
-          "title": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",
-          "published": "2026-12-18T17:52:16.000Z",
-          "url": "https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473",
-          "image": "https://i.cbc.ca/ais/1.6638386,1701718117000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C41%2C4053%2C2279%29%3B"
+          "id": "https://www.cbc.ca/news/canada/new-brunswick/growth-in-girls-hockey-ice-time-9.7467383",
+          "title": "Growth in girls hockey prompts calls for more facilities, more ice time",
+          "published": "2026-12-19T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/new-brunswick/growth-in-girls-hockey-ice-time-9.7467383",
+          "image": "https://i.cbc.ca/ais/72d509f4-fc01-4d62-8414-74e0ca9ccf1a,1713453985511/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/toronto/ttc-mandeep-lali-out-board-chair-9.7467514",
-          "title": "TTC CEO Mandeep Lali fired: board chair",
-          "published": "2026-12-18T17:13:10.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/ttc-mandeep-lali-out-board-chair-9.7467514",
-          "image": "https://i.cbc.ca/ais/a16c0a55-6b68-4ef0-a6a1-5d78b10ec418,1797615586906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C545%2C7738%2C4352%29%3B"
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-eastern-health-lawsuit-discontinued-covid-costs-portuguese-ships-9.7467845",
+          "title": "N.L. health authority halts $1M lawsuit over COVID-19 care costs for Portuguese ships",
+          "published": "2026-12-19T09:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-eastern-health-lawsuit-discontinued-covid-costs-portuguese-ships-9.7467845",
+          "image": "https://i.cbc.ca/ais/1.6108614,1692115495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064",
-          "title": "'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops",
-          "published": "2026-12-18T13:55:23.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064",
-          "image": "https://i.cbc.ca/ais/f7d0453c-cbc6-4b5e-9522-f3000ddd3736,1797633285045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+          "id": "https://www.cbc.ca/news/canada/calgary/sidhu-what-a-super-el-nino-means-for-canadian-skiers-9.7457575",
+          "title": "What a super El Niño could mean for your ski season",
+          "published": "2026-12-19T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/sidhu-what-a-super-el-nino-means-for-canadian-skiers-9.7457575",
+          "image": "https://i.cbc.ca/ais/645f419e-afb9-4c6b-9b4a-c66d8acc874c,1797558218613/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-banff-competition-monopoly-9.7465241",
-          "title": "Alberta asks feds to increase tourism industry competition in Banff, Jasper",
-          "published": "2026-12-18T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-banff-competition-monopoly-9.7465241",
-          "image": "https://i.cbc.ca/ais/1.6930565,1797556493467/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C5195%2C2922%29%3B"
+          "id": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
+          "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
+          "published": "2026-12-19T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
+          "image": "https://i.cbc.ca/ais/642ea1f9-635d-479b-8690-aa6f580aac5a,1797619038056/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
-          "title": "Quebec premier suspends Anne Nguyen from ministerial duties after résumé controversy",
-          "published": "2026-12-18T11:56:57.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
-          "image": "https://i.cbc.ca/ais/50ce49f6-bc79-46c4-a0d9-bab32ebf51de,1797631050900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5128%2C2884%29%3B"
+          "id": "https://www.cbc.ca/news/canada/montreal/food-insecurity-laval-groups-relais-communautaire-au-panier-9.7463864",
+          "title": "Food insecurity has been rising in Laval, Que. These groups are trying to tackle it",
+          "published": "2026-12-19T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/food-insecurity-laval-groups-relais-communautaire-au-panier-9.7463864",
+          "image": "https://i.cbc.ca/ais/1992b1d5-c44b-4bed-ac14-2cb223b780f7,1797443020562/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C2048%2C1152%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/health/peptides-young-men-boys-9.7464073",
-          "title": "Many injectable peptides aren't approved or backed by science. But men and boys are flocking to them",
-          "published": "2026-12-18T09:00:24.000Z",
-          "url": "https://www.cbc.ca/news/health/peptides-young-men-boys-9.7464073",
-          "image": "https://i.cbc.ca/ais/98f7a9e3-0495-4c6e-985f-2e286cb443d7,1797542998841/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+          "id": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901",
+          "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
+          "published": "2026-12-19T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901",
+          "image": "https://i.cbc.ca/ais/16fef579-0123-42a5-9a4b-6ea97cc6ccab,1797633454125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6582%2C3702%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916",
-          "title": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
-          "published": "2026-12-18T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916",
-          "image": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B"
+          "id": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
+          "title": "B.C.'s Coquihalla Highway reopens after more than 12 hours, Highway 1 closed for avalanche control",
+          "published": "2026-12-19T03:29:28.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
+          "image": "https://i.cbc.ca/ais/0175e758-f4f9-421e-8bde-f4e61469817c,1797701758522/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C781%2C439%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805",
-          "title": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
-          "published": "2026-12-18T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805",
-          "image": "https://i.cbc.ca/ais/2e88d99f-c00a-4477-918c-c362c5fb403d,1797622993634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C188%2C4032%2C2268%29%3B"
+          "id": "https://www.cbc.ca/player/play/9.7468589",
+          "title": "Rat bite lands inmate of rodent-infested N.L. prison in hospital",
+          "published": "2026-12-19T03:02:16.000Z",
+          "url": "https://www.cbc.ca/player/play/9.7468589",
+          "image": "https://i.cbc.ca/ais/0f43fa1a-7398-42f9-8f49-35ea1bf00a0d,1797642971117/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-19T12:33:14.023Z",
+      "checkedAt": "2026-12-19T21:30:02.591Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "published": "2026-12-19T20:38:17.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "published": "2026-12-19T19:12:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "published": "2026-12-19T19:07:20.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "published": "2026-12-19T17:22:40.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "published": "2026-12-19T15:59:59.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "published": "2026-12-19T13:01:23.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-          "published": "2026-12-19T11:55:10.000Z",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "published": "2026-12-19T12:37:58.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
@@ -885,13 +927,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-          "published": "2026-12-19T03:10:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
           "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
           "published": "2026-12-19T01:58:10.000Z",
@@ -899,11 +934,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "published": "2026-12-19T00:33:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
+          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+          "published": "2026-12-19T01:13:58.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
@@ -918,41 +953,6 @@
           "published": "2026-12-19T00:16:22.000Z",
           "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-          "published": "2026-12-19T00:12:39.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
-          "title": "A little boy's thank you letter takes this Indian film to Oscars",
-          "published": "2026-12-19T00:01:55.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "published": "2026-12-18T23:54:54.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
-          "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
-          "published": "2026-12-18T23:01:59.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "published": "2026-12-18T21:18:24.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
         }
       ]
     }
