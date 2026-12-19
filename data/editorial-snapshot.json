@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-19T10:06:41.469Z",
+      "checkedAt": "2026-12-19T12:33:10.267Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-19T10:06:41.493Z",
+      "checkedAt": "2026-12-19T12:33:10.393Z",
       "items": [
         {
           "id": "yZlidF5QFSQ",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-19T10:06:43.317Z",
+      "checkedAt": "2026-12-19T12:33:13.198Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-19T10:06:45.119Z",
+      "checkedAt": "2026-12-19T12:33:13.925Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-19T10:06:41.376Z",
+      "checkedAt": "2026-12-19T12:33:10.149Z",
       "items": [
         {
           "id": "qXiVA1HcyGk",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-19T10:06:41.559Z",
+      "checkedAt": "2026-12-19T12:33:10.498Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-19T10:06:41.574Z",
+      "checkedAt": "2026-12-19T12:33:10.679Z",
       "items": [
         {
           "id": "UHqD9jEvMDY",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-19T10:06:41.588Z",
+      "checkedAt": "2026-12-19T12:33:10.860Z",
       "items": [
         {
           "id": "6p2l3CPyW0k",
@@ -737,7 +737,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-19T10:06:43.592Z",
+      "checkedAt": "2026-12-19T12:33:13.394Z",
       "items": [
         {
           "id": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-final-dec-18-9.7468599",
@@ -847,12 +847,12 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-19T10:06:45.256Z",
+      "checkedAt": "2026-12-19T12:33:14.023Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-          "title": "Chinese premiere of Dune: Part Three cancelled",
-          "published": "2026-12-19T08:04:25.000Z",
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "published": "2026-12-19T11:55:10.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
         },
@@ -921,7 +921,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
           "published": "2026-12-19T00:12:39.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
@@ -942,7 +942,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
-          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
           "published": "2026-12-18T23:01:59.000Z",
           "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
