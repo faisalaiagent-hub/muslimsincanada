@@ -1618,6 +1618,33 @@
           "published": "2026-12-18T02:38:57.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T05:28:54.099Z",
+      "items": [
+        {
+          "id": "bab362fbc1aa",
+          "kind": "news",
+          "title": "B.C. vacancy tax brings in $77M in 2025, as provincial review underway",
+          "summary": "A recent headline from CBC News · Canada. Follow the original reporting for the full story and context.",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250",
+          "sourceId": "cbc-canada",
+          "source": "CBC News · Canada",
+          "image": "https://i.cbc.ca/ais/36a17356-fb0b-4fd8-a4ae-ca7c7e0aae6d,1797633797312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C520%2C5000%2C2812%29%3B",
+          "published": "2026-12-18T22:55:09.000Z"
+        },
+        {
+          "id": "3e0f6dfc4438",
+          "kind": "guide",
+          "title": "A practical starting point for newcomers",
+          "summary": "Explore named settlement and community-service providers. Confirm current services and eligibility directly with each provider.",
+          "url": "/resources?category=Newcomers",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/volunteers.jpg"
+        }
+      ]
     }
   ]
 }

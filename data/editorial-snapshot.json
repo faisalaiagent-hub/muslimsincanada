@@ -152,8 +152,22 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-18T22:12:32.735Z",
+      "checkedAt": "2026-12-19T05:28:53.690Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
+          "title": "RCMP Shuts Down War Crimes Investigations, Including Gaza",
+          "published": "2026-12-18T23:21:29.000Z",
+          "url": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20251221-40038055-40038048-BODY_OF_PALESTINIAN_KILLED_IN_ISRAELI_DRONE_STRIKE_BROUGHT_TO_HOSPITAL_IN_EASTERN_GAZA.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/police-scandals-across-canada-raise-concerns-over-systemic-corruption/",
+          "title": "Police Scandals Across Canada Raise Concerns Over Systemic Corruption",
+          "published": "2026-12-18T23:17:29.000Z",
+          "url": "https://www.muslimnetwork.tv/police-scandals-across-canada-raise-concerns-over-systemic-corruption/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-introspectivedsgn-5895409.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/unrwa-seeks-599-7m-for-palestine-emergency-response/",
           "title": "UNRWA seeks $599.7M for Palestine emergency response",
@@ -186,15 +200,13 @@
           "id": "https://www.muslimnetwork.tv/china-continues-crimes-against-humanity-targeting-uyghurs-other-muslims/",
           "title": "China continues crimes against humanity targeting Uyghurs, other Muslims",
           "published": "2026-12-18T20:59:02.000Z",
-          "url": "https://www.muslimnetwork.tv/china-continues-crimes-against-humanity-targeting-uyghurs-other-muslims/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-open-borders-36943569.jpg"
+          "url": "https://www.muslimnetwork.tv/china-continues-crimes-against-humanity-targeting-uyghurs-other-muslims/"
         },
         {
           "id": "https://www.muslimnetwork.tv/sri-lankan-muslim-groups-demand-end-to-islamic-attire-restrictions/",
           "title": "Sri Lankan Muslim groups demand end to Islamic attire restrictions",
           "published": "2026-12-18T20:57:05.000Z",
-          "url": "https://www.muslimnetwork.tv/sri-lankan-muslim-groups-demand-end-to-islamic-attire-restrictions/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-asadphoto-1450368.jpg"
+          "url": "https://www.muslimnetwork.tv/sri-lankan-muslim-groups-demand-end-to-islamic-attire-restrictions/"
         },
         {
           "id": "https://www.muslimnetwork.tv/nepalis-protest-israeli-killing-of-four-un-peacekeeping-compatriots/",
@@ -207,23 +219,11 @@
           "title": "3 killed, 13 injured in Russia-Ukraine overnight strikes",
           "published": "2026-12-18T07:23:55.000Z",
           "url": "https://www.muslimnetwork.tv/3-killed-13-injured-in-russia-ukraine-overnight-strikes/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/pakistani-schoolboy-develops-talking-robot-plans-smart-vehicle/",
-          "title": "Pakistani schoolboy develops talking robot, plans smart vehicle",
-          "published": "2026-12-18T07:01:24.000Z",
-          "url": "https://www.muslimnetwork.tv/pakistani-schoolboy-develops-talking-robot-plans-smart-vehicle/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/at-19-maryam-nasim-becomes-australias-youngest-mp/",
-          "title": "At 19, Maryam Nasim becomes Australia’s youngest MP",
-          "published": "2026-12-18T06:57:04.000Z",
-          "url": "https://www.muslimnetwork.tv/at-19-maryam-nasim-becomes-australias-youngest-mp/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-18T22:12:33.551Z",
+      "checkedAt": "2026-12-19T05:28:53.934Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -737,8 +737,36 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-18T22:12:33.026Z",
+      "checkedAt": "2026-12-19T05:28:53.767Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250",
+          "title": "B.C. vacancy tax brings in $77M in 2025, as provincial review underway",
+          "published": "2026-12-18T22:55:09.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250",
+          "image": "https://i.cbc.ca/ais/36a17356-fb0b-4fd8-a4ae-ca7c7e0aae6d,1797633797312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C520%2C5000%2C2812%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/accused-father-son-murder-jackson-doyle-9.7468114",
+          "title": "Son accused of killing father finishes testifying at own murder trial",
+          "published": "2026-12-18T22:41:23.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/accused-father-son-murder-jackson-doyle-9.7468114",
+          "image": "https://i.cbc.ca/ais/1e0f22d8-f907-43a1-bd8d-70297cfbf00a,1797628648749/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C125%2C1057%2C594%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/dripa-undrip-bc-mining-gitxaala-9.7468111",
+          "title": "B.C. granted delay in top court mineral claims case ahead of planned DRIPA repeal",
+          "published": "2026-12-18T22:17:38.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/dripa-undrip-bc-mining-gitxaala-9.7468111",
+          "image": "https://i.cbc.ca/ais/1.3538116,1460749537000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C103%2C1113%2C626%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/north/parks-canada-job-cuts-800-employees-union-9.7467914",
+          "title": "At least 800 Parks Canada jobs safe from cuts, union says",
+          "published": "2026-12-18T21:23:47.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/parks-canada-job-cuts-800-employees-union-9.7467914",
+          "image": "https://i.cbc.ca/ais/580609cb-326e-4b52-ac03-4709be536bbe,1797628608536/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/world/new-hampshire-manhunt-plane-quebec-9.7467774",
           "title": "No sign of American fugitive in Canada after plane found abandoned in Quebec",
@@ -761,6 +789,13 @@
           "image": "https://i.cbc.ca/ais/a16c0a55-6b68-4ef0-a6a1-5d78b10ec418,1797615586906/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C545%2C7738%2C4352%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064",
+          "title": "'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops",
+          "published": "2026-12-18T13:55:23.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064",
+          "image": "https://i.cbc.ca/ais/f7d0453c-cbc6-4b5e-9522-f3000ddd3736,1797633285045/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/calgary/alberta-banff-competition-monopoly-9.7465241",
           "title": "Alberta asks feds to increase tourism industry competition in Banff, Jasper",
           "published": "2026-12-18T12:00:00.000Z",
@@ -772,7 +807,7 @@
           "title": "Quebec premier suspends Anne Nguyen from ministerial duties after résumé controversy",
           "published": "2026-12-18T11:56:57.000Z",
           "url": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933",
-          "image": "https://i.cbc.ca/ais/4194dc50-b771-44f8-a186-0507e6067d05,1797613888840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C179%2C3389%2C1906%29%3B"
+          "image": "https://i.cbc.ca/ais/50ce49f6-bc79-46c4-a0d9-bab32ebf51de,1797631050900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5128%2C2884%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/health/peptides-young-men-boys-9.7464073",
@@ -808,53 +843,95 @@
           "published": "2026-12-18T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/montreal/many-montreal-area-hospitals-still-without-bedside-tvs-9.7464444",
           "image": "https://i.cbc.ca/ais/4b8cde0f-feb8-4813-9035-efdd04b4aec8,1797450313175/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C890%2C500%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261",
-          "title": "The Vancouver Whitecaps are a win away from becoming MLS champions. But their future is still in doubt",
-          "published": "2026-12-18T09:00:00.000Z",
-          "url": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261",
-          "image": "https://i.cbc.ca/ais/506889f5-5bfd-4387-b3c9-d0fc91747dd8,1797540785289/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4200%2C2362%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/trapped-orcas-prince-rupert-9.7466808",
-          "title": "Condition of trapped orcas near Prince Rupert, B.C., declining: researchers",
-          "published": "2026-12-18T01:55:31.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/trapped-orcas-prince-rupert-9.7466808",
-          "image": "https://i.cbc.ca/ais/c2c866c2-9e3b-4e2c-9d09-c662215efb91,1797618710138/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C107%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-government-court-riding-maps-constitutionality-9.7466749",
-          "title": "Alberta government asks province's top court to weigh in on constitutionality of new riding maps",
-          "published": "2026-12-18T00:31:07.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-court-riding-maps-constitutionality-9.7466749",
-          "image": "https://i.cbc.ca/ais/26d36d16-733e-40c7-aae8-1757e264b874,1782882252548/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/disappearing-island-josh-johnson-where-is-it-now-9.7466509",
-          "title": "Island that disappeared then reappeared in northern B.C. now falling apart, says B.C. Hydro",
-          "published": "2026-12-18T00:29:39.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/disappearing-island-josh-johnson-where-is-it-now-9.7466509",
-          "image": "https://i.cbc.ca/ais/24e99d04-76a0-42e6-b2f7-85b7a4a330f9,1797549208897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/landing-zones-lockheed-martin-medicine-hat-9.7466208",
-          "title": "Medicine Hat-based drone company doubling in size with new defence partnership",
-          "published": "2026-12-17T23:33:58.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/landing-zones-lockheed-martin-medicine-hat-9.7466208",
-          "image": "https://i.cbc.ca/ais/a7d4b5dc-e872-4395-bd38-97f0949f7b6a,1797547052061/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3366%2C1893%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-18T22:12:33.828Z",
+      "checkedAt": "2026-12-19T05:28:54.009Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "published": "2026-12-18T21:45:15.000Z",
+          "published": "2026-12-19T05:13:33.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "published": "2026-12-19T04:47:47.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "published": "2026-12-19T03:33:24.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+          "published": "2026-12-19T03:10:23.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+          "published": "2026-12-19T01:58:10.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "published": "2026-12-19T00:33:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "published": "2026-12-19T00:28:59.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "published": "2026-12-19T00:16:22.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "published": "2026-12-19T00:12:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+          "title": "A little boy's thank you letter takes this Indian film to Oscars",
+          "published": "2026-12-19T00:01:55.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "published": "2026-12-18T23:54:54.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
+          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "published": "2026-12-18T23:01:59.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
@@ -862,13 +939,6 @@
           "published": "2026-12-18T21:18:24.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-          "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-          "published": "2026-12-18T20:23:54.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
@@ -883,76 +953,6 @@
           "published": "2026-12-18T19:55:02.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c64gnge034p7o",
-          "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-          "published": "2026-12-18T19:09:26.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "published": "2026-12-18T16:25:48.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "published": "2026-12-18T16:24:32.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "published": "2026-12-18T15:51:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
-          "title": "US man who faced nine execution dates told by judge he can walk free from court",
-          "published": "2026-12-18T14:43:54.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
-          "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-          "published": "2026-12-18T14:21:37.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
-          "published": "2026-12-18T12:49:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck053336011zo",
-          "title": "Eight people die as floods hit Tanzania's main city",
-          "published": "2026-12-18T12:34:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-          "published": "2026-12-18T02:38:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
-          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-          "published": "2026-12-18T00:34:48.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg"
         }
       ]
     }
