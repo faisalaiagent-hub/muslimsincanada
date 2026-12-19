@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-18T22:12:31.073Z",
+      "checkedAt": "2026-12-19T10:06:41.469Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-18T22:12:31.102Z",
+      "checkedAt": "2026-12-19T10:06:41.493Z",
       "items": [
+        {
+          "id": "yZlidF5QFSQ",
+          "title": "Where Doubt Really Comes From | Dr. Omar Suleiman",
+          "published": "2026-12-18T23:35:06.000Z",
+          "url": "https://www.youtube.com/watch?v=yZlidF5QFSQ",
+          "image": "https://i.ytimg.com/vi/yZlidF5QFSQ/hqdefault.jpg"
+        },
         {
           "id": "Vn2rs21kX-k",
           "title": "What If You're Chasing the Wrong Success? | LATEST Khutbah by Dr. Omar Suleiman",
@@ -141,18 +148,11 @@
           "published": "2026-12-14T15:00:09.000Z",
           "url": "https://www.youtube.com/watch?v=bujQSbHwQPw",
           "image": "https://i.ytimg.com/vi/bujQSbHwQPw/hqdefault.jpg"
-        },
-        {
-          "id": "SlsRHCRxZHI",
-          "title": "How To Turn Your Weakness Into Strength | Khutbah by Dr. Omar Suleiman",
-          "published": "2026-12-11T19:30:07.000Z",
-          "url": "https://www.youtube.com/watch?v=SlsRHCRxZHI",
-          "image": "https://i.ytimg.com/vi/SlsRHCRxZHI/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-19T05:28:53.690Z",
+      "checkedAt": "2026-12-19T10:06:43.317Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-19T05:28:53.934Z",
+      "checkedAt": "2026-12-19T10:06:45.119Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,8 +297,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-18T22:12:30.976Z",
+      "checkedAt": "2026-12-19T10:06:41.376Z",
       "items": [
+        {
+          "id": "qXiVA1HcyGk",
+          "title": "Milwaukee Mosque Attack: A Prayer for Peace and Safety",
+          "published": "2026-12-19T02:28:42.000Z",
+          "url": "https://www.youtube.com/watch?v=qXiVA1HcyGk",
+          "image": "https://i.ytimg.com/vi/qXiVA1HcyGk/hqdefault.jpg"
+        },
         {
           "id": "U4aKQ7ARqvo",
           "title": "What Does the Quran Teach Us About Jesus?",
@@ -396,18 +403,11 @@
           "published": "2026-12-08T15:16:04.000Z",
           "url": "https://www.youtube.com/watch?v=46nWxyz-sAU",
           "image": "https://i.ytimg.com/vi/46nWxyz-sAU/hqdefault.jpg"
-        },
-        {
-          "id": "5XJpLAA92Q4",
-          "title": "Can You Find God Outside Islam? Exploring Faith",
-          "published": "2026-12-07T19:36:10.000Z",
-          "url": "https://www.youtube.com/watch?v=5XJpLAA92Q4",
-          "image": "https://i.ytimg.com/vi/5XJpLAA92Q4/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-18T22:12:31.174Z",
+      "checkedAt": "2026-12-19T10:06:41.559Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-18T22:12:31.195Z",
+      "checkedAt": "2026-12-19T10:06:41.574Z",
       "items": [
         {
           "id": "UHqD9jEvMDY",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-18T22:12:31.288Z",
+      "checkedAt": "2026-12-19T10:06:41.588Z",
       "items": [
         {
           "id": "6p2l3CPyW0k",
@@ -737,8 +737,22 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-19T05:28:53.767Z",
+      "checkedAt": "2026-12-19T10:06:43.592Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-final-dec-18-9.7468599",
+          "title": "Laborda scores winner as Whitecaps top Revolution to win franchise's 1st MLS Cup",
+          "published": "2026-12-19T04:28:58.000Z",
+          "url": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-final-dec-18-9.7468599",
+          "image": "https://i.cbc.ca/ais/aa355628-ebbf-425c-b8f4-e20043c3f62d,1797656000477/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C267%2C5113%2C2876%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/southwest-bc-orphaned-bear-rescue-9.7468488",
+          "title": "After resident pushback, B.C. allows wildlife charity to rescue orphaned bear cubs",
+          "published": "2026-12-19T01:14:56.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/southwest-bc-orphaned-bear-rescue-9.7468488",
+          "image": "https://i.cbc.ca/ais/ad65193b-7d45-493a-b88e-6aad0cc63933,1797640375148/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C2048%2C1152%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250",
           "title": "B.C. vacancy tax brings in $77M in 2025, as provincial review underway",
@@ -829,26 +843,26 @@
           "published": "2026-12-18T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805",
           "image": "https://i.cbc.ca/ais/2e88d99f-c00a-4477-918c-c362c5fb403d,1797622993634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C188%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956",
-          "title": "Rising deportations in Montreal's Park Ex leave asylum seekers in fear",
-          "published": "2026-12-18T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956",
-          "image": "https://i.cbc.ca/ais/65d31361-5976-4703-ada6-7e3e06e8a73c,1797532463321/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C1309%2C736%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/many-montreal-area-hospitals-still-without-bedside-tvs-9.7464444",
-          "title": "Many Montreal-area hospitals still without bedside TVs after supplier’s bankruptcy",
-          "published": "2026-12-18T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/many-montreal-area-hospitals-still-without-bedside-tvs-9.7464444",
-          "image": "https://i.cbc.ca/ais/4b8cde0f-feb8-4813-9035-efdd04b4aec8,1797450313175/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C890%2C500%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-19T05:28:54.009Z",
+      "checkedAt": "2026-12-19T10:06:45.256Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "published": "2026-12-19T08:04:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+          "title": "US says thousands of Somali refugees could be deported",
+          "published": "2026-12-19T07:27:23.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -865,7 +879,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
           "published": "2026-12-19T03:33:24.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
@@ -896,7 +910,7 @@
           "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
           "published": "2026-12-19T00:28:59.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bf1/live/2e6c55f0-fb85-11f1-b462-6bbda1ac84cb.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
@@ -939,20 +953,6 @@
           "published": "2026-12-18T21:18:24.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "published": "2026-12-18T19:57:35.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "published": "2026-12-18T19:55:02.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
         }
       ]
     }
