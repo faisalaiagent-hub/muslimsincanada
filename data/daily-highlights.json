@@ -1645,6 +1645,33 @@
           "image": "/media/volunteers.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T05:20:28.272Z",
+      "items": [
+        {
+          "id": "d7a78241ae09",
+          "kind": "guide",
+          "title": "A helping hand for families",
+          "summary": "Explore family and community support resources, with links to the organizations that provide them.",
+          "url": "/resources?category=Family%20%26%20support",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/community-friends.jpg"
+        },
+        {
+          "id": "3ad9a7af1446",
+          "kind": "talk",
+          "title": "Milwaukee Mosque Attack: A Prayer for Peace and Safety",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=qXiVA1HcyGk",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/qXiVA1HcyGk/hqdefault.jpg",
+          "published": "2026-12-19T02:28:42.000Z"
+        }
+      ]
     }
   ]
 }
