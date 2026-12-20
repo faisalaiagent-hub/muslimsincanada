@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-20T05:20:23.123Z",
+      "checkedAt": "2026-12-20T10:13:05.756Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-20T05:20:23.233Z",
+      "checkedAt": "2026-12-20T10:13:05.831Z",
       "items": [
         {
           "id": "yZlidF5QFSQ",
@@ -152,78 +152,78 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-20T05:20:26.694Z",
+      "checkedAt": "2026-12-20T10:13:07.759Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/",
+          "title": "Türkiye brings family physicians into nationwide home health care",
+          "published": "2026-12-20T06:17:50.000Z",
+          "url": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-turan-kaymaz-98046252-17900477.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/turkiye-expands-isdb-partnership-for-green-industrialization/",
+          "title": "Türkiye expands IsDB partnership for green industrialization",
+          "published": "2026-12-20T06:15:56.000Z",
+          "url": "https://www.muslimnetwork.tv/turkiye-expands-isdb-partnership-for-green-industrialization/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-martijn-stoof-2150654344-32011638.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/swedish-company-plans-three-major-ai-data-centers-in-oman/",
+          "title": "Swedish company plans three major AI data centers in Oman",
+          "published": "2026-12-20T06:01:57.000Z",
+          "url": "https://www.muslimnetwork.tv/swedish-company-plans-three-major-ai-data-centers-in-oman/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-brett-sayles-4508751.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/syria-vows-swift-reforms-to-improve-citizens-living-conditions/",
+          "title": "Syria vows swift reforms to improve citizens’ living conditions",
+          "published": "2026-12-20T06:00:38.000Z",
+          "url": "https://www.muslimnetwork.tv/syria-vows-swift-reforms-to-improve-citizens-living-conditions/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_28d9dd176dbf547edc88eb5242f27049.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/iraq-reaches-preliminary-agreements-with-exxonmobil-and-chevron/",
+          "title": "Iraq reaches preliminary agreements with ExxonMobil and Chevron",
+          "published": "2026-12-20T05:59:28.000Z",
+          "url": "https://www.muslimnetwork.tv/iraq-reaches-preliminary-agreements-with-exxonmobil-and-chevron/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-alec-36048027.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/riyadh-air-introduces-voluntary-carbon-emissions-contribution-program/",
+          "title": "Riyadh Air introduces voluntary carbon emissions contribution program",
+          "published": "2026-12-20T05:58:11.000Z",
+          "url": "https://www.muslimnetwork.tv/riyadh-air-introduces-voluntary-carbon-emissions-contribution-program/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-to-fu-323519936-37618622.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/saudi-researcher-documents-ancient-arabia-through-rock-inscriptions/",
+          "title": "Saudi researcher documents ancient Arabia through rock inscriptions",
+          "published": "2026-12-20T05:56:55.000Z",
+          "url": "https://www.muslimnetwork.tv/saudi-researcher-documents-ancient-arabia-through-rock-inscriptions/"
+        },
         {
           "id": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
           "title": "RCMP Shuts Down War Crimes Investigations, Including Gaza",
           "published": "2026-12-18T23:21:29.000Z",
-          "url": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20251221-40038055-40038048-BODY_OF_PALESTINIAN_KILLED_IN_ISRAELI_DRONE_STRIKE_BROUGHT_TO_HOSPITAL_IN_EASTERN_GAZA.jpg"
+          "url": "https://www.muslimnetwork.tv/rcmp-shuts-down-war-crimes-investigations-including-gaza/"
         },
         {
           "id": "https://www.muslimnetwork.tv/police-scandals-across-canada-raise-concerns-over-systemic-corruption/",
           "title": "Police Scandals Across Canada Raise Concerns Over Systemic Corruption",
           "published": "2026-12-18T23:17:29.000Z",
-          "url": "https://www.muslimnetwork.tv/police-scandals-across-canada-raise-concerns-over-systemic-corruption/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-introspectivedsgn-5895409.jpg"
+          "url": "https://www.muslimnetwork.tv/police-scandals-across-canada-raise-concerns-over-systemic-corruption/"
         },
         {
           "id": "https://www.muslimnetwork.tv/unrwa-seeks-599-7m-for-palestine-emergency-response/",
           "title": "UNRWA seeks $599.7M for Palestine emergency response",
           "published": "2026-12-18T22:07:30.000Z",
-          "url": "https://www.muslimnetwork.tv/unrwa-seeks-599-7m-for-palestine-emergency-response/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_def04f21e56d074e1867b0a249079be4.webp"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/eisenkot-says-israeli-forces-will-continue-occuption-in-gaza-indefinitely/",
-          "title": "Eisenkot says Israeli forces will continue occuption in Gaza indefinitely",
-          "published": "2026-12-18T22:04:15.000Z",
-          "url": "https://www.muslimnetwork.tv/eisenkot-says-israeli-forces-will-continue-occuption-in-gaza-indefinitely/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/eisenkot.webp"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/hindu-extremists-threaten-muslim-for-teaching-quran-in-india/",
-          "title": "Hindu extremists threaten Muslim for teaching Quran in India",
-          "published": "2026-12-18T21:02:16.000Z",
-          "url": "https://www.muslimnetwork.tv/hindu-extremists-threaten-muslim-for-teaching-quran-in-india/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-pritom-ghosh-2159837327-36836037.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/indian-muslim-body-to-challenge-bjps-uniform-civil-code/",
-          "title": "Indian Muslim body to challenge BJP’s uniform civil code",
-          "published": "2026-12-18T21:00:17.000Z",
-          "url": "https://www.muslimnetwork.tv/indian-muslim-body-to-challenge-bjps-uniform-civil-code/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-pramodtiwari-13602926.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/china-continues-crimes-against-humanity-targeting-uyghurs-other-muslims/",
-          "title": "China continues crimes against humanity targeting Uyghurs, other Muslims",
-          "published": "2026-12-18T20:59:02.000Z",
-          "url": "https://www.muslimnetwork.tv/china-continues-crimes-against-humanity-targeting-uyghurs-other-muslims/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/sri-lankan-muslim-groups-demand-end-to-islamic-attire-restrictions/",
-          "title": "Sri Lankan Muslim groups demand end to Islamic attire restrictions",
-          "published": "2026-12-18T20:57:05.000Z",
-          "url": "https://www.muslimnetwork.tv/sri-lankan-muslim-groups-demand-end-to-islamic-attire-restrictions/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/nepalis-protest-israeli-killing-of-four-un-peacekeeping-compatriots/",
-          "title": "Nepalis protest Israeli killing of four UN peacekeeping compatriots",
-          "published": "2026-12-18T20:55:34.000Z",
-          "url": "https://www.muslimnetwork.tv/nepalis-protest-israeli-killing-of-four-un-peacekeeping-compatriots/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/3-killed-13-injured-in-russia-ukraine-overnight-strikes/",
-          "title": "3 killed, 13 injured in Russia-Ukraine overnight strikes",
-          "published": "2026-12-18T07:23:55.000Z",
-          "url": "https://www.muslimnetwork.tv/3-killed-13-injured-in-russia-ukraine-overnight-strikes/"
+          "url": "https://www.muslimnetwork.tv/unrwa-seeks-599-7m-for-palestine-emergency-response/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-20T05:20:28.003Z",
+      "checkedAt": "2026-12-20T10:13:08.029Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-20T05:20:23.008Z",
+      "checkedAt": "2026-12-20T10:13:05.619Z",
       "items": [
         {
           "id": "qXiVA1HcyGk",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-19T21:29:58.469Z",
+      "checkedAt": "2026-12-20T10:13:05.899Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-20T05:20:23.289Z",
+      "checkedAt": "2026-12-20T10:13:05.953Z",
       "items": [
         {
           "id": "MpYa6DGZYDc",
@@ -627,11 +627,11 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-19T21:29:58.904Z",
+      "checkedAt": "2026-12-20T10:13:06.101Z",
       "items": [
         {
           "id": "0iakx7hFThE",
-          "title": "It's Time to Stop Being Afraid",
+          "title": "Finding Peace in a Busy World",
           "published": "2026-12-19T17:00:06.000Z",
           "url": "https://www.youtube.com/watch?v=0iakx7hFThE",
           "image": "https://i.ytimg.com/vi/0iakx7hFThE/hqdefault.jpg"
@@ -737,7 +737,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-20T05:20:26.747Z",
+      "checkedAt": "2026-12-20T10:13:07.853Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344",
@@ -847,8 +847,36 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-20T05:20:28.136Z",
+      "checkedAt": "2026-12-20T10:13:08.162Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "published": "2026-12-20T09:37:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "published": "2026-12-20T09:24:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "published": "2026-12-20T05:26:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "published": "2026-12-20T04:15:07.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
           "title": "Serbia seeks international help to investigate factory explosion",
@@ -861,7 +889,7 @@
           "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
           "published": "2026-12-20T01:15:27.000Z",
           "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5de/live/a021ad10-fc54-11f1-8101-8da80f172ac3.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
@@ -871,11 +899,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "title": "Police officers injured as Israel anti-government protests turn violent",
-          "published": "2026-12-20T00:05:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg"
+          "id": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "published": "2026-12-20T00:16:54.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
@@ -925,34 +953,6 @@
           "published": "2026-12-19T13:01:23.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
-          "title": "US says thousands of Somali refugees could be deported",
-          "published": "2026-12-19T07:27:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "published": "2026-12-19T05:13:33.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "published": "2026-12-19T04:47:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
-          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-          "published": "2026-12-19T01:58:10.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg"
         }
       ]
     }
