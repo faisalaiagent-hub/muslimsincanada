@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-20T10:13:05.756Z",
+      "checkedAt": "2026-12-20T12:38:46.249Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-20T10:13:05.831Z",
+      "checkedAt": "2026-12-20T12:38:46.328Z",
       "items": [
         {
           "id": "yZlidF5QFSQ",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-20T10:13:07.759Z",
+      "checkedAt": "2026-12-20T12:38:48.175Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-20T10:13:08.029Z",
+      "checkedAt": "2026-12-20T12:38:48.639Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-20T10:13:05.619Z",
+      "checkedAt": "2026-12-20T12:38:46.109Z",
       "items": [
         {
           "id": "qXiVA1HcyGk",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-20T10:13:05.899Z",
+      "checkedAt": "2026-12-20T12:38:46.399Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-20T10:13:05.953Z",
+      "checkedAt": "2026-12-20T12:38:46.621Z",
       "items": [
         {
           "id": "MpYa6DGZYDc",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-20T10:13:06.101Z",
+      "checkedAt": "2026-12-20T12:38:46.688Z",
       "items": [
         {
           "id": "0iakx7hFThE",
@@ -737,7 +737,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-20T10:13:07.853Z",
+      "checkedAt": "2026-12-20T12:38:48.478Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344",
@@ -847,21 +847,28 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-20T10:13:08.162Z",
+      "checkedAt": "2026-12-20T12:38:48.916Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+          "title": "Jordan executes three men over deadly church shooting",
+          "published": "2026-12-20T11:32:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "published": "2026-12-20T11:14:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
           "title": "Iran bans sale of GTA 6 over violence and nudity",
           "published": "2026-12-20T09:37:08.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "published": "2026-12-20T09:24:29.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
@@ -875,7 +882,7 @@
           "title": "Vance calls out hecklers as he's booed at conservative conference",
           "published": "2026-12-20T04:15:07.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
@@ -946,13 +953,6 @@
           "published": "2026-12-19T15:59:59.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "published": "2026-12-19T13:01:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     }
