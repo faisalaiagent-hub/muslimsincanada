@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-20T12:38:46.249Z",
+      "checkedAt": "2026-12-20T21:46:57.210Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-20T12:38:46.328Z",
+      "checkedAt": "2026-12-20T21:46:57.225Z",
       "items": [
         {
           "id": "yZlidF5QFSQ",
@@ -152,7 +152,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-20T12:38:48.175Z",
+      "checkedAt": "2026-12-20T21:46:59.152Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/",
@@ -223,7 +223,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-20T12:38:48.639Z",
+      "checkedAt": "2026-12-20T21:46:59.997Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +297,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-20T12:38:46.109Z",
+      "checkedAt": "2026-12-20T21:46:56.612Z",
       "items": [
         {
           "id": "qXiVA1HcyGk",
@@ -407,7 +407,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-20T12:38:46.399Z",
+      "checkedAt": "2026-12-20T21:46:57.411Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +517,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-20T12:38:46.621Z",
+      "checkedAt": "2026-12-20T21:46:58.052Z",
       "items": [
         {
           "id": "MpYa6DGZYDc",
@@ -627,7 +627,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-20T12:38:46.688Z",
+      "checkedAt": "2026-12-20T21:46:58.063Z",
       "items": [
         {
           "id": "0iakx7hFThE",
@@ -737,8 +737,64 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-20T12:38:48.478Z",
+      "checkedAt": "2026-12-20T21:46:59.282Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684",
+          "title": "Raptors' Scottie Barnes has no structural damage in knee, will miss at least a week",
+          "published": "2026-12-20T19:30:39.000Z",
+          "url": "https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684",
+          "image": "https://i.cbc.ca/ais/1b6691a7-6d42-46e2-823b-a684e30fb811,1797795026227/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C8404%2C4727%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620",
+          "title": "Second teen charged with murder of Toronto musician during home invasion: police",
+          "published": "2026-12-20T17:41:30.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620",
+          "image": "https://i.cbc.ca/ais/b5f13e78-c700-49b0-8ecb-bfa4f71bd092,1795691869752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C1440%2C810%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591",
+          "title": "Air ambulance carrying 4 Canadians reported electrical problem before disappearing: TSB",
+          "published": "2026-12-20T17:25:22.000Z",
+          "url": "https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591",
+          "image": "https://i.cbc.ca/ais/aba9ac2e-f848-434b-9ab6-febd8aca97a7,1791280126283/full/max/0/default.jpg?im=Crop%2Crect%3D%2818%2C0%2C2042%2C1148%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/holiday-blues-sadness-stress-9.7467453",
+          "title": "Feeling stressed by the holidays? Here's what experts say could help",
+          "published": "2026-12-20T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/holiday-blues-sadness-stress-9.7467453",
+          "image": "https://i.cbc.ca/ais/1.6315745,1689279731000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6173%2C3472%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/rocky-view-pride-murals-9.7467695",
+          "title": "Rocky View Schools to remove Pride crosswalks, murals to comply with Alberta’s legislation",
+          "published": "2026-12-20T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/rocky-view-pride-murals-9.7467695",
+          "image": "https://i.cbc.ca/ais/fff38aaa-4287-44a5-95bf-f69d6e578ccb,1797630541881/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C97%2C960%2C540%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/kitchener-waterloo/after-surviving-addiction-in-kitchener-this-man-wants-stronger-supports-and-a-clear-path-to-recovery-9.7463104",
+          "title": "After surviving addiction in Kitchener, this man wants stronger supports and a 'clear path to recovery'",
+          "published": "2026-12-20T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/after-surviving-addiction-in-kitchener-this-man-wants-stronger-supports-and-a-clear-path-to-recovery-9.7463104",
+          "image": "https://i.cbc.ca/ais/601bd5f3-c471-4ad2-906e-231427c01d47,1797439139576/full/max/0/default.jpg?im=Crop%2Crect%3D%286%2C67%2C1312%2C738%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/sudbury/anishinaabemowin-language-revitalization-9.7464090",
+          "title": "Robinson Huron Treaty launches $16M Anishinaabemowin strategy to enhance language programs, learning",
+          "published": "2026-12-20T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/sudbury/anishinaabemowin-language-revitalization-9.7464090",
+          "image": "https://i.cbc.ca/ais/1.5456541,1797614144312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/hamilton/jeff-cha-hamilton-homelessness-9.7467142",
+          "title": "'I refuse to go down like this': Hamilton man on how he navigates homelessness with 3 pets",
+          "published": "2026-12-20T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/hamilton/jeff-cha-hamilton-homelessness-9.7467142",
+          "image": "https://i.cbc.ca/ais/90c96488-3354-4948-ae17-cda983b79e41,1797794631589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C4240%2C2385%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344",
           "title": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
@@ -787,68 +843,54 @@
           "published": "2026-12-19T10:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-2026-chief-talks-year-end-9.7465719",
           "image": "https://i.cbc.ca/ais/7f3dc26a-5e09-48ba-abcb-44c3bdfd912d,1797526552608/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C361%2C6928%2C3897%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/pwhl-2026-27-nova-scotians-ava-adam-sara-stewart-9.7467696",
-          "title": "New crop of Nova Scotian PWHLers aim to inspire next generation",
-          "published": "2026-12-19T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/pwhl-2026-27-nova-scotians-ava-adam-sara-stewart-9.7467696",
-          "image": "https://i.cbc.ca/ais/44132b44-6b2b-4cdc-b4cb-5ca3d36b3e5f,1797623462420/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C177%2C4373%2C2459%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/support-local-buy-canadian-movement-trade-war-9.7466115",
-          "title": "N.S. shoppers support local this holiday season amid ongoing U.S. trade tensions",
-          "published": "2026-12-19T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/support-local-buy-canadian-movement-trade-war-9.7466115",
-          "image": "https://i.cbc.ca/ais/cb03269e-673b-4bb6-a316-9956f4f2c4fe,1797678908719/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-eastern-health-lawsuit-discontinued-covid-costs-portuguese-ships-9.7467845",
-          "title": "N.L. health authority halts $1M lawsuit over COVID-19 care costs for Portuguese ships",
-          "published": "2026-12-19T09:30:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-eastern-health-lawsuit-discontinued-covid-costs-portuguese-ships-9.7467845",
-          "image": "https://i.cbc.ca/ais/1.6108614,1692115495000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/sidhu-what-a-super-el-nino-means-for-canadian-skiers-9.7457575",
-          "title": "What a super El Niño could mean for your ski season",
-          "published": "2026-12-19T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/sidhu-what-a-super-el-nino-means-for-canadian-skiers-9.7457575",
-          "image": "https://i.cbc.ca/ais/645f419e-afb9-4c6b-9b4a-c66d8acc874c,1797558218613/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
-          "title": "CFB Wainwright firefighters paying out of pocket for trauma care after rescue efforts in deadly fire",
-          "published": "2026-12-19T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/cfb-wainwright-firefighters-rescue-mission-9.7466384",
-          "image": "https://i.cbc.ca/ais/642ea1f9-635d-479b-8690-aa6f580aac5a,1797619038056/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/food-insecurity-laval-groups-relais-communautaire-au-panier-9.7463864",
-          "title": "Food insecurity has been rising in Laval, Que. These groups are trying to tackle it",
-          "published": "2026-12-19T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/food-insecurity-laval-groups-relais-communautaire-au-panier-9.7463864",
-          "image": "https://i.cbc.ca/ais/1992b1d5-c44b-4bed-ac14-2cb223b780f7,1797443020562/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901",
-          "title": "What does the Supreme Court ruling for traffic stops in Quebec mean for Canada?",
-          "published": "2026-12-19T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/what-does-the-supreme-court-ruling-for-traffic-stops-in-quebec-mean-for-canada-9.7467901",
-          "image": "https://i.cbc.ca/ais/16fef579-0123-42a5-9a4b-6ea97cc6ccab,1797633454125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6582%2C3702%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
-          "title": "B.C.'s Coquihalla Highway reopens after more than 12 hours, Highway 1 closed for avalanche control",
-          "published": "2026-12-19T03:29:28.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610",
-          "image": "https://i.cbc.ca/ais/0175e758-f4f9-421e-8bde-f4e61469817c,1797701758522/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C781%2C439%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-20T12:38:48.916Z",
+      "checkedAt": "2026-12-20T21:47:00.163Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "published": "2026-12-20T17:57:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "published": "2026-12-20T17:12:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "published": "2026-12-20T16:23:27.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "published": "2026-12-20T15:50:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "published": "2026-12-20T15:29:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "published": "2026-12-20T13:11:23.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
           "title": "Jordan executes three men over deadly church shooting",
@@ -858,7 +900,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
           "published": "2026-12-20T11:14:22.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
@@ -876,13 +918,6 @@
           "published": "2026-12-20T05:26:43.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "published": "2026-12-20T04:15:07.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
@@ -918,41 +953,6 @@
           "published": "2026-12-19T23:05:29.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "published": "2026-12-19T20:38:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "published": "2026-12-19T19:12:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "published": "2026-12-19T19:07:20.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "published": "2026-12-19T17:22:40.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "published": "2026-12-19T15:59:59.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
         }
       ]
     }
