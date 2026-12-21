@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-20T21:46:57.210Z",
+      "checkedAt": "2026-12-21T11:55:50.933Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,8 +112,22 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-20T21:46:57.225Z",
+      "checkedAt": "2026-12-21T11:55:51.256Z",
       "items": [
+        {
+          "id": "z12-F1DksQU",
+          "title": "The Prophet’s ﷺ Two Nightly Surahs | Surah As-Sajdah: Answering Your Doubts Ep 3 | Dr. Omar Suleiman",
+          "published": "2026-12-21T04:20:10.000Z",
+          "url": "https://www.youtube.com/watch?v=z12-F1DksQU",
+          "image": "https://i.ytimg.com/vi/z12-F1DksQU/hqdefault.jpg"
+        },
+        {
+          "id": "oYSrW_n6sQo",
+          "title": "Power Has No Loyalty | Dr. Omar Suleiman",
+          "published": "2026-12-21T03:44:31.000Z",
+          "url": "https://www.youtube.com/watch?v=oYSrW_n6sQo",
+          "image": "https://i.ytimg.com/vi/oYSrW_n6sQo/hqdefault.jpg"
+        },
         {
           "id": "yZlidF5QFSQ",
           "title": "Where Doubt Really Comes From | Dr. Omar Suleiman",
@@ -141,19 +155,19 @@
           "published": "2026-12-15T17:30:08.000Z",
           "url": "https://www.youtube.com/watch?v=p83S2b-7TkI",
           "image": "https://i.ytimg.com/vi/p83S2b-7TkI/hqdefault.jpg"
-        },
-        {
-          "id": "bujQSbHwQPw",
-          "title": "Why Is This Surah Named After Sajdah (Prostration)? | Surah As-Sajdah Ep. 2 | Dr. Omar Suleiman",
-          "published": "2026-12-14T15:00:09.000Z",
-          "url": "https://www.youtube.com/watch?v=bujQSbHwQPw",
-          "image": "https://i.ytimg.com/vi/bujQSbHwQPw/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-21T05:55:18.906Z",
+      "checkedAt": "2026-12-21T11:55:53.487Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
+          "title": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz",
+          "published": "2026-12-21T07:34:34.000Z",
+          "url": "https://www.muslimnetwork.tv/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260610-41630009-41629998-OIL_TANKER_UNIVERSAL_WINNER_ARRIVES_IN_ULSAN_AFTER_LEAVING_STRAIT_OF_HORMUZ.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/house-democratic-whip-opposes-transfer-of-7b-worth-of-arms-to-israel/",
           "title": "House Democratic whip opposes transfer of $7B worth of arms to Israel",
@@ -193,8 +207,7 @@
           "id": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/",
           "title": "Türkiye brings family physicians into nationwide home health care",
           "published": "2026-12-20T06:17:50.000Z",
-          "url": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-turan-kaymaz-98046252-17900477.jpg"
+          "url": "https://www.muslimnetwork.tv/turkiye-brings-family-physicians-into-nationwide-home-health-care/"
         },
         {
           "id": "https://www.muslimnetwork.tv/turkiye-expands-isdb-partnership-for-green-industrialization/",
@@ -213,17 +226,11 @@
           "title": "Syria vows swift reforms to improve citizens’ living conditions",
           "published": "2026-12-20T06:00:38.000Z",
           "url": "https://www.muslimnetwork.tv/syria-vows-swift-reforms-to-improve-citizens-living-conditions/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iraq-reaches-preliminary-agreements-with-exxonmobil-and-chevron/",
-          "title": "Iraq reaches preliminary agreements with ExxonMobil and Chevron",
-          "published": "2026-12-20T05:59:28.000Z",
-          "url": "https://www.muslimnetwork.tv/iraq-reaches-preliminary-agreements-with-exxonmobil-and-chevron/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-21T05:55:19.350Z",
+      "checkedAt": "2026-12-21T11:55:54.104Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -297,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-21T05:55:17.600Z",
+      "checkedAt": "2026-12-21T11:55:50.794Z",
       "items": [
         {
           "id": "qXiVA1HcyGk",
@@ -407,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-20T21:46:57.411Z",
+      "checkedAt": "2026-12-21T11:55:51.381Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -517,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-20T21:46:58.052Z",
+      "checkedAt": "2026-12-21T11:55:51.717Z",
       "items": [
         {
           "id": "MpYa6DGZYDc",
@@ -627,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-20T21:46:58.063Z",
+      "checkedAt": "2026-12-21T11:55:51.823Z",
       "items": [
         {
           "id": "0iakx7hFThE",
@@ -737,8 +744,36 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-21T05:55:19.031Z",
+      "checkedAt": "2026-12-21T11:55:53.562Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/invasive-pet-gift-red-eared-slider-turtle-9.7399768",
+          "title": "Cute gift, invasive threat: Experts say maybe skip the turtle this holiday season",
+          "published": "2026-12-21T09:00:11.000Z",
+          "url": "https://www.cbc.ca/news/canada/invasive-pet-gift-red-eared-slider-turtle-9.7399768",
+          "image": "https://i.cbc.ca/ais/42160f54-944e-4f33-98f7-2307d1645b9d,1797852890407/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C218%2C4288%2C2412%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/investigates/navigate-360-crime-stoppers-court-case-us-filings-9.7467612",
+          "title": "Why it took months — and a U.S. court deadline — for Crime Stoppers' tech vendor to warn victims of its hack",
+          "published": "2026-12-21T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/investigates/navigate-360-crime-stoppers-court-case-us-filings-9.7467612",
+          "image": "https://i.cbc.ca/ais/6da73d09-6397-4c32-b3d6-d9442acf38fd,1797620975125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/armstrong-gdp-economy-canada-9.7467688",
+          "title": "Expecting Canada's GDP rebound",
+          "published": "2026-12-21T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/business/armstrong-gdp-economy-canada-9.7467688",
+          "image": "https://i.cbc.ca/ais/d64e8457-7ba3-4033-86f1-e6861b0a050d,1797620062581/full/max/0/default.jpg?im=Crop%2Crect%3D%288%2C0%2C3727%2C2096%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/aklavik-n-w-t-power-outage-will-continue-into-next-week-9.7469888",
+          "title": "Aklavik, N.W.T. power outage will continue into next week",
+          "published": "2026-12-21T05:09:46.000Z",
+          "url": "https://www.cbc.ca/news/canada/aklavik-n-w-t-power-outage-will-continue-into-next-week-9.7469888",
+          "image": "https://i.cbc.ca/ais/26a736ea-758d-4cb2-88df-7329d37f3507,1789589701936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/pacific-blue-cross-restores-online-access-after-more-than-3-weeks-of-disruptions-9.7469779",
           "title": "B.C.’s largest health benefits provider restores online access after more than 3 weeks of disruptions",
@@ -815,40 +850,89 @@
           "published": "2026-12-20T10:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/sudbury/anishinaabemowin-language-revitalization-9.7464090",
           "image": "https://i.cbc.ca/ais/1.5456541,1797614144312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/hamilton/jeff-cha-hamilton-homelessness-9.7467142",
-          "title": "'I refuse to go down like this': Hamilton man on how he navigates homelessness with 3 pets",
-          "published": "2026-12-20T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/hamilton/jeff-cha-hamilton-homelessness-9.7467142",
-          "image": "https://i.cbc.ca/ais/90c96488-3354-4948-ae17-cda983b79e41,1797794631589/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C4240%2C2385%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344",
-          "title": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
-          "published": "2026-12-20T00:55:37.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344",
-          "image": "https://i.cbc.ca/ais/8ef2a34d-1448-45ac-ae51-d37e8e553eba,1797727664021/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C338%2C6500%2C3656%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/gus-is-back-after-surgery-9.7468951",
-          "title": "Halifax's beloved 104-year-old gopher tortoise returns to public life after surgery",
-          "published": "2026-12-19T20:31:13.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/gus-is-back-after-surgery-9.7468951",
-          "image": "https://i.cbc.ca/ais/7b9eb4e8-135e-4dc6-bbe9-12097fd61567,1797709473632/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
-          "title": "About 350,000 Albertans may be affected by cyberattack, province says",
-          "published": "2026-12-19T19:37:02.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879",
-          "image": "https://i.cbc.ca/ais/236cd68c-ed64-4f4d-b84e-54ac1b51e3e2,1797704770691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C304%2C5829%2C3278%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-21T05:55:19.481Z",
+      "checkedAt": "2026-12-21T11:55:54.220Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "published": "2026-12-21T11:55:17.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "published": "2026-12-21T11:21:05.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "published": "2026-12-21T10:22:56.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "published": "2026-12-21T09:41:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "published": "2026-12-21T09:28:34.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+          "published": "2026-12-21T07:25:04.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
+          "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+          "published": "2026-12-21T06:24:40.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
+          "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+          "published": "2026-12-21T06:10:07.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "published": "2026-12-21T05:35:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
+          "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+          "published": "2026-12-21T05:29:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d87/live/ababbb40-fcfd-11f1-bfa4-a3e75a566854.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+          "title": "China detains 60 people in diseased pork scandal",
+          "published": "2026-12-21T05:06:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
           "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
@@ -865,17 +949,10 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "title": "Many at Stanford want to know why a  student charged with rape returned to class",
           "published": "2026-12-21T02:48:47.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-          "published": "2026-12-21T02:10:32.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
@@ -883,76 +960,6 @@
           "published": "2026-12-21T02:09:25.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-          "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-          "published": "2026-12-21T00:28:22.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f2/live/efe7d8d0-fa2c-11f1-89f2-4ff09550d950.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-          "title": "We're optimistic about the new Spanish government",
-          "published": "2026-12-21T00:27:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-          "published": "2026-12-21T00:12:22.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a8/live/589a6980-f9fe-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "published": "2026-12-20T22:19:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "published": "2026-12-20T21:06:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-          "title": "'Dunesday' helps smash US box office record with $465m weekend",
-          "published": "2026-12-20T20:05:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
-          "title": "Storm to cause 'problems with Christmas travel' in the US",
-          "published": "2026-12-20T18:20:30.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "published": "2026-12-20T17:12:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
-          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-          "published": "2026-12-20T16:23:27.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
-          "title": "Jordan executes three men over deadly church shooting",
-          "published": "2026-12-20T11:32:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg"
         }
       ]
     }
