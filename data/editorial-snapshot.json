@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-21T11:55:50.933Z",
+      "checkedAt": "2026-12-21T15:49:09.375Z",
       "items": [
         {
           "id": "1qEbmHgqTCQ",
@@ -112,12 +112,12 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-21T11:55:51.256Z",
+      "checkedAt": "2026-12-21T15:49:09.485Z",
       "items": [
         {
           "id": "z12-F1DksQU",
           "title": "The Prophet’s ﷺ Two Nightly Surahs | Surah As-Sajdah: Answering Your Doubts Ep 3 | Dr. Omar Suleiman",
-          "published": "2026-12-21T04:20:10.000Z",
+          "published": "2026-12-21T15:00:10.000Z",
           "url": "https://www.youtube.com/watch?v=z12-F1DksQU",
           "image": "https://i.ytimg.com/vi/z12-F1DksQU/hqdefault.jpg"
         },
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-21T11:55:53.487Z",
+      "checkedAt": "2026-12-21T15:49:12.536Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iranian-army-says-another-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-21T11:55:54.104Z",
+      "checkedAt": "2026-12-21T15:49:13.199Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -304,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-21T11:55:50.794Z",
+      "checkedAt": "2026-12-21T15:49:09.146Z",
       "items": [
+        {
+          "id": "mAa3OT9sDzY",
+          "title": "Jesus Speaks as a Child: The Quran’s Account of Mary",
+          "published": "2026-12-21T15:23:16.000Z",
+          "url": "https://www.youtube.com/watch?v=mAa3OT9sDzY",
+          "image": "https://i.ytimg.com/vi/mAa3OT9sDzY/hqdefault.jpg"
+        },
         {
           "id": "qXiVA1HcyGk",
           "title": "Milwaukee Mosque Attack: A Prayer for Peace and Safety",
@@ -403,18 +410,11 @@
           "published": "2026-12-08T19:09:34.000Z",
           "url": "https://www.youtube.com/watch?v=9fYlrIztUas",
           "image": "https://i.ytimg.com/vi/9fYlrIztUas/hqdefault.jpg"
-        },
-        {
-          "id": "46nWxyz-sAU",
-          "title": "Jesus' Knowledge: Omniscient God or Human Limitation",
-          "published": "2026-12-08T15:16:04.000Z",
-          "url": "https://www.youtube.com/watch?v=46nWxyz-sAU",
-          "image": "https://i.ytimg.com/vi/46nWxyz-sAU/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-21T11:55:51.381Z",
+      "checkedAt": "2026-12-21T15:49:09.569Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-21T11:55:51.717Z",
+      "checkedAt": "2026-12-21T15:49:09.677Z",
       "items": [
         {
           "id": "MpYa6DGZYDc",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-21T11:55:51.823Z",
+      "checkedAt": "2026-12-21T15:49:09.708Z",
       "items": [
         {
           "id": "0iakx7hFThE",
@@ -744,8 +744,57 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-21T11:55:53.562Z",
+      "checkedAt": "2026-12-21T15:49:12.785Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987",
+          "title": "Identity fraud damaged her credit in 2023 — she’s still fighting to fix it",
+          "published": "2026-12-21T15:15:40.000Z",
+          "url": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987",
+          "image": "https://i.cbc.ca/ais/8b2dc446-c793-4b96-abe1-449e47ea5bb5,1797861472622/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/north/aklavik-blackout-day-5-warming-shelter-9.7470026",
+          "title": "Aklavik, N.W.T., relies on power at warming shelter in Day 5 of blackouts",
+          "published": "2026-12-21T14:31:07.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/aklavik-blackout-day-5-warming-shelter-9.7470026",
+          "image": "https://i.cbc.ca/ais/f276225c-1781-456e-b5da-7bcad7d504c7,1797862178691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/oldest-person-living-with-down-syndrome-9.7462569",
+          "title": "Meet the Albertan who may be Canada's oldest living person with Down syndrome",
+          "published": "2026-12-21T13:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/oldest-person-living-with-down-syndrome-9.7462569",
+          "image": "https://i.cbc.ca/ais/b2734ee3-19f3-4eec-9ece-f9b3fe0b2b48,1797357885800/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatoon/saskatoon-police-school-children-health-tear-gas-training-neighbourhood-playground-9.7469749",
+          "title": "Saskatoon police to stop tear gas training in city after children exposed",
+          "published": "2026-12-21T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatoon/saskatoon-police-school-children-health-tear-gas-training-neighbourhood-playground-9.7469749",
+          "image": "https://i.cbc.ca/ais/580bd3e1-8130-4907-9fed-b2e064027f85,1797801502483/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C6%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/landfill-search-ashlee-shingoose-remains-next-logical-step-9.7465438",
+          "title": "Landfill search for Ashlee Shingoose's remains could end without a recovery: premier",
+          "published": "2026-12-21T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/landfill-search-ashlee-shingoose-remains-next-logical-step-9.7465438",
+          "image": "https://i.cbc.ca/ais/f9ced255-1032-4526-9656-9997d18d7660,1797866457923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/time-change-possible-kinew-says-9.7466554",
+          "title": "'Never say never:' Kinew says Manitoba might reconsider end to time change",
+          "published": "2026-12-21T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/time-change-possible-kinew-says-9.7466554",
+          "image": "https://i.cbc.ca/ais/f2cd8f0b-2fdb-4d25-a9f8-0b76ea416f2b,1797608872524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/virginia-blatz-ronald-janz-overdose-audit-9.7468176",
+          "title": "Dentist guilty of misconduct in death of 23-year-old overdosed 5 other patients, audit finds",
+          "published": "2026-12-21T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/virginia-blatz-ronald-janz-overdose-audit-9.7468176",
+          "image": "https://i.cbc.ca/ais/28442e1f-f316-4d8f-aca0-ee8cb1c40627,1797635944526/full/max/0/default.jpg?im=Crop%2Crect%3D%28176%2C0%2C977%2C549%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/invasive-pet-gift-red-eared-slider-turtle-9.7399768",
           "title": "Cute gift, invasive threat: Experts say maybe skip the turtle this holiday season",
@@ -768,11 +817,18 @@
           "image": "https://i.cbc.ca/ais/d64e8457-7ba3-4033-86f1-e6861b0a050d,1797620062581/full/max/0/default.jpg?im=Crop%2Crect%3D%288%2C0%2C3727%2C2096%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/aklavik-n-w-t-power-outage-will-continue-into-next-week-9.7469888",
-          "title": "Aklavik, N.W.T. power outage will continue into next week",
-          "published": "2026-12-21T05:09:46.000Z",
-          "url": "https://www.cbc.ca/news/canada/aklavik-n-w-t-power-outage-will-continue-into-next-week-9.7469888",
-          "image": "https://i.cbc.ca/ais/26a736ea-758d-4cb2-88df-7329d37f3507,1789589701936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+          "id": "https://www.cbc.ca/news/canada/ottawa/veteran-ottawa-bus-driver-makes-plea-for-living-liver-donor-9.7469774",
+          "title": "Veteran Ottawa bus driver makes plea for living liver donor",
+          "published": "2026-12-21T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/veteran-ottawa-bus-driver-makes-plea-for-living-liver-donor-9.7469774",
+          "image": "https://i.cbc.ca/ais/f0291393-6642-4152-8361-44cb4bfc1283,1797811456838/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1015%2C4243%2C2386%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/oshawas-new-mayor-sets-sights-on-regional-reform-and-funding-redistribution-in-first-year-of-office-9.7463051",
+          "title": "Oshawa's new mayor says city would benefit 'tremendously' if Durham region disbanded",
+          "published": "2026-12-21T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/oshawas-new-mayor-sets-sights-on-regional-reform-and-funding-redistribution-in-first-year-of-office-9.7463051",
+          "image": "https://i.cbc.ca/ais/5be8075f-b883-4162-a6b6-f4431b4a77d9,1797443950464/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/pacific-blue-cross-restores-online-access-after-more-than-3-weeks-of-disruptions-9.7469779",
@@ -786,7 +842,7 @@
           "title": "Alberta teen killed in avalanche while snowmobiling with father near Golden, B.C.",
           "published": "2026-12-20T22:48:52.000Z",
           "url": "https://www.cbc.ca/news/canada/british-columbia/snowmobile-death-bc-9.7469783",
-          "image": "https://i.cbc.ca/ais/8965dbbb-2928-46c3-94dd-65a43d28a78c,1797813426014/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+          "image": "https://i.cbc.ca/ais/8965dbbb-2928-46c3-94dd-65a43d28a78c,1797865510622/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4032%2C2268%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/sudbury/victoria-cross-jess-larochelle-afghan-war-9.7467186",
@@ -794,88 +850,88 @@
           "published": "2026-12-20T22:03:13.000Z",
           "url": "https://www.cbc.ca/news/canada/sudbury/victoria-cross-jess-larochelle-afghan-war-9.7467186",
           "image": "https://i.cbc.ca/ais/1.6646500,1797621247547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C505%2C1378%2C775%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684",
-          "title": "Raptors' Scottie Barnes has no structural damage in knee, will miss at least a week",
-          "published": "2026-12-20T19:30:39.000Z",
-          "url": "https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684",
-          "image": "https://i.cbc.ca/ais/1b6691a7-6d42-46e2-823b-a684e30fb811,1797795026227/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C8404%2C4727%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/newly-found-tape-reveals-a-creepier-1970s-woody-the-talking-tree-9.7469565",
-          "title": "Newly found tape reveals a creepier 1970s version of Woody the Talking Tree in N.S.",
-          "published": "2026-12-20T17:49:21.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/newly-found-tape-reveals-a-creepier-1970s-woody-the-talking-tree-9.7469565",
-          "image": "https://i.cbc.ca/ais/71cec254-3bfa-45cd-9839-f338147c89fc,1797784184286/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C894%2C502%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620",
-          "title": "Second teen charged with murder of Toronto musician during home invasion: police",
-          "published": "2026-12-20T17:41:30.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620",
-          "image": "https://i.cbc.ca/ais/b5f13e78-c700-49b0-8ecb-bfa4f71bd092,1795691869752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C387%2C1440%2C810%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591",
-          "title": "Air ambulance carrying 4 Canadians reported electrical problem before disappearing: TSB",
-          "published": "2026-12-20T17:25:22.000Z",
-          "url": "https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591",
-          "image": "https://i.cbc.ca/ais/aba9ac2e-f848-434b-9ab6-febd8aca97a7,1791280126283/full/max/0/default.jpg?im=Crop%2Crect%3D%2818%2C0%2C2042%2C1148%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/holiday-blues-sadness-stress-9.7467453",
-          "title": "Feeling stressed by the holidays? Here's what experts say could help",
-          "published": "2026-12-20T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/holiday-blues-sadness-stress-9.7467453",
-          "image": "https://i.cbc.ca/ais/1.6315745,1689279731000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6173%2C3472%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/rocky-view-pride-murals-9.7467695",
-          "title": "Rocky View Schools to remove Pride crosswalks, murals to comply with Alberta’s legislation",
-          "published": "2026-12-20T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/rocky-view-pride-murals-9.7467695",
-          "image": "https://i.cbc.ca/ais/fff38aaa-4287-44a5-95bf-f69d6e578ccb,1797630541881/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C97%2C960%2C540%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/kitchener-waterloo/after-surviving-addiction-in-kitchener-this-man-wants-stronger-supports-and-a-clear-path-to-recovery-9.7463104",
-          "title": "After surviving addiction in Kitchener, this man wants stronger supports and a 'clear path to recovery'",
-          "published": "2026-12-20T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/after-surviving-addiction-in-kitchener-this-man-wants-stronger-supports-and-a-clear-path-to-recovery-9.7463104",
-          "image": "https://i.cbc.ca/ais/601bd5f3-c471-4ad2-906e-231427c01d47,1797439139576/full/max/0/default.jpg?im=Crop%2Crect%3D%286%2C67%2C1312%2C738%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/sudbury/anishinaabemowin-language-revitalization-9.7464090",
-          "title": "Robinson Huron Treaty launches $16M Anishinaabemowin strategy to enhance language programs, learning",
-          "published": "2026-12-20T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/sudbury/anishinaabemowin-language-revitalization-9.7464090",
-          "image": "https://i.cbc.ca/ais/1.5456541,1797614144312/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-21T11:55:54.220Z",
+      "checkedAt": "2026-12-21T15:49:13.490Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "published": "2026-12-21T11:55:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-          "published": "2026-12-21T11:21:05.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+          "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+          "published": "2026-12-21T15:23:05.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "published": "2026-12-21T10:22:56.000Z",
+          "published": "2026-12-21T14:53:39.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "published": "2026-12-21T14:30:59.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "published": "2026-12-21T13:26:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "published": "2026-12-21T13:08:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+          "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+          "published": "2026-12-21T13:01:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/674a1420-fd38-11f1-bbf3-2f61110603a9.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+          "published": "2026-12-21T12:47:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "published": "2026-12-21T12:46:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/ckn887pp9090o",
+          "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+          "published": "2026-12-21T12:31:25.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
+          "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+          "published": "2026-12-21T12:15:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo",
+          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+          "published": "2026-12-21T10:43:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
@@ -904,62 +960,6 @@
           "published": "2026-12-21T06:24:40.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
-          "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-          "published": "2026-12-21T06:10:07.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
-          "published": "2026-12-21T05:35:00.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
-          "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-          "published": "2026-12-21T05:29:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d87/live/ababbb40-fcfd-11f1-bfa4-a3e75a566854.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
-          "title": "China detains 60 people in diseased pork scandal",
-          "published": "2026-12-21T05:06:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
-          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-          "published": "2026-12-21T04:56:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "published": "2026-12-21T03:20:39.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-          "title": "Many at Stanford want to know why a  student charged with rape returned to class",
-          "published": "2026-12-21T02:48:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-          "title": "US braces for storm that could bring Christmas travel disruption",
-          "published": "2026-12-21T02:09:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
         }
       ]
     }
