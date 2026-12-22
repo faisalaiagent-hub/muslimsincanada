@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-22T11:43:03.936Z",
+      "checkedAt": "2026-12-22T14:23:02.843Z",
       "items": [
+        {
+          "id": "MWJRllprWRg",
+          "title": "Lesson 52- Book of Purification - [Hadith 557-563] -Mishkat al-Masabih -Shaykh Ilyas Patel",
+          "published": "2026-12-22T14:02:00.000Z",
+          "url": "https://www.youtube.com/watch?v=MWJRllprWRg",
+          "image": "https://i.ytimg.com/vi/MWJRllprWRg/hqdefault.jpg"
+        },
         {
           "id": "1qEbmHgqTCQ",
           "title": "51- Book of Purification - [Hadith 545-556] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,18 +108,11 @@
           "published": "2026-11-25T02:48:00.000Z",
           "url": "https://www.youtube.com/watch?v=Wi_gdm7wVxQ",
           "image": "https://i.ytimg.com/vi/Wi_gdm7wVxQ/hqdefault.jpg"
-        },
-        {
-          "id": "iTVnxIlNZjg",
-          "title": "38 - Categories 51-53: Knowing the Agnomens Known by Names, Titles, and Similar and Dissimilar",
-          "published": "2026-11-24T03:43:09.000Z",
-          "url": "https://www.youtube.com/watch?v=iTVnxIlNZjg",
-          "image": "https://i.ytimg.com/vi/iTVnxIlNZjg/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-22T11:43:03.949Z",
+      "checkedAt": "2026-12-22T14:23:02.966Z",
       "items": [
         {
           "id": "z12-F1DksQU",
@@ -159,8 +159,15 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-22T11:43:10.963Z",
+      "checkedAt": "2026-12-22T14:23:12.039Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
+          "title": "Founding chair of Virginia free clinic Dr. Mohammad Yahya Alvi passes away",
+          "published": "2026-12-22T14:04:46.000Z",
+          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/maxresdefault.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
           "title": "Malaysians trust AI more than humans: Ipsos poll",
@@ -172,15 +179,13 @@
           "id": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/",
           "title": "China’s new rules to end Uyghur language’s equal status",
           "published": "2026-12-22T09:11:10.000Z",
-          "url": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2023/07/AFP-TV_20221203_POL_FRA_UyghurRights_32YC7B8_en-3.jpg"
+          "url": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/"
         },
         {
           "id": "https://www.muslimnetwork.tv/clark-democrats-decry-trumps-7b-israel-arms-transfer/",
           "title": "Clark, Democrats decry Trump’s $7B Israel arms transfer",
           "published": "2026-12-22T09:07:27.000Z",
-          "url": "https://www.muslimnetwork.tv/clark-democrats-decry-trumps-7b-israel-arms-transfer/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260829-42336233-42336218-ISRAELI_MILITARY_ORGANIZE_A_RAID_ON_HEBRON.jpg"
+          "url": "https://www.muslimnetwork.tv/clark-democrats-decry-trumps-7b-israel-arms-transfer/"
         },
         {
           "id": "https://www.muslimnetwork.tv/el-sayed-mamdani-outpoll-schumer-among-jewish-americans/",
@@ -200,8 +205,7 @@
           "id": "https://www.muslimnetwork.tv/cair-chicago-demands-accountability-for-anti-muslim-violence/",
           "title": "CAIR-Chicago demands accountability for anti-Muslim violence",
           "published": "2026-12-22T09:00:58.000Z",
-          "url": "https://www.muslimnetwork.tv/cair-chicago-demands-accountability-for-anti-muslim-violence/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/05/AFP-TV_20170627_POL_USA_CairReligion_VID1047837_EN_en.jpg"
+          "url": "https://www.muslimnetwork.tv/cair-chicago-demands-accountability-for-anti-muslim-violence/"
         },
         {
           "id": "https://www.muslimnetwork.tv/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/",
@@ -220,17 +224,11 @@
           "title": "North Korea has taken ‘additional decisive measures’ to bolster its nuclear posture: Kim",
           "published": "2026-12-22T06:40:56.000Z",
           "url": "https://www.muslimnetwork.tv/north-korea-has-taken-additional-decisive-measures-to-bolster-its-nuclear-posture-kim/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israeli-attacks-across-gaza-kill-10-palestinians/",
-          "title": "Israeli attacks across Gaza kill 10 Palestinians",
-          "published": "2026-12-22T06:37:03.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-attacks-across-gaza-kill-10-palestinians/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-22T11:43:13.317Z",
+      "checkedAt": "2026-12-22T14:23:12.584Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -304,7 +302,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-22T11:43:03.396Z",
+      "checkedAt": "2026-12-22T14:23:02.615Z",
       "items": [
         {
           "id": "r-7KMp-UuB4",
@@ -414,7 +412,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-22T11:43:04.255Z",
+      "checkedAt": "2026-12-22T14:23:03.191Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,7 +522,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-22T11:43:04.772Z",
+      "checkedAt": "2026-12-22T14:23:03.325Z",
       "items": [
         {
           "id": "MpYa6DGZYDc",
@@ -634,7 +632,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-22T11:43:04.782Z",
+      "checkedAt": "2026-12-22T14:23:03.514Z",
       "items": [
         {
           "id": "ziBPvEXVE3M",
@@ -744,7 +742,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-22T11:43:11.108Z",
+      "checkedAt": "2026-12-22T14:23:12.254Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255",
@@ -817,11 +815,11 @@
           "image": "https://i.cbc.ca/ais/f276225c-1781-456e-b5da-7bcad7d504c7,1797862178691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/calgary/calgary-snow-9.7469955",
-          "title": "Police respond to multiple collisions, flights cancelled as snow piles up in Calgary",
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/police-urge-caution-as-snowstorm-brings-major-damage-to-st-john-s-9.7471313",
+          "title": "Winter storm delivers wind damage, power outages across Newfoundland",
           "published": "2026-12-21T10:49:54.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/calgary-snow-9.7469955",
-          "image": "https://i.cbc.ca/ais/ec778f8c-948c-4f56-9d6f-3f98bbf13f65,1797893929348/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/police-urge-caution-as-snowstorm-brings-major-damage-to-st-john-s-9.7471313",
+          "image": "https://i.cbc.ca/ais/3cf74abc-e77e-4c37-beba-e771cba8ca2e,1797903825951/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/manitoba/landfill-search-ashlee-shingoose-remains-next-logical-step-9.7465438",
@@ -854,14 +852,63 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-22T11:43:13.390Z",
+      "checkedAt": "2026-12-22T14:23:12.706Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+          "title": "Major Xbox outage stops some gamers from logging in and playing games",
+          "published": "2026-12-22T14:22:21.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "published": "2026-12-22T14:07:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "published": "2026-12-22T11:42:30.000Z",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "published": "2026-12-22T14:04:29.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "published": "2026-12-22T12:57:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "published": "2026-12-22T12:47:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+          "published": "2026-12-22T12:42:34.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "published": "2026-12-22T12:25:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "published": "2026-12-22T11:56:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
@@ -885,6 +932,13 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
+          "title": "Inside the fight to stop Ebola spreading in DR Congo",
+          "published": "2026-12-22T07:35:32.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
           "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
           "published": "2026-12-22T06:00:17.000Z",
@@ -904,62 +958,6 @@
           "published": "2026-12-22T00:34:03.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e8b/live/9d8f2050-ed77-11f1-85fa-2f5ea19ff05f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-          "published": "2026-12-21T23:06:49.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "published": "2026-12-21T23:02:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "published": "2026-12-21T22:46:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
-          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-          "published": "2026-12-21T22:44:35.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo",
-          "title": "SpaceX successfully catches booster after Starship rocket launch",
-          "published": "2026-12-21T22:13:31.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
-          "title": "Two polar bears killed in Iceland after rare sighting in country",
-          "published": "2026-12-21T18:58:37.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "published": "2026-12-21T18:35:49.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "published": "2026-12-21T17:59:27.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg"
         }
       ]
     }
