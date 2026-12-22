@@ -1699,6 +1699,34 @@
           "image": "/media/prayer-space.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T11:43:13.472Z",
+      "items": [
+        {
+          "id": "5233650d6d28",
+          "kind": "talk",
+          "title": "Give every thing its due time and focus",
+          "summary": "Make time for a recent conversation from Dr. Haifaa Younis. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=MpYa6DGZYDc",
+          "sourceId": "haifaa",
+          "source": "Dr. Haifaa Younis",
+          "image": "https://i.ytimg.com/vi/MpYa6DGZYDc/hqdefault.jpg",
+          "published": "2026-12-19T15:06:27.000Z"
+        },
+        {
+          "id": "946e40096088",
+          "kind": "news",
+          "title": "Malaysians trust AI more than humans: Ipsos poll",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-kindelmedia-8566534.jpg",
+          "published": "2026-12-22T09:26:07.000Z"
+        }
+      ]
     }
   ]
 }
