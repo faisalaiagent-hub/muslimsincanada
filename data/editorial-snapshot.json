@@ -2,11 +2,11 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-22T14:23:02.843Z",
+      "checkedAt": "2026-12-22T23:20:21.576Z",
       "items": [
         {
           "id": "MWJRllprWRg",
-          "title": "Lesson 52- Book of Purification - [Hadith 557-563] -Mishkat al-Masabih -Shaykh Ilyas Patel",
+          "title": "52 - Book of Purification - [Hadith 557-563] - Mishkat al-Masabih - Shaykh Ilyas Patel",
           "published": "2026-12-22T14:02:00.000Z",
           "url": "https://www.youtube.com/watch?v=MWJRllprWRg",
           "image": "https://i.ytimg.com/vi/MWJRllprWRg/hqdefault.jpg"
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-22T14:23:02.966Z",
+      "checkedAt": "2026-12-22T23:20:21.809Z",
       "items": [
+        {
+          "id": "KO07Smly3kU",
+          "title": "Are You Ready For Dajjal’s Test? | Signs of the Hour Ep. 31 | Dr. Omar Suleiman",
+          "published": "2026-12-22T16:00:06.000Z",
+          "url": "https://www.youtube.com/watch?v=KO07Smly3kU",
+          "image": "https://i.ytimg.com/vi/KO07Smly3kU/hqdefault.jpg"
+        },
         {
           "id": "z12-F1DksQU",
           "title": "The Most Underrated Surah in the Qur’an | Surah As-Sajdah Ep. 3 | Dr. Omar Suleiman",
@@ -159,21 +166,19 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-22T14:23:12.039Z",
+      "checkedAt": "2026-12-22T23:20:31.517Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
           "title": "Founding chair of Virginia free clinic Dr. Mohammad Yahya Alvi passes away",
           "published": "2026-12-22T14:04:46.000Z",
-          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/maxresdefault.jpg"
+          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/"
         },
         {
           "id": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
           "title": "Malaysians trust AI more than humans: Ipsos poll",
           "published": "2026-12-22T09:26:07.000Z",
-          "url": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-kindelmedia-8566534.jpg"
+          "url": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/"
         },
         {
           "id": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/",
@@ -191,15 +196,13 @@
           "id": "https://www.muslimnetwork.tv/el-sayed-mamdani-outpoll-schumer-among-jewish-americans/",
           "title": "El-Sayed, Mamdani outpoll Schumer among Jewish Americans",
           "published": "2026-12-22T09:05:23.000Z",
-          "url": "https://www.muslimnetwork.tv/el-sayed-mamdani-outpoll-schumer-among-jewish-americans/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261102-42938796-42938792-ABDUL_ELSAYED_HOLDS_CAMPAIGN_EVENT_IN_DETROIT.jpg"
+          "url": "https://www.muslimnetwork.tv/el-sayed-mamdani-outpoll-schumer-among-jewish-americans/"
         },
         {
           "id": "https://www.muslimnetwork.tv/texas-campaign-against-muslim-americans-outlasts-midterms/",
           "title": "Texas campaign against Muslim Americans outlasts midterms",
           "published": "2026-12-22T09:03:24.000Z",
-          "url": "https://www.muslimnetwork.tv/texas-campaign-against-muslim-americans-outlasts-midterms/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2022/07/AFP-TV_20200925_POL_USA_VoteTexas_8QA6ND_en.jpg"
+          "url": "https://www.muslimnetwork.tv/texas-campaign-against-muslim-americans-outlasts-midterms/"
         },
         {
           "id": "https://www.muslimnetwork.tv/cair-chicago-demands-accountability-for-anti-muslim-violence/",
@@ -228,7 +231,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-22T14:23:12.584Z",
+      "checkedAt": "2026-12-22T23:20:32.295Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -302,8 +305,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-22T14:23:02.615Z",
+      "checkedAt": "2026-12-22T23:20:21.370Z",
       "items": [
+        {
+          "id": "anZV6jcpfow",
+          "title": "Jesus and Mary in the Quran: How Often Are They Mentioned",
+          "published": "2026-12-22T15:04:16.000Z",
+          "url": "https://www.youtube.com/watch?v=anZV6jcpfow",
+          "image": "https://i.ytimg.com/vi/anZV6jcpfow/hqdefault.jpg"
+        },
         {
           "id": "r-7KMp-UuB4",
           "title": "Mary in the Quran: The Miraculous Announcement of Jesus",
@@ -401,18 +411,11 @@
           "published": "2026-12-10T19:18:45.000Z",
           "url": "https://www.youtube.com/watch?v=KozG6unn--c",
           "image": "https://i.ytimg.com/vi/KozG6unn--c/hqdefault.jpg"
-        },
-        {
-          "id": "5jHHIX9t2aw",
-          "title": "Bridging Faiths: Building Bridges Between Muslims and Christians",
-          "published": "2026-12-10T16:18:10.000Z",
-          "url": "https://www.youtube.com/watch?v=5jHHIX9t2aw",
-          "image": "https://i.ytimg.com/vi/5jHHIX9t2aw/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-22T14:23:03.191Z",
+      "checkedAt": "2026-12-22T23:20:22.481Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -522,8 +525,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-22T14:23:03.325Z",
+      "checkedAt": "2026-12-22T23:20:22.724Z",
       "items": [
+        {
+          "id": "_lVqiNYgouM",
+          "title": "Never belittle someone else's pain",
+          "published": "2026-12-22T15:12:05.000Z",
+          "url": "https://www.youtube.com/watch?v=_lVqiNYgouM",
+          "image": "https://i.ytimg.com/vi/_lVqiNYgouM/hqdefault.jpg"
+        },
         {
           "id": "MpYa6DGZYDc",
           "title": "Give every thing its due time and focus",
@@ -621,18 +631,11 @@
           "published": "2026-11-30T19:38:44.000Z",
           "url": "https://www.youtube.com/watch?v=N4gkcBBPAxc",
           "image": "https://i.ytimg.com/vi/N4gkcBBPAxc/hqdefault.jpg"
-        },
-        {
-          "id": "Q4jSe4hio7w",
-          "title": "There is always something you can do",
-          "published": "2026-11-28T15:10:44.000Z",
-          "url": "https://www.youtube.com/watch?v=Q4jSe4hio7w",
-          "image": "https://i.ytimg.com/vi/Q4jSe4hio7w/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-22T14:23:03.514Z",
+      "checkedAt": "2026-12-22T23:20:22.934Z",
       "items": [
         {
           "id": "ziBPvEXVE3M",
@@ -742,136 +745,192 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-22T14:23:12.254Z",
+      "checkedAt": "2026-12-22T23:20:31.685Z",
       "items": [
         {
-          "id": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255",
-          "title": "Justice minister orders new trial for Welland, Ont., man's 1988 'shaken baby' conviction",
-          "published": "2026-12-22T02:35:29.000Z",
-          "url": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255",
-          "image": "https://i.cbc.ca/ais/dbb412c7-b23c-47f3-9ce6-07cc004e2a28,1797906384709/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C8114%2C4564%29%3B"
+          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339",
+          "title": "Alberta government system outages leave law firms, clients scrambling",
+          "published": "2026-12-22T22:49:05.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339",
+          "image": "https://i.cbc.ca/ais/19f8b2a6-5ee9-42cb-8e45-ef875be98adc,1797977487799/full/max/0/default.jpg?im=Crop%2Crect%3D%28528%2C282%2C4653%2C2617%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/cowichan-private-property-appeal-9.7470313",
-          "title": "Chiefs say B.C. private property owners in disputed land area should only be able to sell to Crown",
-          "published": "2026-12-21T21:44:56.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/cowichan-private-property-appeal-9.7470313",
-          "image": "https://i.cbc.ca/ais/0434f0f9-05e0-47f8-8a0e-1ad4916027fc,1797869324654/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C209%2C4022%2C2262%29%3B"
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406",
+          "title": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
+          "published": "2026-12-22T22:21:21.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406",
+          "image": "https://i.cbc.ca/ais/5828fa4d-8192-4b67-afef-3c6503cbbb74,1797976632299/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/jared-lowndes-inquest-recommendations-9.7470703",
-          "title": "Inquest recommendations don't 'hit the mark', family of man shot in B.C. by RCMP say",
-          "published": "2026-12-21T20:18:20.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/jared-lowndes-inquest-recommendations-9.7470703",
-          "image": "https://i.cbc.ca/ais/1.6098809,1796778295623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C562%2C316%29%3B"
+          "id": "https://www.cbc.ca/sports/hockey/the-buzzer-newsletter-canada-world-junior-hockey-preview-9.7472356",
+          "title": "What to know ahead of the 2027 world juniors",
+          "published": "2026-12-22T21:34:39.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/the-buzzer-newsletter-canada-world-junior-hockey-preview-9.7472356",
+          "image": "https://i.cbc.ca/ais/971a4657-b987-47ed-ac23-dfc471549119,1797977996393/full/max/0/default.jpg?im=Crop%2Crect%3D%2878%2C449%2C4805%2C2702%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593",
-          "title": "Workers at 4 major Canadian airports protest privatization plans",
-          "published": "2026-12-21T19:16:02.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593",
-          "image": "https://i.cbc.ca/ais/29a9e6a0-435c-42f9-ba18-8d77029c5b01,1797885566487/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C6720%2C3780%29%3B"
+          "id": "https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348",
+          "title": "Driver serving time for deadly crash gets new prison sentence for collision involving Doug Ford",
+          "published": "2026-12-22T21:26:44.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348",
+          "image": "https://i.cbc.ca/ais/530bc4de-9c69-4cb2-b33b-bf2ab68804eb,1777315508788/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C0%2C3557%2C2000%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/lisa-driscoll-court-9.7470269",
-          "title": "N.L. woman who impersonated nurse committed crimes under 'cloud of grief,' defence says",
-          "published": "2026-12-21T18:08:43.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/lisa-driscoll-court-9.7470269",
-          "image": "https://i.cbc.ca/ais/43659e88-94db-46b4-8ace-301002db0eb0,1790952896012/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1790%2C1006%29%3B"
+          "id": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171",
+          "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+          "published": "2026-12-22T20:40:53.000Z",
+          "url": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171",
+          "image": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/sports/baseball/mlb/blue-jays-season-injuries-weak-offence-guerrero-jr-mlb-9.7470374",
-          "title": "Blue Jays tumble down standings a year after reaching World Series",
-          "published": "2026-12-21T17:17:46.000Z",
-          "url": "https://www.cbc.ca/sports/baseball/mlb/blue-jays-season-injuries-weak-offence-guerrero-jr-mlb-9.7470374",
-          "image": "https://i.cbc.ca/ais/195e721c-92a9-4343-ac1c-650ebf9c19ac,1797871628939/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
+          "id": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926",
+          "title": "Parole denied for man who killed 5-year-old girl in London, Ont., in 2001",
+          "published": "2026-12-22T20:16:26.000Z",
+          "url": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926",
+          "image": "https://i.cbc.ca/ais/c07561c3-f216-41be-9783-f63a79084481,1797967730056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/edmonton/death-shooting-teen-9.7470177",
-          "title": "13-year-old in custody after woman shot to death in west Edmonton",
-          "published": "2026-12-21T16:02:53.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/death-shooting-teen-9.7470177",
-          "image": "https://i.cbc.ca/ais/798bfaf7-1431-44d3-8743-428180ce56a3,1797883001877/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C317%2C5712%2C3213%29%3B"
+          "id": "https://www.cbc.ca/player/play/9.7472118",
+          "title": "The case for sticking to permanent standard time year-round, according to this sleep expert",
+          "published": "2026-12-22T19:43:47.000Z",
+          "url": "https://www.cbc.ca/player/play/9.7472118",
+          "image": "https://i.cbc.ca/ais/dedd85ef-c7a8-486b-a4f5-e3552a49fcd2,1797968416548/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5120%2C2880%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/edmonton/grande-prairie-police-casino-use-of-force-9.7470172",
-          "title": "Alberta police watchdog investigating after video shows officer strike man in Grande Prairie casino arrest",
-          "published": "2026-12-21T15:52:02.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/grande-prairie-police-casino-use-of-force-9.7470172",
-          "image": "https://i.cbc.ca/ais/64991512-54fc-4a91-bdaf-4bfaeaf2820b,1734454409992/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C365%2C7008%2C3942%29%3B"
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/kayla-isaacs-charged-9.7472073",
+          "title": "Crown drops murder charge against St. John’s woman ahead of trial",
+          "published": "2026-12-22T19:27:58.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/kayla-isaacs-charged-9.7472073",
+          "image": "https://i.cbc.ca/ais/fe2fdce4-ac8d-4826-b55e-8346ef41a0fa,1797968562050/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987",
-          "title": "Her identity was stolen to open Fido, Canadian Tire accounts. She's still trying to fix her credit years later",
-          "published": "2026-12-21T15:15:40.000Z",
-          "url": "https://www.cbc.ca/news/business/identity-fraud-credit-score-recovery-9.7469987",
-          "image": "https://i.cbc.ca/ais/8b2dc446-c793-4b96-abe1-449e47ea5bb5,1797869086373/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/real-life-grinch-sask-town-post-office-broken-into-days-before-christmas-9.7471792",
+          "title": "Real life Grinch? Sask. town's post office broken into days before Christmas",
+          "published": "2026-12-22T19:18:17.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/real-life-grinch-sask-town-post-office-broken-into-days-before-christmas-9.7471792",
+          "image": "https://i.cbc.ca/ais/6bbdf937-cd9e-4df3-8529-2098f8687580,1797966377960/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2000%2C1125%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/north/aklavik-blackout-day-5-warming-shelter-9.7470026",
-          "title": "2 transformers sent to Aklavik, N.W.T., days into power outage emergency",
-          "published": "2026-12-21T14:31:07.000Z",
-          "url": "https://www.cbc.ca/news/canada/north/aklavik-blackout-day-5-warming-shelter-9.7470026",
-          "image": "https://i.cbc.ca/ais/f276225c-1781-456e-b5da-7bcad7d504c7,1797862178691/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B"
+          "id": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022",
+          "title": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
+          "published": "2026-12-22T19:07:10.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022",
+          "image": "https://i.cbc.ca/ais/c003d68a-e26e-4813-ad3a-a19039e9742a,1797965510894/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/police-urge-caution-as-snowstorm-brings-major-damage-to-st-john-s-9.7471313",
-          "title": "Winter storm delivers wind damage, power outages across Newfoundland",
-          "published": "2026-12-21T10:49:54.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/police-urge-caution-as-snowstorm-brings-major-damage-to-st-john-s-9.7471313",
-          "image": "https://i.cbc.ca/ais/3cf74abc-e77e-4c37-beba-e771cba8ca2e,1797903825951/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+          "id": "https://www.cbc.ca/news/canada/manitoba/tesla-ev-rebate-elon-musk-9.7471949",
+          "title": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
+          "published": "2026-12-22T19:01:36.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/tesla-ev-rebate-elon-musk-9.7471949",
+          "image": "https://i.cbc.ca/ais/a601627f-42f7-4d39-b475-d67bb55829fa,1797965498119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C10%2C4246%2C2388%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/manitoba/landfill-search-ashlee-shingoose-remains-next-logical-step-9.7465438",
-          "title": "Landfill search for Ashlee Shingoose's remains could end without a recovery: premier",
-          "published": "2026-12-21T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/landfill-search-ashlee-shingoose-remains-next-logical-step-9.7465438",
-          "image": "https://i.cbc.ca/ais/f9ced255-1032-4526-9656-9997d18d7660,1797866457923/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+          "id": "https://www.cbc.ca/sports/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934",
+          "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
+          "published": "2026-12-22T18:08:51.000Z",
+          "url": "https://www.cbc.ca/sports/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934",
+          "image": "https://i.cbc.ca/ais/6c33f495-21ec-4f96-a2c7-3bbb32f9efa5,1797963486841/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C311%2C5971%2C3358%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/investigates/navigate-360-crime-stoppers-court-case-us-filings-9.7467612",
-          "title": "Why it took months — and a U.S. court deadline — for Crime Stoppers' tech vendor to warn victims of its hack",
-          "published": "2026-12-21T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/investigates/navigate-360-crime-stoppers-court-case-us-filings-9.7467612",
-          "image": "https://i.cbc.ca/ais/6da73d09-6397-4c32-b3d6-d9442acf38fd,1797620975125/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
+          "id": "https://www.cbc.ca/news/business/westjet-encore-strike-9.7471850",
+          "title": "WestJet Encore flight attendants vote to strike over unpaid work",
+          "published": "2026-12-22T17:30:00.000Z",
+          "url": "https://www.cbc.ca/news/business/westjet-encore-strike-9.7471850",
+          "image": "https://i.cbc.ca/ais/1.3680591,1744933463000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C483%2C3264%2C1836%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/ottawa/no-place-for-liam-teen-with-autism-spending-christmas-in-hospital-as-family-s-options-run-out-9.7466308",
-          "title": "No place for Liam: Teen with autism spending Christmas in hospital as family's options run out",
-          "published": "2026-12-21T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/no-place-for-liam-teen-with-autism-spending-christmas-in-hospital-as-family-s-options-run-out-9.7466308",
-          "image": "https://i.cbc.ca/ais/224e696d-4d1c-4e2b-938e-9ce60fa08e5f,1797540744203/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B"
+          "id": "https://www.cbc.ca/news/canada/manitoba/chief-public-health-officer-joss-reimer-measles-mental-health-2027-9.7471586",
+          "title": "Top doctor Joss Reimer mulls measles, mental health, toxic drugs and climate change heading into 2027",
+          "published": "2026-12-22T16:57:08.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/chief-public-health-officer-joss-reimer-measles-mental-health-2027-9.7471586",
+          "image": "https://i.cbc.ca/ais/c1b45071-b9d0-4a55-b86e-8e9a977654ac,1789054021752/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/business/armstrong-gdp-economy-canada-9.7467688",
-          "title": "Expecting Canada's GDP rebound",
-          "published": "2026-12-21T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/business/armstrong-gdp-economy-canada-9.7467688",
-          "image": "https://i.cbc.ca/ais/d64e8457-7ba3-4033-86f1-e6861b0a050d,1797620062581/full/max/0/default.jpg?im=Crop%2Crect%3D%288%2C0%2C3727%2C2096%29%3B"
+          "id": "https://www.cbc.ca/news/canada/toronto/rain-warm-weather-christmas-toronto-9.7471574",
+          "title": "Parts of Ontario will get 'way above average' temperatures just before Christmas",
+          "published": "2026-12-22T15:54:40.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/rain-warm-weather-christmas-toronto-9.7471574",
+          "image": "https://i.cbc.ca/ais/188cab55-72c8-4e05-8b4e-34c32a41f712,1797953292224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C306%2C5881%2C3308%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-22T14:23:12.706Z",
+      "checkedAt": "2026-12-22T23:20:32.475Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
-          "title": "Major Xbox outage stops some gamers from logging in and playing games",
-          "published": "2026-12-22T14:22:21.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-          "published": "2026-12-22T14:07:48.000Z",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "published": "2026-12-22T22:17:03.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "published": "2026-12-22T21:32:03.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "published": "2026-12-22T21:08:21.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "published": "2026-12-22T20:13:34.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "published": "2026-12-22T20:04:03.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+          "published": "2026-12-22T18:05:19.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "published": "2026-12-22T17:58:06.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "published": "2026-12-22T17:38:10.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+          "title": "Houthis and Yemen government trade blame after strike kills 17",
+          "published": "2026-12-22T17:11:51.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "published": "2026-12-22T16:41:08.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
           "title": "China and EU criticise US move to restrict AI chip exports",
-          "published": "2026-12-22T14:04:29.000Z",
+          "published": "2026-12-22T14:38:28.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
         },
@@ -890,13 +949,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-          "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-          "published": "2026-12-22T12:42:34.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
           "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
           "published": "2026-12-22T12:25:25.000Z",
@@ -909,55 +961,6 @@
           "published": "2026-12-22T11:56:42.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "published": "2026-12-22T11:40:09.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
-          "title": "Singapore jails man who punched passenger for reclining seat on flight",
-          "published": "2026-12-22T09:11:43.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
-          "title": "India bans foreigners from joining anti-government protests",
-          "published": "2026-12-22T07:46:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
-          "title": "Inside the fight to stop Ebola spreading in DR Congo",
-          "published": "2026-12-22T07:35:32.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "published": "2026-12-22T06:00:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-          "title": "US passes bill to ban prediction market bets on death and war",
-          "published": "2026-12-22T02:55:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo",
-          "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-          "published": "2026-12-22T00:34:03.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e8b/live/9d8f2050-ed77-11f1-85fa-2f5ea19ff05f.jpg"
         }
       ]
     }
