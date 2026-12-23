@@ -1727,6 +1727,34 @@
           "published": "2026-12-22T09:26:07.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T06:17:38.040Z",
+      "items": [
+        {
+          "id": "4b5bddac1fa2",
+          "kind": "news",
+          "title": "Founding chair of Virginia free clinic Dr. Mohammad Yahya Alvi passes away",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/maxresdefault.jpg",
+          "published": "2026-12-22T14:04:46.000Z"
+        },
+        {
+          "id": "5d2258d1865a",
+          "kind": "talk",
+          "title": "Change begins with me (Quran 13:11)",
+          "summary": "Make time for a recent conversation from Yasmin Mogahed. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=5zQRUD7bLsY",
+          "sourceId": "yasmin",
+          "source": "Yasmin Mogahed",
+          "image": "https://i.ytimg.com/vi/5zQRUD7bLsY/hqdefault.jpg",
+          "published": "2026-12-16T12:54:31.000Z"
+        }
+      ]
     }
   ]
 }
