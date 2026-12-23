@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-22T23:20:21.576Z",
+      "checkedAt": "2026-12-23T11:34:16.761Z",
       "items": [
         {
           "id": "MWJRllprWRg",
           "title": "52 - Book of Purification - [Hadith 557-563] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-22T14:02:00.000Z",
+          "published": "2026-12-23T03:02:01.000Z",
           "url": "https://www.youtube.com/watch?v=MWJRllprWRg",
           "image": "https://i.ytimg.com/vi/MWJRllprWRg/hqdefault.jpg"
         },
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-22T23:20:21.809Z",
+      "checkedAt": "2026-12-23T11:34:16.909Z",
       "items": [
         {
           "id": "KO07Smly3kU",
@@ -166,78 +166,79 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-23T06:17:37.559Z",
+      "checkedAt": "2026-12-23T11:34:22.994Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/afghanistan-claims-12-killed-in-pakistani-strike/",
+          "title": "Afghanistan claims 12 killed in Pakistani strike",
+          "published": "2026-12-23T07:17:03.000Z",
+          "url": "https://www.muslimnetwork.tv/afghanistan-claims-12-killed-in-pakistani-strike/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_d37549cfd0ec26780823adad6af4093b.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-army-kills-palestinian-teenager-injures-9-others-in-occupied-west-bank-raid/",
+          "title": "Israeli army kills Palestinian teenager, injures 9 others in occupied West Bank raid",
+          "published": "2026-12-23T06:53:36.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-army-kills-palestinian-teenager-injures-9-others-in-occupied-west-bank-raid/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261201-43234054-43234037-ISRAELI_ARMY_CONDUCTS_RAID_IN_JALAZONE_REFUGEE_CAMP_IN_WEST_BANK.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/iran-says-3rd-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
+          "title": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz",
+          "published": "2026-12-23T06:50:15.000Z",
+          "url": "https://www.muslimnetwork.tv/iran-says-3rd-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260621-41740980-41740976-VESSEL_ACTIVITY_IN_THE_STRAIT_OF_HORMUZ.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/thousands-of-palestinian-detainees-suffer-from-scabies-in-israeli-prisons-rights-group/",
+          "title": "Thousands of Palestinian detainees suffer from scabies in Israeli prisons: rights group",
+          "published": "2026-12-23T06:48:02.000Z",
+          "url": "https://www.muslimnetwork.tv/thousands-of-palestinian-detainees-suffer-from-scabies-in-israeli-prisons-rights-group/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/04/Palestinian-rights-group-warns-of-%E2%80%98unprecedented-escalation-in-abuses-against-detainees-.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/ukraine-says-8-killed-27-injured-in-russian-strikes/",
+          "title": "Ukraine says 8 killed, 27 injured in Russian strikes",
+          "published": "2026-12-23T06:44:47.000Z",
+          "url": "https://www.muslimnetwork.tv/ukraine-says-8-killed-27-injured-in-russian-strikes/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260910-42433212-42433198-4_WOUNDED_IN_A_RUSSIAN_AIRSTRIKE_AT_A_GAS_STATION_IN_KYIV.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-says-there-is-no-immediate-plan-for-iran/",
+          "title": "Trump says there is ‘no immediate plan’ for Iran",
+          "published": "2026-12-23T06:33:12.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-says-there-is-no-immediate-plan-for-iran/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261005-42660493-42660489-PRESIDENT_TRUMP_DEPARTS_WHITE_HOUSE_FOR_NEBRASKA_MIDTERM_CAMPAIGN_RALLY.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/why-pakistan-is-in-crosshairs/",
+          "title": "Why Pakistan is in crosshairs",
+          "published": "2026-12-23T06:27:27.000Z",
+          "url": "https://www.muslimnetwork.tv/why-pakistan-is-in-crosshairs/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-12.34.21-PM-300x300.jpeg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
           "title": "Founding chair of Virginia free clinic Dr. Mohammad Yahya Alvi passes away",
           "published": "2026-12-22T14:04:46.000Z",
-          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/maxresdefault.jpg"
+          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/"
         },
         {
           "id": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
           "title": "Malaysians trust AI more than humans: Ipsos poll",
           "published": "2026-12-22T09:26:07.000Z",
-          "url": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-kindelmedia-8566534.jpg"
+          "url": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/"
         },
         {
           "id": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/",
           "title": "China’s new rules to end Uyghur language’s equal status",
           "published": "2026-12-22T09:11:10.000Z",
-          "url": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2023/07/AFP-TV_20221203_POL_FRA_UyghurRights_32YC7B8_en-3.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/clark-democrats-decry-trumps-7b-israel-arms-transfer/",
-          "title": "Clark, Democrats decry Trump’s $7B Israel arms transfer",
-          "published": "2026-12-22T09:07:27.000Z",
-          "url": "https://www.muslimnetwork.tv/clark-democrats-decry-trumps-7b-israel-arms-transfer/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260829-42336233-42336218-ISRAELI_MILITARY_ORGANIZE_A_RAID_ON_HEBRON.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/el-sayed-mamdani-outpoll-schumer-among-jewish-americans/",
-          "title": "El-Sayed, Mamdani outpoll Schumer among Jewish Americans",
-          "published": "2026-12-22T09:05:23.000Z",
-          "url": "https://www.muslimnetwork.tv/el-sayed-mamdani-outpoll-schumer-among-jewish-americans/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261102-42938796-42938792-ABDUL_ELSAYED_HOLDS_CAMPAIGN_EVENT_IN_DETROIT.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/texas-campaign-against-muslim-americans-outlasts-midterms/",
-          "title": "Texas campaign against Muslim Americans outlasts midterms",
-          "published": "2026-12-22T09:03:24.000Z",
-          "url": "https://www.muslimnetwork.tv/texas-campaign-against-muslim-americans-outlasts-midterms/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2022/07/AFP-TV_20200925_POL_USA_VoteTexas_8QA6ND_en.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/cair-chicago-demands-accountability-for-anti-muslim-violence/",
-          "title": "CAIR-Chicago demands accountability for anti-Muslim violence",
-          "published": "2026-12-22T09:00:58.000Z",
-          "url": "https://www.muslimnetwork.tv/cair-chicago-demands-accountability-for-anti-muslim-violence/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/",
-          "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base",
-          "published": "2026-12-22T06:49:19.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/us-house-unanimously-passes-bill-tightening-advanced-chip-exports-to-china/",
-          "title": "US House unanimously passes bill tightening advanced chip exports to China",
-          "published": "2026-12-22T06:44:11.000Z",
-          "url": "https://www.muslimnetwork.tv/us-house-unanimously-passes-bill-tightening-advanced-chip-exports-to-china/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/north-korea-has-taken-additional-decisive-measures-to-bolster-its-nuclear-posture-kim/",
-          "title": "North Korea has taken ‘additional decisive measures’ to bolster its nuclear posture: Kim",
-          "published": "2026-12-22T06:40:56.000Z",
-          "url": "https://www.muslimnetwork.tv/north-korea-has-taken-additional-decisive-measures-to-bolster-its-nuclear-posture-kim/"
+          "url": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-23T06:17:37.744Z",
+      "checkedAt": "2026-12-23T11:34:23.724Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -311,8 +312,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-22T23:20:21.370Z",
+      "checkedAt": "2026-12-23T11:34:16.681Z",
       "items": [
+        {
+          "id": "WGyRNDhCP68",
+          "title": "Mary's Story: Comfort in Times of Trials",
+          "published": "2026-12-23T02:17:52.000Z",
+          "url": "https://www.youtube.com/watch?v=WGyRNDhCP68",
+          "image": "https://i.ytimg.com/vi/WGyRNDhCP68/hqdefault.jpg"
+        },
         {
           "id": "anZV6jcpfow",
           "title": "Jesus and Mary in the Quran: How Often Are They Mentioned",
@@ -410,18 +418,11 @@
           "published": "2026-12-11T14:41:34.000Z",
           "url": "https://www.youtube.com/watch?v=Qvr-CjwwscQ",
           "image": "https://i.ytimg.com/vi/Qvr-CjwwscQ/hqdefault.jpg"
-        },
-        {
-          "id": "KozG6unn--c",
-          "title": "Innate Belief in God: Proof Islam is True Faith",
-          "published": "2026-12-10T19:18:45.000Z",
-          "url": "https://www.youtube.com/watch?v=KozG6unn--c",
-          "image": "https://i.ytimg.com/vi/KozG6unn--c/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-22T23:20:22.481Z",
+      "checkedAt": "2026-12-23T11:34:16.984Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -531,7 +532,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-23T06:17:29.716Z",
+      "checkedAt": "2026-12-23T11:34:17.152Z",
       "items": [
         {
           "id": "_lVqiNYgouM",
@@ -641,8 +642,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-22T23:20:22.934Z",
+      "checkedAt": "2026-12-23T11:34:17.225Z",
       "items": [
+        {
+          "id": "AfGT3JIbBMo",
+          "title": "Is forgiving them weakness, or the smartest move you can make?",
+          "published": "2026-12-23T06:44:19.000Z",
+          "url": "https://www.youtube.com/watch?v=AfGT3JIbBMo",
+          "image": "https://i.ytimg.com/vi/AfGT3JIbBMo/hqdefault.jpg"
+        },
         {
           "id": "ziBPvEXVE3M",
           "title": "Will the oppressors get away with it?",
@@ -673,7 +681,7 @@
         },
         {
           "id": "ea7vXZI-KuE",
-          "title": "The Evolution of Salafism: From Early Islam to the Modern World",
+          "title": "How Did Salafism Become What It Is Today?",
           "published": "2026-12-17T18:30:15.000Z",
           "url": "https://www.youtube.com/watch?v=ea7vXZI-KuE",
           "image": "https://i.ytimg.com/vi/ea7vXZI-KuE/hqdefault.jpg"
@@ -740,18 +748,11 @@
           "published": "2026-11-30T23:08:07.000Z",
           "url": "https://www.youtube.com/watch?v=Q4CIfzg0NJM",
           "image": "https://i.ytimg.com/vi/Q4CIfzg0NJM/hqdefault.jpg"
-        },
-        {
-          "id": "7URWcfIwAQg",
-          "title": "Colonialism, Conquest, and the Muslim Dilemma",
-          "published": "2026-11-26T17:00:06.000Z",
-          "url": "https://www.youtube.com/watch?v=7URWcfIwAQg",
-          "image": "https://i.ytimg.com/vi/7URWcfIwAQg/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-23T06:17:37.642Z",
+      "checkedAt": "2026-12-23T11:34:23.226Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/canada-sweden-edmonton-junior-hockey-world-juniors-exhibition-9.7472736",
@@ -861,21 +862,56 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-23T06:17:37.911Z",
+      "checkedAt": "2026-12-23T11:34:23.879Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "published": "2026-12-23T11:09:01.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
           "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "published": "2026-12-23T06:15:28.000Z",
+          "published": "2026-12-23T10:59:03.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "published": "2026-12-23T10:54:54.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "published": "2026-12-23T10:18:51.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-          "published": "2026-12-23T03:54:52.000Z",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "published": "2026-12-23T10:15:38.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "published": "2026-12-23T08:04:26.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "published": "2026-12-23T08:03:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
@@ -890,13 +926,6 @@
           "published": "2026-12-23T01:18:57.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "published": "2026-12-23T01:08:35.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
@@ -939,34 +968,6 @@
           "published": "2026-12-22T20:13:34.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
-          "title": "What we know about Ukraine's new ballistic missile",
-          "published": "2026-12-22T20:04:03.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
-          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-          "published": "2026-12-22T18:05:19.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "published": "2026-12-22T17:38:10.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-          "title": "Houthis and Yemen government trade blame after strike kills 17",
-          "published": "2026-12-22T17:11:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg"
         }
       ]
     }
