@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-23T14:04:10.210Z",
+      "checkedAt": "2026-12-23T23:16:13.461Z",
       "items": [
+        {
+          "id": "081b-QyeyhQ",
+          "title": "53 - Book of Prayer - [Hadith 564-580] - Mishkat al-Masabih - Shaykh Ilyas Patel",
+          "published": "2026-12-23T14:13:30.000Z",
+          "url": "https://www.youtube.com/watch?v=081b-QyeyhQ",
+          "image": "https://i.ytimg.com/vi/081b-QyeyhQ/hqdefault.jpg"
+        },
         {
           "id": "MWJRllprWRg",
           "title": "52 - Book of Purification - [Hadith 557-563] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,18 +108,11 @@
           "published": "2026-11-26T02:45:53.000Z",
           "url": "https://www.youtube.com/watch?v=zOEkCGHcVzo",
           "image": "https://i.ytimg.com/vi/zOEkCGHcVzo/hqdefault.jpg"
-        },
-        {
-          "id": "Wi_gdm7wVxQ",
-          "title": "44 - Book of Purification - [Hadith 474-481] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-11-25T02:48:00.000Z",
-          "url": "https://www.youtube.com/watch?v=Wi_gdm7wVxQ",
-          "image": "https://i.ytimg.com/vi/Wi_gdm7wVxQ/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-23T14:04:10.338Z",
+      "checkedAt": "2026-12-23T23:16:13.585Z",
       "items": [
         {
           "id": "KO07Smly3kU",
@@ -166,8 +166,36 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-23T14:04:15.934Z",
+      "checkedAt": "2026-12-23T23:16:18.919Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/congress-passes-pray-safe-act-to-protect-places-of-worship/",
+          "title": "Congress passes Pray Safe Act to protect places of worship",
+          "published": "2026-12-23T14:16:00.000Z",
+          "url": "https://www.muslimnetwork.tv/congress-passes-pray-safe-act-to-protect-places-of-worship/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/07/AA-20240723-35213832-35213826-THE_US_CAPITOL_BOOSTS_SECURITY_AS_IT_PREPARES_TO_HOST_NETANYAHU.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/lawmakers-press-rubio-to-halt-settlement-near-wadi-fukin/",
+          "title": "Lawmakers press Rubio to halt settlement near Wadi Fukin",
+          "published": "2026-12-23T14:13:05.000Z",
+          "url": "https://www.muslimnetwork.tv/lawmakers-press-rubio-to-halt-settlement-near-wadi-fukin/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261201-43234054-43234037-ISRAELI_ARMY_CONDUCTS_RAID_IN_JALAZONE_REFUGEE_CAMP_IN_WEST_BANK.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/syrian-court-sentences-former-sednaya-prison-chief-to-death/",
+          "title": "Syrian court sentences former Sednaya Prison chief to death",
+          "published": "2026-12-23T14:11:51.000Z",
+          "url": "https://www.muslimnetwork.tv/syrian-court-sentences-former-sednaya-prison-chief-to-death/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/12/AA-20241217-36510950-36510947-SYRIANS_INVESTIGATE_ALLEGATIONS_OF_SECRET_COMPARTMENTS_IN_SEDNAYA_PRISON.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/muslim-world-league-chiefs-india-visit-raises-questions/",
+          "title": "Muslim World League chief’s India visit raises questions",
+          "published": "2026-12-23T14:08:41.000Z",
+          "url": "https://www.muslimnetwork.tv/muslim-world-league-chiefs-india-visit-raises-questions/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-7.08.01-PM.png"
+        },
         {
           "id": "https://www.muslimnetwork.tv/afghanistan-claims-12-killed-in-pakistani-strike/",
           "title": "Afghanistan claims 12 killed in Pakistani strike",
@@ -186,59 +214,30 @@
           "id": "https://www.muslimnetwork.tv/iran-says-3rd-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
           "title": "Iran says 3rd oil tanker caught fire after striking naval mine east of Strait of Hormuz",
           "published": "2026-12-23T06:50:15.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-3rd-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260621-41740980-41740976-VESSEL_ACTIVITY_IN_THE_STRAIT_OF_HORMUZ.jpg"
+          "url": "https://www.muslimnetwork.tv/iran-says-3rd-oil-tanker-caught-fire-after-striking-naval-mine-east-of-strait-of-hormuz/"
         },
         {
           "id": "https://www.muslimnetwork.tv/thousands-of-palestinian-detainees-suffer-from-scabies-in-israeli-prisons-rights-group/",
           "title": "Thousands of Palestinian detainees suffer from scabies in Israeli prisons: rights group",
           "published": "2026-12-23T06:48:02.000Z",
-          "url": "https://www.muslimnetwork.tv/thousands-of-palestinian-detainees-suffer-from-scabies-in-israeli-prisons-rights-group/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/04/Palestinian-rights-group-warns-of-%E2%80%98unprecedented-escalation-in-abuses-against-detainees-.jpg"
+          "url": "https://www.muslimnetwork.tv/thousands-of-palestinian-detainees-suffer-from-scabies-in-israeli-prisons-rights-group/"
         },
         {
           "id": "https://www.muslimnetwork.tv/ukraine-says-8-killed-27-injured-in-russian-strikes/",
           "title": "Ukraine says 8 killed, 27 injured in Russian strikes",
           "published": "2026-12-23T06:44:47.000Z",
-          "url": "https://www.muslimnetwork.tv/ukraine-says-8-killed-27-injured-in-russian-strikes/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260910-42433212-42433198-4_WOUNDED_IN_A_RUSSIAN_AIRSTRIKE_AT_A_GAS_STATION_IN_KYIV.jpg"
+          "url": "https://www.muslimnetwork.tv/ukraine-says-8-killed-27-injured-in-russian-strikes/"
         },
         {
           "id": "https://www.muslimnetwork.tv/trump-says-there-is-no-immediate-plan-for-iran/",
           "title": "Trump says there is ‘no immediate plan’ for Iran",
           "published": "2026-12-23T06:33:12.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-says-there-is-no-immediate-plan-for-iran/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261005-42660493-42660489-PRESIDENT_TRUMP_DEPARTS_WHITE_HOUSE_FOR_NEBRASKA_MIDTERM_CAMPAIGN_RALLY.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/why-pakistan-is-in-crosshairs/",
-          "title": "Why Pakistan is in crosshairs",
-          "published": "2026-12-23T06:27:27.000Z",
-          "url": "https://www.muslimnetwork.tv/why-pakistan-is-in-crosshairs/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-12.34.21-PM-300x300.jpeg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/",
-          "title": "Founding chair of Virginia free clinic Dr. Mohammad Yahya Alvi passes away",
-          "published": "2026-12-22T14:04:46.000Z",
-          "url": "https://www.muslimnetwork.tv/founding-chair-of-virginia-free-clinic-dr-mohammad-yahya-alvi-passes-away/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/",
-          "title": "Malaysians trust AI more than humans: Ipsos poll",
-          "published": "2026-12-22T09:26:07.000Z",
-          "url": "https://www.muslimnetwork.tv/malaysians-trust-ai-more-than-humans-ipsos-poll/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/",
-          "title": "China’s new rules to end Uyghur language’s equal status",
-          "published": "2026-12-22T09:11:10.000Z",
-          "url": "https://www.muslimnetwork.tv/chinas-new-rules-to-end-uyghur-languages-equal-status/"
+          "url": "https://www.muslimnetwork.tv/trump-says-there-is-no-immediate-plan-for-iran/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-23T14:04:16.614Z",
+      "checkedAt": "2026-12-23T23:16:19.655Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -312,8 +311,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-23T14:04:10.104Z",
+      "checkedAt": "2026-12-23T23:16:13.179Z",
       "items": [
+        {
+          "id": "-389gv6qU5k",
+          "title": "Jesus’ Miracles Were by God’s Permission",
+          "published": "2026-12-23T14:34:44.000Z",
+          "url": "https://www.youtube.com/watch?v=-389gv6qU5k",
+          "image": "https://i.ytimg.com/vi/-389gv6qU5k/hqdefault.jpg"
+        },
         {
           "id": "WGyRNDhCP68",
           "title": "Mary's Story: Comfort in Times of Trials",
@@ -411,18 +417,11 @@
           "published": "2026-12-14T15:42:45.000Z",
           "url": "https://www.youtube.com/watch?v=2shj9kDSmsA",
           "image": "https://i.ytimg.com/vi/2shj9kDSmsA/hqdefault.jpg"
-        },
-        {
-          "id": "Qvr-CjwwscQ",
-          "title": "Life After Death: Science vs. Spiritual Existence Explored",
-          "published": "2026-12-11T14:41:34.000Z",
-          "url": "https://www.youtube.com/watch?v=Qvr-CjwwscQ",
-          "image": "https://i.ytimg.com/vi/Qvr-CjwwscQ/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-23T14:04:10.422Z",
+      "checkedAt": "2026-12-23T23:16:13.829Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -532,8 +531,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-23T14:04:10.516Z",
+      "checkedAt": "2026-12-23T23:16:13.928Z",
       "items": [
+        {
+          "id": "YOTj0sedJtI",
+          "title": "If you're too tired to make ghusl before Fajr",
+          "published": "2026-12-23T20:04:03.000Z",
+          "url": "https://www.youtube.com/watch?v=YOTj0sedJtI",
+          "image": "https://i.ytimg.com/vi/YOTj0sedJtI/hqdefault.jpg"
+        },
         {
           "id": "_lVqiNYgouM",
           "title": "Never belittle someone else's pain",
@@ -631,18 +637,11 @@
           "published": "2026-12-02T17:59:45.000Z",
           "url": "https://www.youtube.com/watch?v=kk9BixlncxM",
           "image": "https://i.ytimg.com/vi/kk9BixlncxM/hqdefault.jpg"
-        },
-        {
-          "id": "N4gkcBBPAxc",
-          "title": "Help us build a home for women's knowledge | Giving Tuesday with Shaykha Dr. Haifaa Younis",
-          "published": "2026-11-30T19:38:44.000Z",
-          "url": "https://www.youtube.com/watch?v=N4gkcBBPAxc",
-          "image": "https://i.ytimg.com/vi/N4gkcBBPAxc/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-23T14:04:10.645Z",
+      "checkedAt": "2026-12-23T23:16:14.145Z",
       "items": [
         {
           "id": "AfGT3JIbBMo",
@@ -752,11 +751,81 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-23T14:04:16.210Z",
+      "checkedAt": "2026-12-23T23:16:19.103Z",
       "items": [
         {
+          "id": "https://www.cbc.ca/player/play/9.7473813",
+          "title": "Behind Calgary’s boozy Shipnog Christmas tradition",
+          "published": "2026-12-23T22:35:09.000Z",
+          "url": "https://www.cbc.ca/player/play/9.7473813",
+          "image": "https://i.cbc.ca/ais/71208839-22db-4553-8f1a-a2e7af84840b,1798065068624/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1057%2C1320%2C742%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176",
+          "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
+          "published": "2026-12-23T22:20:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176",
+          "image": "https://i.cbc.ca/ais/0b84821e-2bc2-4c77-9489-d5172ff20d09,1797972458528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4031%2C2267%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/honey-bill-arnold-viersen-9.7473589",
+          "title": "Plan bee: Alberta MP proposes private member's bill aimed at protecting Canadian honey industry",
+          "published": "2026-12-23T21:32:35.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/honey-bill-arnold-viersen-9.7473589",
+          "image": "https://i.cbc.ca/ais/1.5222581,1564008111000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/nurse-fraud-sentence-9.7473489",
+          "title": "N.L. woman receives 22-month jail term for impersonating a nurse, deceiving employers",
+          "published": "2026-12-23T20:41:15.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nurse-fraud-sentence-9.7473489",
+          "image": "https://i.cbc.ca/ais/b5701661-87ca-46cf-bc1e-040e06cefeaa,1798052610087/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/torbay-boil-order-9.7473553",
+          "title": "Torbay, N.L., boil water order continuing through the holidays after snowstorm",
+          "published": "2026-12-23T20:17:31.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/torbay-boil-order-9.7473553",
+          "image": "https://i.cbc.ca/ais/1.6777198,1720275776000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C136%2C1000%2C562%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/windsor/nell-martin-rose-windsor-paul-martin-mother-state-funeral-9.7473425",
+          "title": "Red rose named in Windsor, Ont., after Paul Martin's mother to be included in his state funeral",
+          "published": "2026-12-23T19:53:06.000Z",
+          "url": "https://www.cbc.ca/news/canada/windsor/nell-martin-rose-windsor-paul-martin-mother-state-funeral-9.7473425",
+          "image": "https://i.cbc.ca/ais/0b9679f4-c474-4d00-8fb9-b32354152352,1798062707869/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C1405%2C790%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/health/christmas-holidays-flu-covid-19-hospitalizations-9.7471871",
+          "title": "Flu, COVID-19 may be unwelcome guests at holiday gatherings. Will hospitals feel a Christmas crunch?",
+          "published": "2026-12-23T19:10:38.000Z",
+          "url": "https://www.cbc.ca/news/health/christmas-holidays-flu-covid-19-hospitalizations-9.7471871",
+          "image": "https://i.cbc.ca/ais/97fcdc33-529b-47f1-b8da-7db4cd5f6971,1798043195113/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C138%2C2661%2C1496%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/town-of-newmarket-jamie-boyle-chief-positivity-officer-dead-9.7473394",
+          "title": "Town's chief positivity officer, who spread optimism through Newmarket, Ont., dies at 53",
+          "published": "2026-12-23T18:25:01.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/town-of-newmarket-jamie-boyle-chief-positivity-officer-dead-9.7473394",
+          "image": "https://i.cbc.ca/ais/5a880ffa-8f83-4a58-a119-262b585e29e3,1798061803587/full/max/0/default.jpg?im=Crop%2Crect%3D%283097%2C1885%2C3796%2C2135%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/tick-season-extended-9.7472386",
+          "title": "Dog owners beware: experts say warm weather is extending tick season",
+          "published": "2026-12-23T17:20:52.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/tick-season-extended-9.7472386",
+          "image": "https://i.cbc.ca/ais/b0aa694a-56a0-4e8b-a490-53247efc7e2f,1797975929795/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883",
+          "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
+          "published": "2026-12-23T14:10:23.000Z",
+          "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883",
+          "image": "https://i.cbc.ca/ais/738a31b9-a709-40fe-9970-d60ba15b7318,1798052803528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/north/aklavik-nwt-power-restored-six-days-blackout-9.7472820",
-          "title": "Power restored in Aklavik, N.W.T., after 6 days of emergency",
+          "title": "N.W.T. offering financial aid, reimbursing hamlet after Aklavik power emergency",
           "published": "2026-12-23T12:34:51.000Z",
           "url": "https://www.cbc.ca/news/canada/north/aklavik-nwt-power-restored-six-days-blackout-9.7472820",
           "image": "https://i.cbc.ca/ais/1.5486096,1710262708000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B"
@@ -769,6 +838,13 @@
           "image": "https://i.cbc.ca/ais/1.5400758,1576685772000/full/max/0/default.jpg?im=Crop%2Crect%3D%28179%2C194%2C2337%2C1314%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/news/canada/edmonton/premier-danielle-smith-2026-year-end-9.7461684",
+          "title": "Q&A with Premier Danielle Smith: Reflections on the referendum, party harmony and municipal issues",
+          "published": "2026-12-23T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/premier-danielle-smith-2026-year-end-9.7461684",
+          "image": "https://i.cbc.ca/ais/ec0847b1-9df0-410f-a8f6-0ec57ee3ab74,1797357685309/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/manitoba/court-artificial-intelligence-fabrication-defence-9.7472357",
           "title": "New database found a growing number of AI 'fabrication defence' cases. Is it a problem for Canada's courts?",
           "published": "2026-12-23T10:00:00.000Z",
@@ -776,100 +852,93 @@
           "image": "https://i.cbc.ca/ais/ff3d02b9-9b67-4a6c-ba86-9d096ce2ae90,1797974756001/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C167%2C4240%2C2385%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/business/identity-fraud-fido-rogers-transunion-equifax-9.7472473",
-          "title": "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
-          "published": "2026-12-23T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/business/identity-fraud-fido-rogers-transunion-equifax-9.7472473",
-          "image": "https://i.cbc.ca/ais/9b351cae-85ce-4e3d-b6ae-c47b434ad792,1797977892271/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/indigenous/harper-memoir-indigenous-affars-9.7470266",
           "title": "Historians question Stephen Harper book's treatment of Idle No More",
           "published": "2026-12-23T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/indigenous/harper-memoir-indigenous-affars-9.7470266",
           "image": "https://i.cbc.ca/ais/9df1b985-347b-4182-af72-3f802be3d7e4,1797881560434/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C105%2C3500%2C1968%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/movie-theatre-profits-cineplex-2026-9.7472476",
-          "title": "Movie mania was so back in 2026. That's good news for theatres",
-          "published": "2026-12-23T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/business/movie-theatre-profits-cineplex-2026-9.7472476",
-          "image": "https://i.cbc.ca/ais/93b08750-a8f9-4f6b-9890-588f9be4cd52,1797978642897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C160%2C5011%2C2818%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176",
-          "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
-          "published": "2026-12-23T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176",
-          "image": "https://i.cbc.ca/ais/0b84821e-2bc2-4c77-9489-d5172ff20d09,1797972458528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4031%2C2267%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/british-columbia-orcas-tanker-noise-pollution-9.7472126",
-          "title": "Whale protections mean little as B.C. oil tanker traffic set to surge: oceans expert",
-          "published": "2026-12-23T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/british-columbia-orcas-tanker-noise-pollution-9.7472126",
-          "image": "https://i.cbc.ca/ais/ad0ece6b-77a2-4cdd-8f03-dc6cafae19bb,1797968346187/full/max/0/default.jpg?im=Crop%2Crect%3D%28978%2C1127%2C3184%2C1791%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/canada-sweden-edmonton-junior-hockey-world-juniors-exhibition-9.7472736",
-          "title": "Canada wins 3-2 against Sweden in world juniors pre-tournament game in Edmonton",
-          "published": "2026-12-23T02:04:52.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/canada-sweden-edmonton-junior-hockey-world-juniors-exhibition-9.7472736",
-          "image": "https://i.cbc.ca/ais/c91d56e2-213c-4409-ab59-31a97d4c3067,1797990945370/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C2960%2C1665%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/edmonton-oilers-connor-mcdavid-lauren-child-9.7472724",
-          "title": "Oilers captain Connor McDavid and wife Lauren Kyle McDavid expecting their 1st child",
-          "published": "2026-12-23T01:48:28.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-oilers-connor-mcdavid-lauren-child-9.7472724",
-          "image": "https://i.cbc.ca/ais/3448fc9e-4e79-41aa-a3dc-e6e91e5fc0b6,1797989006016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C2813%2C1582%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/quebec-menorahs-buildings-9.7472675",
-          "title": "Quebec says municipal buildings cannot display menorahs",
-          "published": "2026-12-23T00:51:51.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-menorahs-buildings-9.7472675",
-          "image": "https://i.cbc.ca/ais/7c5a2eea-598a-4e95-b585-479f96101a2b,1797986577527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/windsor/102-year-old-home-depot-employee-retires-9.7472125",
-          "title": "After 25 years working at Home Depot, this 102-year-old has decided — finally — to retire",
-          "published": "2026-12-23T00:17:46.000Z",
-          "url": "https://www.cbc.ca/news/canada/windsor/102-year-old-home-depot-employee-retires-9.7472125",
-          "image": "https://i.cbc.ca/ais/d76df4da-5380-470a-9018-6fcdf9bfa72c,1797972784917/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C145%2C2768%2C1557%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/danielle-smith-angus-reid-poll-9.7472475",
-          "title": "Alberta premier's approval rating sees small uptick from all-time low: poll",
-          "published": "2026-12-22T23:45:27.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/danielle-smith-angus-reid-poll-9.7472475",
-          "image": "https://i.cbc.ca/ais/f1bce73b-e06f-4999-8c1c-d7af601ad10d,1797980463541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C367%2C5441%2C3060%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/player/play/9.7472577",
-          "title": "Could Quebec's 'Je me souviens' licence plate slogan change? The premier says it should",
-          "published": "2026-12-22T23:27:13.000Z",
-          "url": "https://www.cbc.ca/player/play/9.7472577",
-          "image": "https://i.cbc.ca/ais/5e671ba7-2eda-4f98-86f5-b538b60ea288,1797981863410/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339",
-          "title": "Alberta government system outages leave law firms, clients scrambling",
-          "published": "2026-12-22T22:49:05.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339",
-          "image": "https://i.cbc.ca/ais/19f8b2a6-5ee9-42cb-8e45-ef875be98adc,1797977487799/full/max/0/default.jpg?im=Crop%2Crect%3D%28528%2C282%2C4653%2C2617%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-23T14:04:16.842Z",
+      "checkedAt": "2026-12-23T23:16:19.730Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
+          "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+          "published": "2026-12-23T23:00:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+          "published": "2026-12-23T23:00:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "published": "2026-12-23T22:54:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "published": "2026-12-23T22:16:20.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-          "published": "2026-12-23T13:37:26.000Z",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "published": "2026-12-23T18:43:15.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "published": "2026-12-23T16:56:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "published": "2026-12-23T16:54:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "published": "2026-12-23T16:02:19.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "published": "2026-12-23T15:26:37.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "published": "2026-12-23T14:08:12.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "published": "2026-12-23T12:36:17.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
@@ -877,13 +946,6 @@
           "published": "2026-12-23T11:09:01.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "published": "2026-12-23T10:59:03.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
@@ -905,69 +967,6 @@
           "published": "2026-12-23T08:04:26.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
-          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-          "published": "2026-12-23T08:03:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-          "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-          "published": "2026-12-23T03:03:02.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "published": "2026-12-23T01:18:57.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "published": "2026-12-23T00:36:26.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
-          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-          "published": "2026-12-23T00:24:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko",
-          "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-          "published": "2026-12-23T00:23:56.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
-          "title": "Inside Trump's $25m deal to buy American Red Cross building",
-          "published": "2026-12-22T23:17:10.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-          "published": "2026-12-22T22:17:03.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
-          "title": "SpaceX makes historic double catch of Starship rocket",
-          "published": "2026-12-22T20:13:34.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
         }
       ]
     }
