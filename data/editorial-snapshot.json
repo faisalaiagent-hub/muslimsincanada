@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-23T11:34:16.761Z",
+      "checkedAt": "2026-12-23T14:04:10.210Z",
       "items": [
         {
           "id": "MWJRllprWRg",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-23T11:34:16.909Z",
+      "checkedAt": "2026-12-23T14:04:10.338Z",
       "items": [
         {
           "id": "KO07Smly3kU",
@@ -166,7 +166,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-23T11:34:22.994Z",
+      "checkedAt": "2026-12-23T14:04:15.934Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/afghanistan-claims-12-killed-in-pakistani-strike/",
@@ -238,7 +238,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-23T11:34:23.724Z",
+      "checkedAt": "2026-12-23T14:04:16.614Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/12/tributes-abound-for-martyred-volunteer-after-terror-attack-on-milwaukee-mosque/",
@@ -312,7 +312,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-23T11:34:16.681Z",
+      "checkedAt": "2026-12-23T14:04:10.104Z",
       "items": [
         {
           "id": "WGyRNDhCP68",
@@ -422,7 +422,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-23T11:34:16.984Z",
+      "checkedAt": "2026-12-23T14:04:10.422Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -532,7 +532,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-23T11:34:17.152Z",
+      "checkedAt": "2026-12-23T14:04:10.516Z",
       "items": [
         {
           "id": "_lVqiNYgouM",
@@ -642,7 +642,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-23T11:34:17.225Z",
+      "checkedAt": "2026-12-23T14:04:10.645Z",
       "items": [
         {
           "id": "AfGT3JIbBMo",
@@ -752,8 +752,64 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-23T11:34:23.226Z",
+      "checkedAt": "2026-12-23T14:04:16.210Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/north/aklavik-nwt-power-restored-six-days-blackout-9.7472820",
+          "title": "Power restored in Aklavik, N.W.T., after 6 days of emergency",
+          "published": "2026-12-23T12:34:51.000Z",
+          "url": "https://www.cbc.ca/news/canada/north/aklavik-nwt-power-restored-six-days-blackout-9.7472820",
+          "image": "https://i.cbc.ca/ais/1.5486096,1710262708000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-tibbs-eve-9.7471693",
+          "title": "What is Tibb’s Eve, N.L.’s unique Christmas holiday?",
+          "published": "2026-12-23T12:08:04.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-tibbs-eve-9.7471693",
+          "image": "https://i.cbc.ca/ais/1.5400758,1576685772000/full/max/0/default.jpg?im=Crop%2Crect%3D%28179%2C194%2C2337%2C1314%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/court-artificial-intelligence-fabrication-defence-9.7472357",
+          "title": "New database found a growing number of AI 'fabrication defence' cases. Is it a problem for Canada's courts?",
+          "published": "2026-12-23T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/court-artificial-intelligence-fabrication-defence-9.7472357",
+          "image": "https://i.cbc.ca/ais/ff3d02b9-9b67-4a6c-ba86-9d096ce2ae90,1797974756001/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C167%2C4240%2C2385%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/identity-fraud-fido-rogers-transunion-equifax-9.7472473",
+          "title": "Fido admits 'fraudulent' account was opened in Ottawa woman's name",
+          "published": "2026-12-23T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/business/identity-fraud-fido-rogers-transunion-equifax-9.7472473",
+          "image": "https://i.cbc.ca/ais/9b351cae-85ce-4e3d-b6ae-c47b434ad792,1797977892271/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/indigenous/harper-memoir-indigenous-affars-9.7470266",
+          "title": "Historians question Stephen Harper book's treatment of Idle No More",
+          "published": "2026-12-23T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/indigenous/harper-memoir-indigenous-affars-9.7470266",
+          "image": "https://i.cbc.ca/ais/9df1b985-347b-4182-af72-3f802be3d7e4,1797881560434/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C105%2C3500%2C1968%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/movie-theatre-profits-cineplex-2026-9.7472476",
+          "title": "Movie mania was so back in 2026. That's good news for theatres",
+          "published": "2026-12-23T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/business/movie-theatre-profits-cineplex-2026-9.7472476",
+          "image": "https://i.cbc.ca/ais/93b08750-a8f9-4f6b-9890-588f9be4cd52,1797978642897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C160%2C5011%2C2818%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176",
+          "title": "8 deaths in 1 day on northern Ontario highways prompt calls for urgent action",
+          "published": "2026-12-23T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/thunder-bay/northern-ontario-highway-fatalities-follow-9.7472176",
+          "image": "https://i.cbc.ca/ais/0b84821e-2bc2-4c77-9489-d5172ff20d09,1797972458528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4031%2C2267%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/british-columbia-orcas-tanker-noise-pollution-9.7472126",
+          "title": "Whale protections mean little as B.C. oil tanker traffic set to surge: oceans expert",
+          "published": "2026-12-23T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/british-columbia-orcas-tanker-noise-pollution-9.7472126",
+          "image": "https://i.cbc.ca/ais/ad0ece6b-77a2-4cdd-8f03-dc6cafae19bb,1797968346187/full/max/0/default.jpg?im=Crop%2Crect%3D%28978%2C1127%2C3184%2C1791%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/canada-sweden-edmonton-junior-hockey-world-juniors-exhibition-9.7472736",
           "title": "Canada wins 3-2 against Sweden in world juniors pre-tournament game in Edmonton",
@@ -802,68 +858,19 @@
           "published": "2026-12-22T22:49:05.000Z",
           "url": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339",
           "image": "https://i.cbc.ca/ais/19f8b2a6-5ee9-42cb-8e45-ef875be98adc,1797977487799/full/max/0/default.jpg?im=Crop%2Crect%3D%28528%2C282%2C4653%2C2617%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406",
-          "title": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
-          "published": "2026-12-22T22:21:21.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406",
-          "image": "https://i.cbc.ca/ais/5828fa4d-8192-4b67-afef-3c6503cbbb74,1797976632299/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/hockey/the-buzzer-newsletter-canada-world-junior-hockey-preview-9.7472356",
-          "title": "What to know ahead of the 2027 world juniors",
-          "published": "2026-12-22T21:34:39.000Z",
-          "url": "https://www.cbc.ca/sports/hockey/the-buzzer-newsletter-canada-world-junior-hockey-preview-9.7472356",
-          "image": "https://i.cbc.ca/ais/971a4657-b987-47ed-ac23-dfc471549119,1797977996393/full/max/0/default.jpg?im=Crop%2Crect%3D%2878%2C449%2C4805%2C2702%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348",
-          "title": "Driver sentenced for collision involving Doug Ford",
-          "published": "2026-12-22T21:26:44.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348",
-          "image": "https://i.cbc.ca/ais/530bc4de-9c69-4cb2-b33b-bf2ab68804eb,1777315508788/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C0%2C3557%2C2000%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171",
-          "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
-          "published": "2026-12-22T20:40:53.000Z",
-          "url": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171",
-          "image": "https://i.cbc.ca/ais/9ca92b3c-e109-4736-9056-6a6db89d5346,1797035113599/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2625%2C1476%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926",
-          "title": "Parole denied for man who killed 5-year-old girl in London, Ont., in 2001",
-          "published": "2026-12-22T20:16:26.000Z",
-          "url": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926",
-          "image": "https://i.cbc.ca/ais/c07561c3-f216-41be-9783-f63a79084481,1797967730056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/saskatchewan/real-life-grinch-sask-town-post-office-broken-into-days-before-christmas-9.7471792",
-          "title": "Real life Grinch? Sask. town's post office broken into days before Christmas",
-          "published": "2026-12-22T19:18:17.000Z",
-          "url": "https://www.cbc.ca/news/canada/saskatchewan/real-life-grinch-sask-town-post-office-broken-into-days-before-christmas-9.7471792",
-          "image": "https://i.cbc.ca/ais/6bbdf937-cd9e-4df3-8529-2098f8687580,1797966377960/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2000%2C1125%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022",
-          "title": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
-          "published": "2026-12-22T19:07:10.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022",
-          "image": "https://i.cbc.ca/ais/c003d68a-e26e-4813-ad3a-a19039e9742a,1797965510894/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/tesla-ev-rebate-elon-musk-9.7471949",
-          "title": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
-          "published": "2026-12-22T19:01:36.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/tesla-ev-rebate-elon-musk-9.7471949",
-          "image": "https://i.cbc.ca/ais/a601627f-42f7-4d39-b475-d67bb55829fa,1797965498119/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C10%2C4246%2C2388%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-23T11:34:23.879Z",
+      "checkedAt": "2026-12-23T14:04:16.842Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "published": "2026-12-23T13:37:26.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
           "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -891,13 +898,6 @@
           "published": "2026-12-23T10:18:51.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-          "published": "2026-12-23T10:15:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
