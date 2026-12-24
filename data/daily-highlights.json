@@ -1755,6 +1755,33 @@
           "published": "2026-12-16T12:54:31.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T06:25:19.699Z",
+      "items": [
+        {
+          "id": "7e5ca25def4e",
+          "kind": "talk",
+          "title": "Are You Ready For Dajjal’s Test? | Signs of the Hour Ep. 31 | Dr. Omar Suleiman",
+          "summary": "Make time for a recent conversation from Dr. Omar Suleiman. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=KO07Smly3kU",
+          "sourceId": "omar",
+          "source": "Dr. Omar Suleiman",
+          "image": "https://i.ytimg.com/vi/KO07Smly3kU/hqdefault.jpg",
+          "published": "2026-12-22T16:00:06.000Z"
+        },
+        {
+          "id": "5a7ad270d01b",
+          "kind": "guide",
+          "title": "Give your skills and small business a community home",
+          "summary": "A practical guide to creating a community marketplace offering and what happens after you submit it.",
+          "url": "/guides/share-your-business-on-mic",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/shared-table.jpg"
+        }
+      ]
     }
   ]
 }
