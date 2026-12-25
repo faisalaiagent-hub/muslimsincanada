@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-24T18:58:11.114Z",
+      "checkedAt": "2026-12-25T11:36:41.822Z",
       "items": [
+        {
+          "id": "0U6Ttpj-pOc",
+          "title": "725- Sura al-Shuʿaraʾ - 61 - 69 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
+          "published": "2026-12-24T22:02:24.000Z",
+          "url": "https://www.youtube.com/watch?v=0U6Ttpj-pOc",
+          "image": "https://i.ytimg.com/vi/0U6Ttpj-pOc/hqdefault.jpg"
+        },
         {
           "id": "081b-QyeyhQ",
           "title": "53 - Book of Prayer - [Hadith 564-580] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,18 +108,11 @@
           "published": "2026-11-27T01:56:49.000Z",
           "url": "https://www.youtube.com/watch?v=Z9AngMsJWcY",
           "image": "https://i.ytimg.com/vi/Z9AngMsJWcY/hqdefault.jpg"
-        },
-        {
-          "id": "zOEkCGHcVzo",
-          "title": "45 - Book of Purification - [Hadith 482-489] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-11-26T02:45:53.000Z",
-          "url": "https://www.youtube.com/watch?v=zOEkCGHcVzo",
-          "image": "https://i.ytimg.com/vi/zOEkCGHcVzo/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-24T18:58:11.288Z",
+      "checkedAt": "2026-12-25T11:36:41.958Z",
       "items": [
         {
           "id": "KO07Smly3kU",
@@ -159,8 +159,36 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-25T06:30:33.765Z",
+      "checkedAt": "2026-12-25T11:36:44.111Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
+          "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
+          "published": "2026-12-25T07:21:03.000Z",
+          "url": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260610-41630009-41629998-OIL_TANKER_UNIVERSAL_WINNER_ARRIVES_IN_ULSAN_AFTER_LEAVING_STRAIT_OF_HORMUZ.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
+          "title": "Gaza’s Christians celebrate Christmas amid pain of war and hope for peace",
+          "published": "2026-12-25T07:15:24.000Z",
+          "url": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_ccb60622b6d8f9b4a422f9db823283ac.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-claims-greenland-deal-gives-us-total-control/",
+          "title": "Trump claims Greenland deal gives US ‘total control’",
+          "published": "2026-12-25T07:10:15.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-claims-greenland-deal-gives-us-total-control/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260922-42540474-42540458-US_PRESIDENT_DONALD_TRUMP.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz/",
+          "title": "Iranian army says it shot down US drone near Strait of Hormuz",
+          "published": "2026-12-25T07:06:58.000Z",
+          "url": "https://www.muslimnetwork.tv/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260621-41739872-41739867-COMMERCIAL_SHIPS_AND_OIL_TANKERS_IN_GULF_OF_OMAN_AHEAD_OF_HORMUZ_REOPENING.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/israeli-forces-detain-16-palestinians-including-14-year-old-girl-and-elderly-woman-in-west-bank/",
           "title": "Israeli forces detain 16 Palestinians, including 14-year-old girl and elderly woman, in West Bank",
@@ -179,58 +207,30 @@
           "id": "https://www.muslimnetwork.tv/hegseth-rejects-allegations-linking-wife-to-israeli-billionaire-amid-iran-war-dispute/",
           "title": "Hegseth rejects allegations linking wife to Israeli billionaire amid Iran war dispute",
           "published": "2026-12-24T14:16:28.000Z",
-          "url": "https://www.muslimnetwork.tv/hegseth-rejects-allegations-linking-wife-to-israeli-billionaire-amid-iran-war-dispute/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/04/AA-20260406-41034571-41034567-UNITED_STATES_SECRETARY_OF_WAR_PETE_HEGSETH.jpg"
+          "url": "https://www.muslimnetwork.tv/hegseth-rejects-allegations-linking-wife-to-israeli-billionaire-amid-iran-war-dispute/"
         },
         {
           "id": "https://www.muslimnetwork.tv/israeli-defense-chief-seeks-netanyahu-prosecution-over-alleged-eleventh-hour-iran-attack-order/",
           "title": "Israeli defense chief seeks Netanyahu prosecution over alleged eleventh-hour Iran attack order",
           "published": "2026-12-24T14:15:16.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-defense-chief-seeks-netanyahu-prosecution-over-alleged-eleventh-hour-iran-attack-order/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/11/AFP-TV_20241121_WAR_ZZZ_CourtNetanyahu_36MZ7NC_en.jpg"
+          "url": "https://www.muslimnetwork.tv/israeli-defense-chief-seeks-netanyahu-prosecution-over-alleged-eleventh-hour-iran-attack-order/"
         },
         {
           "id": "https://www.muslimnetwork.tv/us-senators-urge-israeli-premier-to-end-gaza-medical-evacuation-blockade/",
           "title": "US senators urge Israeli premier to end Gaza medical evacuation blockade",
           "published": "2026-12-24T14:13:04.000Z",
-          "url": "https://www.muslimnetwork.tv/us-senators-urge-israeli-premier-to-end-gaza-medical-evacuation-blockade/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261027-42882020-42882011-YASHAR_PARTY_LEADER_GADI_EISENKOT_CASTS_VOTE_IN_ISRAELI_ELECTIONS.jpg"
+          "url": "https://www.muslimnetwork.tv/us-senators-urge-israeli-premier-to-end-gaza-medical-evacuation-blockade/"
         },
         {
           "id": "https://www.muslimnetwork.tv/new-zealand-council-rejects-free-muslim-burial-plots/",
           "title": "New Zealand council rejects free Muslim burial plots",
           "published": "2026-12-24T09:09:11.000Z",
-          "url": "https://www.muslimnetwork.tv/new-zealand-council-rejects-free-muslim-burial-plots/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2023/09/AA-20230913-32142733-32142730-AFTERMATH_OF_THE_POWERFUL_EARTHQUAKE_IN_MOROCCO-scaled.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/china-orders-atheist-education-for-muslim-uyghur-families/",
-          "title": "China orders atheist education for Muslim Uyghur families",
-          "published": "2026-12-24T09:07:41.000Z",
-          "url": "https://www.muslimnetwork.tv/china-orders-atheist-education-for-muslim-uyghur-families/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/mamdanis-our-home-plan-turns-nyc-renters-into-co-op-owners/",
-          "title": "Mamdani’s ‘Our Home’ plan turns NYC renters into co-op owners",
-          "published": "2026-12-24T09:05:43.000Z",
-          "url": "https://www.muslimnetwork.tv/mamdanis-our-home-plan-turns-nyc-renters-into-co-op-owners/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/us-gives-thousands-of-somali-refugees-until-february-to-leave/",
-          "title": "US gives thousands of Somali refugees until February to leave",
-          "published": "2026-12-24T09:04:53.000Z",
-          "url": "https://www.muslimnetwork.tv/us-gives-thousands-of-somali-refugees-until-february-to-leave/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/cair-seeks-hate-crime-probe-after-illinois-mosque-assault/",
-          "title": "CAIR seeks hate-crime probe after Illinois mosque assault",
-          "published": "2026-12-24T09:03:43.000Z",
-          "url": "https://www.muslimnetwork.tv/cair-seeks-hate-crime-probe-after-illinois-mosque-assault/"
+          "url": "https://www.muslimnetwork.tv/new-zealand-council-rejects-free-muslim-burial-plots/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-25T06:30:34.965Z",
+      "checkedAt": "2026-12-25T11:36:44.862Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
@@ -304,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-24T18:58:10.950Z",
+      "checkedAt": "2026-12-25T11:36:41.534Z",
       "items": [
+        {
+          "id": "JaSeVQafgSg",
+          "title": "What Do We Learn From The Birth of Jesus",
+          "published": "2026-12-25T02:14:16.000Z",
+          "url": "https://www.youtube.com/watch?v=JaSeVQafgSg",
+          "image": "https://i.ytimg.com/vi/JaSeVQafgSg/hqdefault.jpg"
+        },
         {
           "id": "a5GUA9h1qHY",
           "title": "What Do We Learn From The Birth of Jesus",
@@ -403,18 +410,11 @@
           "published": "2026-12-15T15:04:48.000Z",
           "url": "https://www.youtube.com/watch?v=KMFK_QypvIo",
           "image": "https://i.ytimg.com/vi/KMFK_QypvIo/hqdefault.jpg"
-        },
-        {
-          "id": "hsznjn4hklE",
-          "title": "Hadith Qudsi Explained: How God’s Words Feel Personal",
-          "published": "2026-12-14T19:31:42.000Z",
-          "url": "https://www.youtube.com/watch?v=hsznjn4hklE",
-          "image": "https://i.ytimg.com/vi/hsznjn4hklE/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-24T18:58:11.400Z",
+      "checkedAt": "2026-12-25T11:36:42.259Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-24T18:58:11.662Z",
+      "checkedAt": "2026-12-25T11:36:42.361Z",
       "items": [
         {
           "id": "q7AMHnf8H5c",
@@ -634,8 +634,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-24T18:58:11.752Z",
+      "checkedAt": "2026-12-25T11:36:42.372Z",
       "items": [
+        {
+          "id": "ozJwgt1rMwY",
+          "title": "Can converts attend family events on Christmas?",
+          "published": "2026-12-25T06:27:46.000Z",
+          "url": "https://www.youtube.com/watch?v=ozJwgt1rMwY",
+          "image": "https://i.ytimg.com/vi/ozJwgt1rMwY/hqdefault.jpg"
+        },
         {
           "id": "XF2Mf2JfyiY",
           "title": "Is it allowed to wish someone \"Merry Christmas\"?",
@@ -733,18 +740,11 @@
           "published": "2026-12-05T09:36:14.000Z",
           "url": "https://www.youtube.com/watch?v=7eG9BQHYSXY",
           "image": "https://i.ytimg.com/vi/7eG9BQHYSXY/hqdefault.jpg"
-        },
-        {
-          "id": "5w_tDX3if-U",
-          "title": "The Qur’ān says this over 45 times. Aren’t you going to follow it?",
-          "published": "2026-12-03T07:46:08.000Z",
-          "url": "https://www.youtube.com/watch?v=5w_tDX3if-U",
-          "image": "https://i.ytimg.com/vi/5w_tDX3if-U/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-25T06:30:33.852Z",
+      "checkedAt": "2026-12-25T11:36:44.188Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/entertainment/david-willmot-dead-9.7474728",
@@ -854,12 +854,12 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-25T06:30:35.098Z",
+      "checkedAt": "2026-12-25T11:36:44.906Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
           "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-          "published": "2026-12-25T05:56:40.000Z",
+          "published": "2026-12-25T09:57:25.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
         },
