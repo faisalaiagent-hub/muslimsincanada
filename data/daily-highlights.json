@@ -1782,6 +1782,34 @@
           "image": "/media/shared-table.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T06:30:35.210Z",
+      "items": [
+        {
+          "id": "dd63103cf745",
+          "kind": "talk",
+          "title": "53 - Book of Prayer - [Hadith 564-580] - Mishkat al-Masabih - Shaykh Ilyas Patel",
+          "summary": "Make time for a recent conversation from Faraz Rabbani & SeekersGuidance. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=081b-QyeyhQ",
+          "sourceId": "seekers",
+          "source": "Faraz Rabbani & SeekersGuidance",
+          "image": "https://i.ytimg.com/vi/081b-QyeyhQ/hqdefault.jpg",
+          "published": "2026-12-24T03:23:51.000Z"
+        },
+        {
+          "id": "96fbb0826d12",
+          "kind": "news",
+          "title": "Israeli forces detain 16 Palestinians, including 14-year-old girl and elderly woman, in West Bank",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-16-palestinians-including-14-year-old-girl-and-elderly-woman-in-west-bank/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/03/AA-20240304-33881566-33881497-ISRAELI_FORCES_CONDUCT_A_RAID_ON_ALAMARI_REFUGEE_CAMP_IN_WEST_BANK.jpg",
+          "published": "2026-12-24T14:19:14.000Z"
+        }
+      ]
     }
   ]
 }
