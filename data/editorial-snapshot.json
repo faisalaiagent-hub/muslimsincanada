@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-25T11:36:41.822Z",
+      "checkedAt": "2026-12-25T18:51:15.799Z",
       "items": [
         {
           "id": "0U6Ttpj-pOc",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-25T11:36:41.958Z",
+      "checkedAt": "2026-12-25T18:51:15.914Z",
       "items": [
         {
           "id": "KO07Smly3kU",
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-25T11:36:44.111Z",
+      "checkedAt": "2026-12-25T18:51:20.900Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
@@ -170,7 +170,7 @@
         },
         {
           "id": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
-          "title": "Gaza’s Christians celebrate Christmas amid pain of war and hope for peace",
+          "title": "Gaza’s Christians celebrate Christmas amid pain, hope for peace",
           "published": "2026-12-25T07:15:24.000Z",
           "url": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
           "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_ccb60622b6d8f9b4a422f9db823283ac.jpg"
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-25T11:36:44.862Z",
+      "checkedAt": "2026-12-25T18:51:22.423Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
@@ -304,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-25T11:36:41.534Z",
+      "checkedAt": "2026-12-25T18:51:15.715Z",
       "items": [
+        {
+          "id": "xviVkS25pqE",
+          "title": "Three Lessons from Jesus",
+          "published": "2026-12-25T15:46:36.000Z",
+          "url": "https://www.youtube.com/watch?v=xviVkS25pqE",
+          "image": "https://i.ytimg.com/vi/xviVkS25pqE/hqdefault.jpg"
+        },
         {
           "id": "JaSeVQafgSg",
           "title": "What Do We Learn From The Birth of Jesus",
@@ -403,18 +410,11 @@
           "published": "2026-12-15T18:25:48.000Z",
           "url": "https://www.youtube.com/watch?v=zTnRmHPzBtY",
           "image": "https://i.ytimg.com/vi/zTnRmHPzBtY/hqdefault.jpg"
-        },
-        {
-          "id": "KMFK_QypvIo",
-          "title": "Can Muslims Celebrate Christmas: A Fresh Islamic Perspective",
-          "published": "2026-12-15T15:04:48.000Z",
-          "url": "https://www.youtube.com/watch?v=KMFK_QypvIo",
-          "image": "https://i.ytimg.com/vi/KMFK_QypvIo/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-25T11:36:42.259Z",
+      "checkedAt": "2026-12-25T18:51:16.003Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-25T11:36:42.361Z",
+      "checkedAt": "2026-12-25T18:51:16.101Z",
       "items": [
         {
           "id": "q7AMHnf8H5c",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-25T11:36:42.372Z",
+      "checkedAt": "2026-12-25T18:51:16.310Z",
       "items": [
         {
           "id": "ozJwgt1rMwY",
@@ -744,8 +744,36 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-25T11:36:44.188Z",
+      "checkedAt": "2026-12-25T18:51:21.153Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647",
+          "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
+          "published": "2026-12-25T14:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647",
+          "image": "https://i.cbc.ca/ais/86888bb9-2359-4016-b883-963ff0fae628,1797456643858/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998",
+          "title": "From free Boxing Day hugs to Four Hugs a Day, here's how there's power in a simple embrace",
+          "published": "2026-12-25T14:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998",
+          "image": "https://i.cbc.ca/ais/a6a0a537-6d69-4c45-a603-db4c0531f5b8,1798076823205/full/max/0/default.jpg?im=Crop%2Crect%3D%2811%2C0%2C728%2C409%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174",
+          "title": "About 15,000 satellites cross Canadian city skies nightly—and astronomers say it’s getting worse",
+          "published": "2026-12-25T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174",
+          "image": "https://i.cbc.ca/ais/1.5378788,1575056747000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C157%2C2999%2C1686%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-independent-cinemas-gen-z-return-pandemic-9.7468620",
+          "title": "B.C.'s independent cinemas say they felt the love from audiences in 2026",
+          "published": "2026-12-25T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-independent-cinemas-gen-z-return-pandemic-9.7468620",
+          "image": "https://i.cbc.ca/ais/e57ae6c7-d96e-4294-89c0-7d9ecd0cbced,1797657350051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C146%2C6312%2C3550%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/entertainment/david-willmot-dead-9.7474728",
           "title": "David Willmot, top horse breeder and former Woodbine Entertainment CEO, dies",
@@ -822,53 +850,53 @@
           "published": "2026-12-24T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
           "image": "https://i.cbc.ca/ais/c5dbb20c-839f-4017-bc9c-8bc34aeba07a,1798066540358/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C2373%2C1334%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/hamilton/manslaughter-shaken-baby-welland-new-triala-former-welland-ont-man-convicted-38-years-ago-of-violentl-9.7473584",
-          "title": "Labelled 'baby killer' for son's death 38 years ago, former Welland, Ont., man hopes new trial will clear him",
-          "published": "2026-12-24T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/hamilton/manslaughter-shaken-baby-welland-new-triala-former-welland-ont-man-convicted-38-years-ago-of-violentl-9.7473584",
-          "image": "https://i.cbc.ca/ais/0f92a76a-a1d2-4d36-8d2b-9861042407be,1798060079877/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/drew-nickerson-killed-by-dog-light-display-fundraiser-9.7465665",
-          "title": "Holiday light display in Welshtown, N.S., honours boy killed by dogs earlier this year",
-          "published": "2026-12-24T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/drew-nickerson-killed-by-dog-light-display-fundraiser-9.7465665",
-          "image": "https://i.cbc.ca/ais/0105943d-019b-431a-94ee-11631556ab3f,1797528537797/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C422%2C1009%2C567%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/radio/quirks/scientists-saving-atlantic-oysters-9.7458023",
-          "title": "How scientists are trying to save Atlantic Canada's oysters",
-          "published": "2026-12-24T09:00:00.000Z",
-          "url": "https://www.cbc.ca/radio/quirks/scientists-saving-atlantic-oysters-9.7458023",
-          "image": "https://i.cbc.ca/ais/94911ef5-9e6e-4304-a536-92458c8f3753,1773242628649/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C313%2C3712%2C2088%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094",
-          "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
-          "published": "2026-12-24T06:13:24.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094",
-          "image": "https://i.cbc.ca/ais/a7147e9e-731c-4f4e-a9ca-900e38a65d66,1798091856743/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-25T11:36:44.906Z",
+      "checkedAt": "2026-12-25T18:51:22.550Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-          "published": "2026-12-25T09:57:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "published": "2026-12-25T17:30:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "published": "2026-12-25T01:21:15.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "published": "2026-12-25T17:00:53.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "published": "2026-12-25T16:09:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "published": "2026-12-25T14:55:53.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "title": "China warns of global economic chaos over US chip law",
+          "published": "2026-12-25T14:01:20.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "published": "2026-12-25T13:03:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
@@ -878,11 +906,25 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+          "title": "The Nairobi roundabout home to 50 churches",
+          "published": "2026-12-25T00:09:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
           "title": "Australian mainland set for first white Christmas in 20 years",
           "published": "2026-12-24T23:45:25.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "published": "2026-12-24T23:14:26.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
@@ -918,48 +960,6 @@
           "published": "2026-12-24T19:30:36.000Z",
           "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "published": "2026-12-24T19:16:27.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
-          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-          "published": "2026-12-24T17:33:06.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-          "title": "Belgium's king uses Christmas message to call for end to political crisis",
-          "published": "2026-12-24T16:58:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "published": "2026-12-24T16:40:54.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "published": "2026-12-24T15:31:12.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "title": "US and China agree to extend trade truce by six months",
-          "published": "2026-12-24T14:25:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
         }
       ]
     }
