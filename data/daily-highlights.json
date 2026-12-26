@@ -1810,6 +1810,33 @@
           "published": "2026-12-24T14:19:14.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-26T06:16:24.980Z",
+      "items": [
+        {
+          "id": "5fe8c963d702",
+          "kind": "news",
+          "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260610-41630009-41629998-OIL_TANKER_UNIVERSAL_WINNER_ARRIVES_IN_ULSAN_AFTER_LEAVING_STRAIT_OF_HORMUZ.jpg",
+          "published": "2026-12-25T07:21:03.000Z"
+        },
+        {
+          "id": "77ef24f11cd7",
+          "kind": "guide",
+          "title": "A little more community in your everyday life",
+          "summary": "Explore MIC’s local discovery, marketplace, community voices, news and practical resources.",
+          "url": "/guides/discover-mic-community-features",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/community-friends.jpg"
+        }
+      ]
     }
   ]
 }

@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-25T18:51:15.914Z",
+      "checkedAt": "2026-12-26T06:16:21.622Z",
       "items": [
         {
           "id": "KO07Smly3kU",
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-25T18:51:20.900Z",
+      "checkedAt": "2026-12-26T06:16:23.916Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-25T18:51:22.423Z",
+      "checkedAt": "2026-12-26T06:16:24.630Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-25T18:51:16.003Z",
+      "checkedAt": "2026-12-26T06:16:21.857Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-25T18:51:16.101Z",
+      "checkedAt": "2026-12-26T06:16:21.959Z",
       "items": [
         {
           "id": "q7AMHnf8H5c",
@@ -744,8 +744,15 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-25T18:51:21.153Z",
+      "checkedAt": "2026-12-26T06:16:24.079Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879",
+          "title": "Toronto holiday food bank donations down from last year: Daily Bread CEO",
+          "published": "2026-12-25T18:57:26.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879",
+          "image": "https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647",
           "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
@@ -766,6 +773,13 @@
           "published": "2026-12-25T12:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174",
           "image": "https://i.cbc.ca/ais/1.5378788,1575056747000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C157%2C2999%2C1686%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/calgary/buffalo-restoration-efforts-9.7461412",
+          "title": "Buffalo herds increase across Alberta as Indigenous-led treaty gains traction",
+          "published": "2026-12-25T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/calgary/buffalo-restoration-efforts-9.7461412",
+          "image": "https://i.cbc.ca/ais/1.4771740,1798218882923/full/max/0/default.jpg?im=Crop%2Crect%3D%28142%2C163%2C1316%2C740%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/bc-independent-cinemas-gen-z-return-pandemic-9.7468620",
@@ -836,39 +850,67 @@
           "published": "2026-12-24T11:12:41.000Z",
           "url": "https://www.cbc.ca/news/canada/ottawa/bernie-farber-dead-at-75-9.7474075",
           "image": "https://i.cbc.ca/ais/1.4174463,1759891839000/full/max/0/default.jpg?im=Crop%2Crect%3D%28192%2C132%2C3072%2C1728%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/winnipeg-er-doctors-virtual-care-waiting-rooms-proceeding-9.7464610",
-          "title": "Winnipeg ER doctors worry virtual care in waiting rooms is coming despite objections",
-          "published": "2026-12-24T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-er-doctors-virtual-care-waiting-rooms-proceeding-9.7464610",
-          "image": "https://i.cbc.ca/ais/1.7426090,1736362335000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
-          "title": "Why some Canadian banks have run low on cash this week",
-          "published": "2026-12-24T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
-          "image": "https://i.cbc.ca/ais/c5dbb20c-839f-4017-bc9c-8bc34aeba07a,1798066540358/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C124%2C2373%2C1334%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-25T18:51:22.550Z",
+      "checkedAt": "2026-12-26T06:16:24.893Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "published": "2026-12-26T05:23:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+          "title": "Japan's defence minister admits communication failures in soldier's death",
+          "published": "2026-12-26T05:10:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+          "published": "2026-12-26T04:59:12.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "published": "2026-12-26T03:50:18.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "published": "2026-12-26T02:46:24.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-          "published": "2026-12-25T17:30:13.000Z",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "published": "2026-12-25T21:15:05.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
           "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "published": "2026-12-25T17:00:53.000Z",
+          "published": "2026-12-25T19:26:38.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "published": "2026-12-25T17:42:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
@@ -892,13 +934,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-          "published": "2026-12-25T13:03:48.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
           "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
           "published": "2026-12-25T00:22:28.000Z",
@@ -913,11 +948,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "published": "2026-12-24T23:45:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png"
+          "id": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+          "published": "2026-12-25T00:02:53.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
@@ -925,41 +960,6 @@
           "published": "2026-12-24T23:14:26.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
-          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-          "published": "2026-12-24T22:55:49.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "published": "2026-12-24T20:56:02.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "published": "2026-12-24T20:54:43.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
-          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-          "published": "2026-12-24T19:53:56.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
-          "title": "Why talk of US military action against Cuba is growing",
-          "published": "2026-12-24T19:30:36.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     }
