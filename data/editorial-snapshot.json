@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-27T13:40:15.152Z",
+      "checkedAt": "2026-12-27T22:28:56.512Z",
       "items": [
         {
           "id": "K6ZAdznAbEI",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-27T13:40:15.569Z",
+      "checkedAt": "2026-12-27T22:28:56.790Z",
       "items": [
         {
           "id": "iV8Et_zGgTs",
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-27T13:40:17.824Z",
+      "checkedAt": "2026-12-27T22:28:58.922Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-27T13:40:18.798Z",
+      "checkedAt": "2026-12-27T22:29:00.437Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-27T13:40:14.852Z",
+      "checkedAt": "2026-12-27T22:28:56.423Z",
       "items": [
         {
           "id": "xviVkS25pqE",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-27T13:40:15.838Z",
+      "checkedAt": "2026-12-27T22:28:56.897Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,8 +524,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-27T13:40:15.975Z",
+      "checkedAt": "2026-12-27T22:28:57.113Z",
       "items": [
+        {
+          "id": "1t4iB4yDCPg",
+          "title": "You get your period 15 mins before Maghrib",
+          "published": "2026-12-27T16:06:17.000Z",
+          "url": "https://www.youtube.com/watch?v=1t4iB4yDCPg",
+          "image": "https://i.ytimg.com/vi/1t4iB4yDCPg/hqdefault.jpg"
+        },
         {
           "id": "q7AMHnf8H5c",
           "title": "The mothers of the believers are our role models",
@@ -623,18 +630,11 @@
           "published": "2026-12-04T15:04:21.000Z",
           "url": "https://www.youtube.com/watch?v=JllIErQP_Aw",
           "image": "https://i.ytimg.com/vi/JllIErQP_Aw/hqdefault.jpg"
-        },
-        {
-          "id": "LsKNTYeCUSE",
-          "title": "Wrong Intentions in Seeking Knowledge",
-          "published": "2026-12-03T17:05:37.000Z",
-          "url": "https://www.youtube.com/watch?v=LsKNTYeCUSE",
-          "image": "https://i.ytimg.com/vi/LsKNTYeCUSE/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-27T13:40:16.236Z",
+      "checkedAt": "2026-12-27T22:28:57.215Z",
       "items": [
         {
           "id": "sHzbON_qnTg",
@@ -744,14 +744,42 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-27T13:40:18.053Z",
+      "checkedAt": "2026-12-27T22:28:59.017Z",
       "items": [
         {
-          "id": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
-          "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
+          "id": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374",
+          "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+          "published": "2026-12-27T22:07:21.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374",
+          "image": "https://i.cbc.ca/ais/405b8dd6-2a60-4d0b-8a62-1413b1af206d,1798403903349/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291",
+          "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
+          "published": "2026-12-27T14:49:28.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291",
+          "image": "https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/player/play/9.7454145",
+          "title": "This Montreal lab is preparing Canada for the next pandemic",
+          "published": "2026-12-27T13:00:00.000Z",
+          "url": "https://www.cbc.ca/player/play/9.7454145",
+          "image": "https://i.cbc.ca/ais/1366a001-22c5-43b0-9533-9cc9c3aa77bf,1797533390586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353",
+          "title": "The last tree on Sable Island is dead. But that's OK",
+          "published": "2026-12-27T10:00:21.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353",
+          "image": "https://i.cbc.ca/ais/42a77525-4f61-4a91-8f05-fc18ef156e6e,1796821627446/full/max/0/default.jpg?im=Crop%2Crect%3D%28365%2C920%2C2547%2C1432%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
+          "title": "Canadian Army testing use of robot dogs for bomb disposal",
           "published": "2026-12-27T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
-          "image": "https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B"
+          "url": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
+          "image": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658",
@@ -761,11 +789,11 @@
           "image": "https://i.cbc.ca/ais/aaefcfde-0df1-4726-afa2-2e96e7bd734c,1798147598277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
-          "title": "Canadian Army testing use of robot dogs for bomb disposal",
+          "id": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+          "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
           "published": "2026-12-27T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
-          "image": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+          "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+          "image": "https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B"
         },
         {
           "id": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074",
@@ -822,46 +850,67 @@
           "published": "2026-12-26T10:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-american-revolution-250-years-ago-9.7468887",
           "image": "https://i.cbc.ca/ais/e2485535-1338-4e00-8215-1042db266fc6,1797716589851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5280%2C2970%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-1917-halifax-city-hall-liquor-thefts-9.7464059",
-          "title": "Inside the liquor thefts that plagued city hall after the Halifax Explosion",
-          "published": "2026-12-26T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-1917-halifax-city-hall-liquor-thefts-9.7464059",
-          "image": "https://i.cbc.ca/ais/ea50a26a-0c3b-4498-ba4a-0c057b2f15a7,1797449342610/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1172%2C659%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072",
-          "title": "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them",
-          "published": "2026-12-26T09:00:00.000Z",
-          "url": "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072",
-          "image": "https://i.cbc.ca/ais/8cedf046-bc79-412f-9bcf-0b430d17341a,1797968012143/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982",
-          "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
-          "published": "2026-12-26T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982",
-          "image": "https://i.cbc.ca/ais/aa41a17d-d08f-4abc-8a7a-06b9033c5217,1797370400677/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2768%2C1557%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879",
-          "title": "Toronto holiday food bank donations down from last year: Daily Bread CEO",
-          "published": "2026-12-25T18:57:26.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879",
-          "image": "https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-27T13:40:18.823Z",
+      "checkedAt": "2026-12-27T22:29:00.581Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "published": "2026-12-27T21:55:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "published": "2026-12-27T21:08:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "published": "2026-12-27T19:07:14.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "published": "2026-12-27T18:18:37.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "published": "2026-12-27T12:53:59.000Z",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "published": "2026-12-27T17:51:10.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+          "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+          "published": "2026-12-27T16:40:24.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "published": "2026-12-27T16:09:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "published": "2026-12-27T13:34:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
@@ -892,11 +941,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-          "published": "2026-12-27T07:26:19.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+          "id": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+          "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+          "published": "2026-12-27T07:58:57.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
@@ -911,55 +960,6 @@
           "published": "2026-12-26T23:06:43.000Z",
           "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
-          "title": "Korean food is having a global moment - but is struggling at home",
-          "published": "2026-12-26T23:05:52.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "published": "2026-12-26T20:45:16.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-          "title": "Watch: Landslide captured on CCTV in Indonesia",
-          "published": "2026-12-26T20:33:37.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "published": "2026-12-26T19:03:59.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "published": "2026-12-26T17:10:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "published": "2026-12-26T16:48:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "published": "2026-12-26T16:14:23.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg"
         }
       ]
     }
