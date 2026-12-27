@@ -166,7 +166,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-26T22:05:57.451Z",
+      "checkedAt": "2026-12-27T06:03:02.390Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
@@ -179,7 +179,8 @@
           "id": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
           "title": "Gaza’s Christians celebrate Christmas amid pain, hope for peace",
           "published": "2026-12-25T07:15:24.000Z",
-          "url": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/"
+          "url": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_ccb60622b6d8f9b4a422f9db823283ac.jpg"
         },
         {
           "id": "https://www.muslimnetwork.tv/trump-claims-greenland-deal-gives-us-total-control/",
@@ -199,13 +200,15 @@
           "id": "https://www.muslimnetwork.tv/israeli-forces-detain-16-palestinians-including-14-year-old-girl-and-elderly-woman-in-west-bank/",
           "title": "Israeli forces detain 16 Palestinians, including 14-year-old girl and elderly woman, in West Bank",
           "published": "2026-12-24T14:19:14.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-16-palestinians-including-14-year-old-girl-and-elderly-woman-in-west-bank/"
+          "url": "https://www.muslimnetwork.tv/israeli-forces-detain-16-palestinians-including-14-year-old-girl-and-elderly-woman-in-west-bank/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/03/AA-20240304-33881566-33881497-ISRAELI_FORCES_CONDUCT_A_RAID_ON_ALAMARI_REFUGEE_CAMP_IN_WEST_BANK.jpg"
         },
         {
           "id": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/",
           "title": "Winter storms kill 22 Palestinians in Gaza as Israeli blockade deepens flood crisis",
           "published": "2026-12-24T14:17:55.000Z",
-          "url": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/"
+          "url": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261208-43301985-43301966-HEAVY_RAINFALL_AND_STRONG_WINDS_WORSEN_LIVING_CONDITIONS_FOR_DISPLACED_PALESTINIANS_IN_KHAN_YUNIS.jpg"
         },
         {
           "id": "https://www.muslimnetwork.tv/hegseth-rejects-allegations-linking-wife-to-israeli-billionaire-amid-iran-war-dispute/",
@@ -234,7 +237,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-26T22:05:57.679Z",
+      "checkedAt": "2026-12-27T06:03:03.081Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
@@ -748,8 +751,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-26T22:05:57.533Z",
+      "checkedAt": "2026-12-27T06:03:02.569Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074",
+          "title": "Canada cruises past Switzerland in world junior opener",
+          "published": "2026-12-27T02:07:21.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074",
+          "image": "https://i.cbc.ca/ais/1ae9e9a0-fe21-4433-88f7-b21436151e30,1798337866092/full/max/0/default.jpg?im=Crop%2Crect%3D%28950%2C450%2C3545%2C1994%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/ontario-extend-drug-coverage-hormonal-vaginal-cream-9.7475081",
+          "title": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product",
+          "published": "2026-12-26T22:00:12.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/ontario-extend-drug-coverage-hormonal-vaginal-cream-9.7475081",
+          "image": "https://i.cbc.ca/ais/ef007e39-8559-4ca8-99c6-8d269779b0e2,1798315182607/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C4200%2C2362%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082",
+          "title": "Vancouver businessman who signed Gretzky to 1st pro contract dies at 88",
+          "published": "2026-12-26T21:28:03.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082",
+          "image": "https://i.cbc.ca/ais/d9789492-948b-4b50-a180-3ad22e1a9cdf,1798316381620/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C844%2C474%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059",
           "title": "Warm spell could sour Nova Scotia's maple syrup season",
@@ -814,6 +838,13 @@
           "image": "https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
         },
         {
+          "id": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847",
+          "title": "More than 13,000 in N.B. still without power after storm",
+          "published": "2026-12-25T16:06:15.000Z",
+          "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847",
+          "image": "https://i.cbc.ca/ais/7aaacc1d-f064-4110-a11a-8012d706ce0d,1798213112258/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C893%2C502%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647",
           "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
           "published": "2026-12-25T14:00:00.000Z",
@@ -826,46 +857,60 @@
           "published": "2026-12-25T14:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998",
           "image": "https://i.cbc.ca/ais/a6a0a537-6d69-4c45-a603-db4c0531f5b8,1798076823205/full/max/0/default.jpg?im=Crop%2Crect%3D%2811%2C0%2C728%2C409%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174",
-          "title": "About 15,000 satellites cross Canadian city skies nightly—and astronomers say it’s getting worse",
-          "published": "2026-12-25T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174",
-          "image": "https://i.cbc.ca/ais/1.5378788,1575056747000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C157%2C2999%2C1686%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/calgary/buffalo-restoration-efforts-9.7461412",
-          "title": "Buffalo herds increase across Alberta as Indigenous-led treaty gains traction",
-          "published": "2026-12-25T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/calgary/buffalo-restoration-efforts-9.7461412",
-          "image": "https://i.cbc.ca/ais/1.4771740,1798218882923/full/max/0/default.jpg?im=Crop%2Crect%3D%28142%2C163%2C1316%2C740%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-independent-cinemas-gen-z-return-pandemic-9.7468620",
-          "title": "B.C.'s independent cinemas say they felt the love from audiences in 2026",
-          "published": "2026-12-25T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-independent-cinemas-gen-z-return-pandemic-9.7468620",
-          "image": "https://i.cbc.ca/ais/e57ae6c7-d96e-4294-89c0-7d9ecd0cbced,1797657350051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C146%2C6312%2C3550%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/entertainment/david-willmot-dead-9.7474728",
-          "title": "David Willmot, top horse breeder and former Woodbine Entertainment CEO, dies",
-          "published": "2026-12-24T23:35:00.000Z",
-          "url": "https://www.cbc.ca/news/entertainment/david-willmot-dead-9.7474728",
-          "image": "https://i.cbc.ca/ais/c3117852-5999-4ee3-b560-9fb44f9c7d14,1798154358985/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C38%2C3500%2C1968%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-26T22:05:57.870Z",
+      "checkedAt": "2026-12-27T06:03:03.223Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+          "published": "2026-12-27T05:20:03.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "published": "2026-12-26T21:38:10.000Z",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "published": "2026-12-27T05:17:18.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "published": "2026-12-27T00:40:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
+          "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "published": "2026-12-27T00:03:03.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go",
+          "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+          "published": "2026-12-26T23:06:43.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
+          "title": "Korean food is having a global moment - but is struggling at home",
+          "published": "2026-12-26T23:05:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "published": "2026-12-26T23:03:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
@@ -887,13 +932,6 @@
           "published": "2026-12-26T19:03:59.000Z",
           "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "published": "2026-12-26T18:27:47.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
@@ -929,41 +967,6 @@
           "published": "2026-12-26T15:12:08.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "published": "2026-12-26T13:05:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "published": "2026-12-26T12:10:29.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
-          "title": "Al Jazeera network banned from operating in Pakistan",
-          "published": "2026-12-26T07:05:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
-          "title": "Japan's defence minister admits failures over soldier's death",
-          "published": "2026-12-26T05:10:00.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
-          "title": "Rescuers search for survivors after deadly Ecuador landslides",
-          "published": "2026-12-26T03:50:18.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
         }
       ]
     }

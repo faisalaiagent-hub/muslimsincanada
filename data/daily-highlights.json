@@ -1837,6 +1837,33 @@
           "image": "/media/community-friends.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T06:03:03.309Z",
+      "items": [
+        {
+          "id": "3e0f6dfc4438",
+          "kind": "guide",
+          "title": "A practical starting point for newcomers",
+          "summary": "Explore named settlement and community-service providers. Confirm current services and eligibility directly with each provider.",
+          "url": "/resources?category=Newcomers",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/volunteers.jpg"
+        },
+        {
+          "id": "7fef4a50d73b",
+          "kind": "talk",
+          "title": "Three Lessons from Jesus",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=xviVkS25pqE",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/xviVkS25pqE/hqdefault.jpg",
+          "published": "2026-12-25T15:46:36.000Z"
+        }
+      ]
     }
   ]
 }
