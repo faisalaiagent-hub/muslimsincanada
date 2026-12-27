@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-26T22:05:48.754Z",
+      "checkedAt": "2026-12-27T11:13:17.735Z",
       "items": [
         {
           "id": "K6ZAdznAbEI",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-26T22:05:48.825Z",
+      "checkedAt": "2026-12-27T11:13:17.749Z",
       "items": [
         {
           "id": "iV8Et_zGgTs",
@@ -155,18 +155,11 @@
           "published": "2026-12-18T19:30:07.000Z",
           "url": "https://www.youtube.com/watch?v=Vn2rs21kX-k",
           "image": "https://i.ytimg.com/vi/Vn2rs21kX-k/hqdefault.jpg"
-        },
-        {
-          "id": "O13byEGWG7c",
-          "title": "What Makes A Superhero? | Dr. Omar Suleiman",
-          "published": "2026-12-18T03:11:29.000Z",
-          "url": "https://www.youtube.com/watch?v=O13byEGWG7c",
-          "image": "https://i.ytimg.com/vi/O13byEGWG7c/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-27T06:03:02.390Z",
+      "checkedAt": "2026-12-27T11:13:22.340Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
@@ -237,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-27T06:03:03.081Z",
+      "checkedAt": "2026-12-27T11:13:23.247Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
@@ -311,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-26T22:05:48.703Z",
+      "checkedAt": "2026-12-27T11:13:17.147Z",
       "items": [
         {
           "id": "xviVkS25pqE",
@@ -421,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-26T22:05:48.833Z",
+      "checkedAt": "2026-12-27T11:13:17.943Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -531,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-26T22:05:49.030Z",
+      "checkedAt": "2026-12-27T11:13:18.560Z",
       "items": [
         {
           "id": "q7AMHnf8H5c",
@@ -641,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-26T22:05:49.081Z",
+      "checkedAt": "2026-12-27T11:13:18.571Z",
       "items": [
         {
           "id": "sHzbON_qnTg",
@@ -751,8 +744,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-27T06:03:02.569Z",
+      "checkedAt": "2026-12-27T11:13:22.467Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+          "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
+          "published": "2026-12-27T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+          "image": "https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658",
+          "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
+          "published": "2026-12-27T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658",
+          "image": "https://i.cbc.ca/ais/aaefcfde-0df1-4726-afa2-2e96e7bd734c,1798147598277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
+          "title": "Canadian Army testing use of robot dogs for bomb disposal",
+          "published": "2026-12-27T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
+          "image": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074",
           "title": "Canada cruises past Switzerland in world junior opener",
@@ -836,53 +850,46 @@
           "published": "2026-12-25T18:57:26.000Z",
           "url": "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879",
           "image": "https://i.cbc.ca/ais/e58b5ce6-d2a2-4f4a-991f-183fa0f38c5b,1798223505015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847",
-          "title": "More than 13,000 in N.B. still without power after storm",
-          "published": "2026-12-25T16:06:15.000Z",
-          "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847",
-          "image": "https://i.cbc.ca/ais/7aaacc1d-f064-4110-a11a-8012d706ce0d,1798213112258/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C227%2C893%2C502%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647",
-          "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
-          "published": "2026-12-25T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647",
-          "image": "https://i.cbc.ca/ais/86888bb9-2359-4016-b883-963ff0fae628,1797456643858/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998",
-          "title": "From free Boxing Day hugs to Four Hugs a Day, here's how there's power in a simple embrace",
-          "published": "2026-12-25T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998",
-          "image": "https://i.cbc.ca/ais/a6a0a537-6d69-4c45-a603-db4c0531f5b8,1798076823205/full/max/0/default.jpg?im=Crop%2Crect%3D%2811%2C0%2C728%2C409%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-27T06:03:03.223Z",
+      "checkedAt": "2026-12-27T11:13:23.310Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "title": "Beirut flights to resume after street protests stopped air travel",
+          "published": "2026-12-27T09:18:03.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "published": "2026-12-27T09:13:58.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "published": "2026-12-27T08:33:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-          "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-          "published": "2026-12-27T05:20:03.000Z",
+          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "published": "2026-12-27T07:26:19.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
           "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "published": "2026-12-27T05:17:18.000Z",
+          "published": "2026-12-27T06:48:17.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-          "published": "2026-12-27T00:40:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
@@ -904,13 +911,6 @@
           "published": "2026-12-26T23:05:52.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-          "published": "2026-12-26T23:03:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
@@ -952,7 +952,7 @@
           "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
           "published": "2026-12-26T16:14:23.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
@@ -960,13 +960,6 @@
           "published": "2026-12-26T15:19:58.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-          "title": "US storm continues to disrupt holiday travel",
-          "published": "2026-12-26T15:12:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
         }
       ]
     }
