@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-27T11:13:17.735Z",
+      "checkedAt": "2026-12-27T13:40:15.152Z",
       "items": [
         {
           "id": "K6ZAdznAbEI",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-27T11:13:17.749Z",
+      "checkedAt": "2026-12-27T13:40:15.569Z",
       "items": [
         {
           "id": "iV8Et_zGgTs",
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-27T11:13:22.340Z",
+      "checkedAt": "2026-12-27T13:40:17.824Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-27T11:13:23.247Z",
+      "checkedAt": "2026-12-27T13:40:18.798Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-27T11:13:17.147Z",
+      "checkedAt": "2026-12-27T13:40:14.852Z",
       "items": [
         {
           "id": "xviVkS25pqE",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-27T11:13:17.943Z",
+      "checkedAt": "2026-12-27T13:40:15.838Z",
       "items": [
         {
           "id": "5zQRUD7bLsY",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-27T11:13:18.560Z",
+      "checkedAt": "2026-12-27T13:40:15.975Z",
       "items": [
         {
           "id": "q7AMHnf8H5c",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-27T11:13:18.571Z",
+      "checkedAt": "2026-12-27T13:40:16.236Z",
       "items": [
         {
           "id": "sHzbON_qnTg",
@@ -744,7 +744,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-27T11:13:22.467Z",
+      "checkedAt": "2026-12-27T13:40:18.053Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
@@ -854,8 +854,22 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-27T11:13:23.310Z",
+      "checkedAt": "2026-12-27T13:40:18.823Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "published": "2026-12-27T12:53:59.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "published": "2026-12-27T12:01:12.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
           "title": "Beirut flights to resume after street protests stopped air travel",
@@ -883,13 +897,6 @@
           "published": "2026-12-27T07:26:19.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "published": "2026-12-27T06:48:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
@@ -953,13 +960,6 @@
           "published": "2026-12-26T16:14:23.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "published": "2026-12-26T15:19:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
         }
       ]
     }
