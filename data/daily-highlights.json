@@ -1864,6 +1864,33 @@
           "published": "2026-12-25T15:46:36.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28T06:59:09.391Z",
+      "items": [
+        {
+          "id": "bc4b36b2a011",
+          "kind": "news",
+          "title": "Facts on the Risks and Rights of Firearms from a Maryland Muslim Mom’s Perspective",
+          "summary": "A recent headline from MuslimMatters. Follow the original reporting for the full story and context.",
+          "url": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
+          "sourceId": "muslimmatters",
+          "source": "MuslimMatters",
+          "image": "https://muslimmatters.org/wp-content/uploads/WhatsApp-Image-2026-05-21-at-9.35.46-AM-300x254.jpeg",
+          "published": "2026-12-26T16:53:02.000Z"
+        },
+        {
+          "id": "d7a78241ae09",
+          "kind": "guide",
+          "title": "A helping hand for families",
+          "summary": "Explore family and community support resources, with links to the organizations that provide them.",
+          "url": "/resources?category=Family%20%26%20support",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/community-friends.jpg"
+        }
+      ]
     }
   ]
 }
