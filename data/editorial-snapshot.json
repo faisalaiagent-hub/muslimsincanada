@@ -2,8 +2,22 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-28T13:16:52.542Z",
+      "checkedAt": "2026-12-28T22:45:00.763Z",
       "items": [
+        {
+          "id": "k6QIIh2GpFE",
+          "title": "728 - Sura al-Shuʿaraʾ - 98 - 111 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
+          "published": "2026-12-28T18:19:04.000Z",
+          "url": "https://www.youtube.com/watch?v=k6QIIh2GpFE",
+          "image": "https://i.ytimg.com/vi/k6QIIh2GpFE/hqdefault.jpg"
+        },
+        {
+          "id": "Cq5zVABkkoU",
+          "title": "42 - Categories 62-65: Narrators Whose Memory Failed - Irshad Tullab al-Haqa’iq - Sh Ilyas Patel",
+          "published": "2026-12-28T14:07:44.000Z",
+          "url": "https://www.youtube.com/watch?v=Cq5zVABkkoU",
+          "image": "https://i.ytimg.com/vi/Cq5zVABkkoU/hqdefault.jpg"
+        },
         {
           "id": "K6ZAdznAbEI",
           "title": "726- Sura al-Shuʿaraʾ - 70 - 83 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
@@ -94,30 +108,16 @@
           "published": "2026-12-01T03:09:45.000Z",
           "url": "https://www.youtube.com/watch?v=RpfuTFHUOA8",
           "image": "https://i.ytimg.com/vi/RpfuTFHUOA8/hqdefault.jpg"
-        },
-        {
-          "id": "iHXYjXXkCvE",
-          "title": "724- Sura al-Shuʿaraʾ - 49 - 60 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
-          "published": "2026-11-28T14:38:26.000Z",
-          "url": "https://www.youtube.com/watch?v=iHXYjXXkCvE",
-          "image": "https://i.ytimg.com/vi/iHXYjXXkCvE/hqdefault.jpg"
-        },
-        {
-          "id": "V7Hhh87foOs",
-          "title": "723- Sura al-Shuʿaraʾ - 40 - 48 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
-          "published": "2026-11-27T18:31:44.000Z",
-          "url": "https://www.youtube.com/watch?v=V7Hhh87foOs",
-          "image": "https://i.ytimg.com/vi/V7Hhh87foOs/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-28T13:16:52.717Z",
+      "checkedAt": "2026-12-28T22:45:01.039Z",
       "items": [
         {
           "id": "Nh3-mz16AYs",
           "title": "How Do I Know the Qur’an Is From Allah? | Surah As-Sajdah Ep. 4 | Dr. Omar Suleiman",
-          "published": "2026-12-28T07:21:58.000Z",
+          "published": "2026-12-28T15:15:10.000Z",
           "url": "https://www.youtube.com/watch?v=Nh3-mz16AYs",
           "image": "https://i.ytimg.com/vi/Nh3-mz16AYs/hqdefault.jpg"
         },
@@ -159,8 +159,22 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-28T13:16:54.949Z",
+      "checkedAt": "2026-12-28T22:45:03.733Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/freezing-rain-alert-for-southern-ontario-this-winter-climatologist/",
+          "title": "Freezing Rain Alert for Southern Ontario This Winter: Climatologist",
+          "published": "2026-12-28T22:27:52.000Z",
+          "url": "https://www.muslimnetwork.tv/freezing-rain-alert-for-southern-ontario-this-winter-climatologist/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-nikita-korolkov-96279179-25961352.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/forgive-them-lord-for-they-know-not-what-they-do-attributed-to-jesus-pbuh-luke-2334/",
+          "title": "“Forgive Them (Lord), For They Know Not What They Do!”  (Attributed to Jesus, PBUH) Luke 23:34.",
+          "published": "2026-12-28T22:24:52.000Z",
+          "url": "https://www.muslimnetwork.tv/forgive-them-lord-for-they-know-not-what-they-do-attributed-to-jesus-pbuh-luke-2334/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/7d7d280e-b816-498c-a864-b8b4932a7bc9.jpeg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/from-embargo-to-airstrikes-six-decades-of-us-war-on-cuba/",
           "title": "From embargo to airstrikes: six decades of US war on Cuba",
@@ -193,15 +207,13 @@
           "id": "https://www.muslimnetwork.tv/trump-announces-military-strike-on-cuba-targeting-drone-missile-program/",
           "title": "US attacks Cuba’s drone, missile program",
           "published": "2026-12-28T07:53:03.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-announces-military-strike-on-cuba-targeting-drone-missile-program/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261228-43472118-43472117-US_STRIKES_CUBA.jpg"
+          "url": "https://www.muslimnetwork.tv/trump-announces-military-strike-on-cuba-targeting-drone-missile-program/"
         },
         {
           "id": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
           "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
           "published": "2026-12-28T05:57:26.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260621-41739872-41739867-COMMERCIAL_SHIPS_AND_OIL_TANKERS_IN_GULF_OF_OMAN_AHEAD_OF_HORMUZ_REOPENING.jpg"
+          "url": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/"
         },
         {
           "id": "https://www.muslimnetwork.tv/black-us-lawmakers-warn-trump-against-attack-on-cuba/",
@@ -214,23 +226,11 @@
           "title": "Muslims, Christians rally for Gaza beside Christmas tree in occupied West Bank",
           "published": "2026-12-28T05:04:17.000Z",
           "url": "https://www.muslimnetwork.tv/muslims-christians-rally-for-gaza-beside-christmas-tree-in-occupied-west-bank/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/",
-          "title": "Trump warns Iran ‘treading on very dangerous territory,’ ‘overplaying their hand’",
-          "published": "2026-12-28T05:00:26.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/six-injured-in-shooting-at-california-sikh-temple-suspect-detained/",
-          "title": "Six injured in shooting at California Sikh temple, suspect detained",
-          "published": "2026-12-28T04:57:02.000Z",
-          "url": "https://www.muslimnetwork.tv/six-injured-in-shooting-at-california-sikh-temple-suspect-detained/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-28T13:16:55.608Z",
+      "checkedAt": "2026-12-28T22:45:04.622Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
@@ -304,8 +304,22 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-28T13:16:52.370Z",
+      "checkedAt": "2026-12-28T22:45:00.564Z",
       "items": [
+        {
+          "id": "rFopPJAqfPk",
+          "title": "Hadith Qudsi and the Quran: A Powerful Parallel",
+          "published": "2026-12-28T19:31:06.000Z",
+          "url": "https://www.youtube.com/watch?v=rFopPJAqfPk",
+          "image": "https://i.ytimg.com/vi/rFopPJAqfPk/hqdefault.jpg"
+        },
+        {
+          "id": "KMGlHPwfKgQ",
+          "title": "Hadith Qudsi: Why Accurate Attribution Matters",
+          "published": "2026-12-28T16:49:31.000Z",
+          "url": "https://www.youtube.com/watch?v=KMGlHPwfKgQ",
+          "image": "https://i.ytimg.com/vi/KMGlHPwfKgQ/hqdefault.jpg"
+        },
         {
           "id": "xviVkS25pqE",
           "title": "Three Lessons from Jesus",
@@ -396,25 +410,11 @@
           "published": "2026-12-17T15:22:23.000Z",
           "url": "https://www.youtube.com/watch?v=xHN3I2JZBSw",
           "image": "https://i.ytimg.com/vi/xHN3I2JZBSw/hqdefault.jpg"
-        },
-        {
-          "id": "tzcKV6dADVs",
-          "title": "Christ Behind Christmas",
-          "published": "2026-12-16T13:53:44.000Z",
-          "url": "https://www.youtube.com/watch?v=tzcKV6dADVs",
-          "image": "https://i.ytimg.com/vi/tzcKV6dADVs/hqdefault.jpg"
-        },
-        {
-          "id": "zTnRmHPzBtY",
-          "title": "Jesus's Birthday Date is Unknown",
-          "published": "2026-12-15T18:25:48.000Z",
-          "url": "https://www.youtube.com/watch?v=zTnRmHPzBtY",
-          "image": "https://i.ytimg.com/vi/zTnRmHPzBtY/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-28T13:16:52.954Z",
+      "checkedAt": "2026-12-28T22:45:01.192Z",
       "items": [
         {
           "id": "TipvRtl7RnI",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-28T13:16:53.147Z",
+      "checkedAt": "2026-12-28T22:45:01.571Z",
       "items": [
         {
           "id": "1t4iB4yDCPg",
@@ -634,12 +634,12 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-28T13:16:53.256Z",
+      "checkedAt": "2026-12-28T22:45:01.673Z",
       "items": [
         {
           "id": "fRzv-bbjZaI",
           "title": "EVERYTHING Went Wrong This Year...",
-          "published": "2026-12-28T05:04:06.000Z",
+          "published": "2026-12-28T17:00:08.000Z",
           "url": "https://www.youtube.com/watch?v=fRzv-bbjZaI",
           "image": "https://i.ytimg.com/vi/fRzv-bbjZaI/hqdefault.jpg"
         },
@@ -744,14 +744,91 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-28T13:16:55.208Z",
+      "checkedAt": "2026-12-28T22:45:03.817Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919",
+          "title": "Hope, fear and uncertainty for 2 Cubans in N.B. after strikes by U.S. military rock Havana harbour",
+          "published": "2026-12-28T21:56:04.000Z",
+          "url": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919",
+          "image": "https://i.cbc.ca/ais/91c9f74c-9ea1-4ada-84e1-4c896b8c6ca0,1798492184556/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933",
+          "title": "Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions",
+          "published": "2026-12-28T21:41:29.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933",
+          "image": "https://i.cbc.ca/ais/3e28d507-993b-4dfa-b80d-36fcbc9175d6,1798492317123/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C640%2C5712%2C3213%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
+          "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
+          "published": "2026-12-28T21:28:03.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
+          "image": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740",
+          "title": "Senator sending holiday surprise to B.C. man who plunged into icy waters to fix Canadian flag",
+          "published": "2026-12-28T20:33:49.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740",
+          "image": "https://i.cbc.ca/ais/4ec2b34d-ce14-496d-b36d-001117414661,1798489079159/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844",
+          "title": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
+          "published": "2026-12-28T20:27:26.000Z",
+          "url": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844",
+          "image": "https://i.cbc.ca/ais/a56e99af-8c73-4a18-8397-7f658367d6b0,1798489089753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8192%2C4608%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820",
+          "title": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
+          "published": "2026-12-28T19:57:44.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820",
+          "image": "https://i.cbc.ca/ais/6791ee00-00a1-44aa-b3f6-1f27e4688b32,1798487329222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C5472%2C3078%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767",
+          "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+          "published": "2026-12-28T19:47:00.000Z",
+          "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767",
+          "image": "https://i.cbc.ca/ais/0cbe0731-3423-4d55-94e1-0f143451b4a5,1798483590706/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C101%2C4000%2C2250%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723",
+          "title": "Winnipeggers rally for Cuba, condemn U.S. military strike on island nation",
+          "published": "2026-12-28T18:46:17.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723",
+          "image": "https://i.cbc.ca/ais/d273ff26-360d-4f2e-b6d9-b0efa546b873,1798481923154/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C244%2C5472%2C3078%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641",
+          "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
+          "published": "2026-12-28T17:23:06.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641",
+          "image": "https://i.cbc.ca/ais/79edc695-5d44-4957-8a15-8c4457e5ab0e,1798478050355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623",
+          "title": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
+          "published": "2026-12-28T15:25:59.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623",
+          "image": "https://i.cbc.ca/ais/7fa970fd-3967-417b-9d6f-ba5697618bca,1798470886711/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C410%2C5557%2C3125%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623",
           "title": "Sask. residents still grappling with aftermath of spring, summer floods",
           "published": "2026-12-28T11:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623",
           "image": "https://i.cbc.ca/ais/dd6b9b70-6df2-4f2b-a9c3-5add69e33e26,1797359208176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C809%2C1536%2C864%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151",
+          "title": "She used to do manicures. Now she's building Canada's nuclear future",
+          "published": "2026-12-28T05:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151",
+          "image": "https://i.cbc.ca/ais/a5bd998b-c53b-469b-b476-f1de95db40b2,1797537580040/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458",
@@ -773,95 +850,32 @@
           "published": "2026-12-27T22:07:21.000Z",
           "url": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374",
           "image": "https://i.cbc.ca/ais/257d0d5b-120a-465e-9ee9-72a92294b6a2,1798411180224/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291",
-          "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
-          "published": "2026-12-27T14:49:28.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291",
-          "image": "https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/player/play/9.7454145",
-          "title": "This Montreal lab is preparing Canada for the next pandemic",
-          "published": "2026-12-27T13:00:00.000Z",
-          "url": "https://www.cbc.ca/player/play/9.7454145",
-          "image": "https://i.cbc.ca/ais/1366a001-22c5-43b0-9533-9cc9c3aa77bf,1797533390586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017",
-          "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-          "published": "2026-12-27T11:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017",
-          "image": "https://i.cbc.ca/ais/4d01cd22-1ffd-4055-9b69-764a38aca764,1798075340064/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C535%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353",
-          "title": "The last tree on Sable Island is dead. But that's OK",
-          "published": "2026-12-27T10:00:21.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353",
-          "image": "https://i.cbc.ca/ais/42a77525-4f61-4a91-8f05-fc18ef156e6e,1796821627446/full/max/0/default.jpg?im=Crop%2Crect%3D%28365%2C920%2C2547%2C1432%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658",
-          "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-          "published": "2026-12-27T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658",
-          "image": "https://i.cbc.ca/ais/aaefcfde-0df1-4726-afa2-2e96e7bd734c,1798147598277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
-          "title": "Canadian Army testing use of robot dogs for bomb disposal",
-          "published": "2026-12-27T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960",
-          "image": "https://i.cbc.ca/ais/25ceecd1-e48a-4494-aa77-f9ebf1a76e79,1797975628167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
-          "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
-          "published": "2026-12-27T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
-          "image": "https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074",
-          "title": "Canada cruises past Switzerland in world junior opener",
-          "published": "2026-12-27T02:07:21.000Z",
-          "url": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074",
-          "image": "https://i.cbc.ca/ais/1ae9e9a0-fe21-4433-88f7-b21436151e30,1798337866092/full/max/0/default.jpg?im=Crop%2Crect%3D%28950%2C450%2C3545%2C1994%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/ontario-extend-drug-coverage-hormonal-vaginal-cream-9.7475081",
-          "title": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product",
-          "published": "2026-12-26T22:00:12.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/ontario-extend-drug-coverage-hormonal-vaginal-cream-9.7475081",
-          "image": "https://i.cbc.ca/ais/ef007e39-8559-4ca8-99c6-8d269779b0e2,1798315182607/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C318%2C4200%2C2362%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082",
-          "title": "Vancouver businessman who signed Gretzky to 1st pro contract dies at 88",
-          "published": "2026-12-26T21:28:03.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082",
-          "image": "https://i.cbc.ca/ais/d9789492-948b-4b50-a180-3ad22e1a9cdf,1798316381620/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C844%2C474%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059",
-          "title": "Warm spell could sour Nova Scotia's maple syrup season",
-          "published": "2026-12-26T20:39:53.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059",
-          "image": "https://i.cbc.ca/ais/1.5521318,1585944791000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C277%2C720%2C405%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-28T13:16:55.759Z",
+      "checkedAt": "2026-12-28T22:45:04.804Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
           "title": "Why has the US struck Cuba and what do we know so far?",
-          "published": "2026-12-28T13:10:17.000Z",
+          "published": "2026-12-28T20:28:25.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "published": "2026-12-28T14:47:15.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+          "title": "Why has the US launched an attack on Cuba?",
+          "published": "2026-12-28T14:19:07.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
@@ -934,25 +948,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
-          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "published": "2026-12-27T19:07:14.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
           "title": "Funeral held for Hezbollah commander killed in Israeli strike",
           "published": "2026-12-27T17:51:10.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
-          "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-          "published": "2026-12-27T16:40:24.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
