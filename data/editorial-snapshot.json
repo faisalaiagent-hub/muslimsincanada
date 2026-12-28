@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-27T22:28:56.512Z",
+      "checkedAt": "2026-12-28T13:16:52.542Z",
       "items": [
         {
           "id": "K6ZAdznAbEI",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-27T22:28:56.790Z",
+      "checkedAt": "2026-12-28T13:16:52.717Z",
       "items": [
+        {
+          "id": "Nh3-mz16AYs",
+          "title": "How Do I Know the Qur’an Is From Allah? | Surah As-Sajdah Ep. 4 | Dr. Omar Suleiman",
+          "published": "2026-12-28T07:21:58.000Z",
+          "url": "https://www.youtube.com/watch?v=Nh3-mz16AYs",
+          "image": "https://i.ytimg.com/vi/Nh3-mz16AYs/hqdefault.jpg"
+        },
         {
           "id": "iV8Et_zGgTs",
           "title": "Do What NO ONE Else Wants To Do | LATEST Khutbah by Dr. Omar Suleiman at MASCON26",
@@ -148,19 +155,47 @@
           "published": "2026-12-18T23:35:06.000Z",
           "url": "https://www.youtube.com/watch?v=yZlidF5QFSQ",
           "image": "https://i.ytimg.com/vi/yZlidF5QFSQ/hqdefault.jpg"
-        },
-        {
-          "id": "Vn2rs21kX-k",
-          "title": "What If You're Chasing the Wrong Success? | LATEST Khutbah by Dr. Omar Suleiman",
-          "published": "2026-12-18T19:30:07.000Z",
-          "url": "https://www.youtube.com/watch?v=Vn2rs21kX-k",
-          "image": "https://i.ytimg.com/vi/Vn2rs21kX-k/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-28T06:59:08.842Z",
+      "checkedAt": "2026-12-28T13:16:54.949Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/from-embargo-to-airstrikes-six-decades-of-us-war-on-cuba/",
+          "title": "From embargo to airstrikes: six decades of US war on Cuba",
+          "published": "2026-12-28T09:58:02.000Z",
+          "url": "https://www.muslimnetwork.tv/from-embargo-to-airstrikes-six-decades-of-us-war-on-cuba/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261228-43472714-43472713-TRUMP_ANNOUNCES_US_MILITARY_STRIKE_ON_CUBA_TARGETING_DRONE_MISSILE_PROGRAM.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/how-us-secretly-traded-away-turkiyes-nuclear-shield-to-save-america/",
+          "title": "How US secretly traded away Türkiye’s nuclear shield to save America",
+          "published": "2026-12-28T09:39:17.000Z",
+          "url": "https://www.muslimnetwork.tv/how-us-secretly-traded-away-turkiyes-nuclear-shield-to-save-america/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/John_F._Kennedy_Nikita_Khruchchev_1961.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/hasina-denied-entry-into-bangladesh-at-border-with-india/",
+          "title": "Hasina denied entry into Bangladesh at border with India",
+          "published": "2026-12-28T08:01:07.000Z",
+          "url": "https://www.muslimnetwork.tv/hasina-denied-entry-into-bangladesh-at-border-with-india/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/sheikh-hasina.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/israeli-army-arrests-37-palestinians-including-2-journalists-in-west-bank-raids/",
+          "title": "Israeli army arrests 37 Palestinians, including 2 journalists, in West Bank raids",
+          "published": "2026-12-28T07:58:45.000Z",
+          "url": "https://www.muslimnetwork.tv/israeli-army-arrests-37-palestinians-including-2-journalists-in-west-bank-raids/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/08/AA-20260820-42258014-42258005-THREE_PALESTINIANS_INJURED_IN_ISRAELI_RAIDS_IN_THE_WEST_BANK.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-announces-military-strike-on-cuba-targeting-drone-missile-program/",
+          "title": "US attacks Cuba’s drone, missile program",
+          "published": "2026-12-28T07:53:03.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-announces-military-strike-on-cuba-targeting-drone-missile-program/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261228-43472118-43472117-US_STRIKES_CUBA.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/",
           "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
@@ -172,65 +207,30 @@
           "id": "https://www.muslimnetwork.tv/black-us-lawmakers-warn-trump-against-attack-on-cuba/",
           "title": "Black US lawmakers warn Trump against attack on Cuba",
           "published": "2026-12-28T05:09:50.000Z",
-          "url": "https://www.muslimnetwork.tv/black-us-lawmakers-warn-trump-against-attack-on-cuba/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_e3643782bc7b24a0cb2822d67aa79e47.jpg"
+          "url": "https://www.muslimnetwork.tv/black-us-lawmakers-warn-trump-against-attack-on-cuba/"
         },
         {
           "id": "https://www.muslimnetwork.tv/muslims-christians-rally-for-gaza-beside-christmas-tree-in-occupied-west-bank/",
           "title": "Muslims, Christians rally for Gaza beside Christmas tree in occupied West Bank",
           "published": "2026-12-28T05:04:17.000Z",
-          "url": "https://www.muslimnetwork.tv/muslims-christians-rally-for-gaza-beside-christmas-tree-in-occupied-west-bank/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/muslim-and-christians-in-palestine.jpg"
+          "url": "https://www.muslimnetwork.tv/muslims-christians-rally-for-gaza-beside-christmas-tree-in-occupied-west-bank/"
         },
         {
           "id": "https://www.muslimnetwork.tv/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/",
           "title": "Trump warns Iran ‘treading on very dangerous territory,’ ‘overplaying their hand’",
           "published": "2026-12-28T05:00:26.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261005-42660493-42660489-PRESIDENT_TRUMP_DEPARTS_WHITE_HOUSE_FOR_NEBRASKA_MIDTERM_CAMPAIGN_RALLY.jpg"
+          "url": "https://www.muslimnetwork.tv/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/"
         },
         {
           "id": "https://www.muslimnetwork.tv/six-injured-in-shooting-at-california-sikh-temple-suspect-detained/",
           "title": "Six injured in shooting at California Sikh temple, suspect detained",
           "published": "2026-12-28T04:57:02.000Z",
-          "url": "https://www.muslimnetwork.tv/six-injured-in-shooting-at-california-sikh-temple-suspect-detained/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/05/AA-20260518-41424555-41424551-POLICE_RESPOND_TO_REPORTED_ACTIVE_SHOOTER_NEAR_SAN_DIEGO_MOSQUE.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/bangladeshi-police-officer-killed-dozens-injured-in-attacks-blamed-on-awami-league-supporters/",
-          "title": "Bangladeshi police officer killed, dozens injured in attacks blamed on Awami League supporters",
-          "published": "2026-12-28T04:52:25.000Z",
-          "url": "https://www.muslimnetwork.tv/bangladeshi-police-officer-killed-dozens-injured-in-attacks-blamed-on-awami-league-supporters/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261227-43469307-43469302-BANGLADESH_ARMY_PATROLS_BENAPOLE_BORDER_AMID_SHEIKH_HASINAS_POSSIBLE_RETURN.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/",
-          "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
-          "published": "2026-12-25T07:21:03.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-2-more-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/",
-          "title": "Gaza’s Christians celebrate Christmas amid pain, hope for peace",
-          "published": "2026-12-25T07:15:24.000Z",
-          "url": "https://www.muslimnetwork.tv/gazas-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/trump-claims-greenland-deal-gives-us-total-control/",
-          "title": "Trump claims Greenland deal gives US ‘total control’",
-          "published": "2026-12-25T07:10:15.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-claims-greenland-deal-gives-us-total-control/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz/",
-          "title": "Iranian army says it shot down US drone near Strait of Hormuz",
-          "published": "2026-12-25T07:06:58.000Z",
-          "url": "https://www.muslimnetwork.tv/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz/"
+          "url": "https://www.muslimnetwork.tv/six-injured-in-shooting-at-california-sikh-temple-suspect-detained/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-28T06:59:09.193Z",
+      "checkedAt": "2026-12-28T13:16:55.608Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-27T22:28:56.423Z",
+      "checkedAt": "2026-12-28T13:16:52.370Z",
       "items": [
         {
           "id": "xviVkS25pqE",
@@ -414,8 +414,15 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-27T22:28:56.897Z",
+      "checkedAt": "2026-12-28T13:16:52.954Z",
       "items": [
+        {
+          "id": "TipvRtl7RnI",
+          "title": "Your GPS never shames you. Should you?",
+          "published": "2026-12-28T11:36:25.000Z",
+          "url": "https://www.youtube.com/watch?v=TipvRtl7RnI",
+          "image": "https://i.ytimg.com/vi/TipvRtl7RnI/hqdefault.jpg"
+        },
         {
           "id": "5zQRUD7bLsY",
           "title": "Change begins with me (Quran 13:11)",
@@ -513,18 +520,11 @@
           "published": "2026-10-01T12:56:13.000Z",
           "url": "https://www.youtube.com/watch?v=4sMsa3YLajo",
           "image": "https://i.ytimg.com/vi/4sMsa3YLajo/hqdefault.jpg"
-        },
-        {
-          "id": "4oa5Lb9DoLk",
-          "title": "What If Your Need for Control Is the Reason You’re Not Happy? | Ust Yasmin Mogahed",
-          "published": "2026-10-01T12:40:46.000Z",
-          "url": "https://www.youtube.com/watch?v=4oa5Lb9DoLk",
-          "image": "https://i.ytimg.com/vi/4oa5Lb9DoLk/hqdefault.jpg"
         }
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-27T22:28:57.113Z",
+      "checkedAt": "2026-12-28T13:16:53.147Z",
       "items": [
         {
           "id": "1t4iB4yDCPg",
@@ -634,8 +634,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-27T22:28:57.215Z",
+      "checkedAt": "2026-12-28T13:16:53.256Z",
       "items": [
+        {
+          "id": "fRzv-bbjZaI",
+          "title": "EVERYTHING Went Wrong This Year...",
+          "published": "2026-12-28T05:04:06.000Z",
+          "url": "https://www.youtube.com/watch?v=fRzv-bbjZaI",
+          "image": "https://i.ytimg.com/vi/fRzv-bbjZaI/hqdefault.jpg"
+        },
         {
           "id": "sHzbON_qnTg",
           "title": "How can I explain to my children why we do not celebrate Christmas?",
@@ -733,19 +740,19 @@
           "published": "2026-12-12T20:15:08.000Z",
           "url": "https://www.youtube.com/watch?v=A5z8LI79cpQ",
           "image": "https://i.ytimg.com/vi/A5z8LI79cpQ/hqdefault.jpg"
-        },
-        {
-          "id": "3b45a_BrpLk",
-          "title": "The Qur'an's Greatest Mystery",
-          "published": "2026-12-09T17:00:06.000Z",
-          "url": "https://www.youtube.com/watch?v=3b45a_BrpLk",
-          "image": "https://i.ytimg.com/vi/3b45a_BrpLk/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-28T06:59:09.046Z",
+      "checkedAt": "2026-12-28T13:16:55.208Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623",
+          "title": "Sask. residents still grappling with aftermath of spring, summer floods",
+          "published": "2026-12-28T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/saskatchewan/sask-residents-still-grappling-with-aftermath-of-floods-9.7462623",
+          "image": "https://i.cbc.ca/ais/dd6b9b70-6df2-4f2b-a9c3-5add69e33e26,1797359208176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C809%2C1536%2C864%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458",
           "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
@@ -843,25 +850,53 @@
           "published": "2026-12-26T20:39:53.000Z",
           "url": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059",
           "image": "https://i.cbc.ca/ais/1.5521318,1585944791000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C277%2C720%2C405%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997",
-          "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
-          "published": "2026-12-26T14:42:59.000Z",
-          "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997",
-          "image": "https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-28T06:59:09.275Z",
+      "checkedAt": "2026-12-28T13:16:55.759Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "published": "2026-12-28T13:10:17.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "published": "2026-12-28T12:07:00.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "published": "2026-12-28T10:58:53.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "published": "2026-12-28T09:35:35.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "published": "2026-12-28T04:52:41.000Z",
+          "published": "2026-12-28T08:29:23.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "published": "2026-12-28T07:15:27.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
@@ -925,41 +960,6 @@
           "published": "2026-12-27T16:09:39.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "published": "2026-12-27T13:34:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-          "published": "2026-12-27T12:01:12.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "published": "2026-12-27T09:18:03.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "published": "2026-12-27T09:13:58.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "published": "2026-12-27T08:33:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
         }
       ]
     }
