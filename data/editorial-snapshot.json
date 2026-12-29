@@ -2,21 +2,21 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-28T22:45:00.763Z",
+      "checkedAt": "2026-12-29T12:41:52.742Z",
       "items": [
+        {
+          "id": "Cq5zVABkkoU",
+          "title": "42 - Categories 62-65: Narrators Whose Memory Failed - Irshad Tullab al-Haqa’iq - Sh Ilyas Patel",
+          "published": "2026-12-29T03:54:10.000Z",
+          "url": "https://www.youtube.com/watch?v=Cq5zVABkkoU",
+          "image": "https://i.ytimg.com/vi/Cq5zVABkkoU/hqdefault.jpg"
+        },
         {
           "id": "k6QIIh2GpFE",
           "title": "728 - Sura al-Shuʿaraʾ - 98 - 111 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
           "published": "2026-12-28T18:19:04.000Z",
           "url": "https://www.youtube.com/watch?v=k6QIIh2GpFE",
           "image": "https://i.ytimg.com/vi/k6QIIh2GpFE/hqdefault.jpg"
-        },
-        {
-          "id": "Cq5zVABkkoU",
-          "title": "42 - Categories 62-65: Narrators Whose Memory Failed - Irshad Tullab al-Haqa’iq - Sh Ilyas Patel",
-          "published": "2026-12-28T14:07:44.000Z",
-          "url": "https://www.youtube.com/watch?v=Cq5zVABkkoU",
-          "image": "https://i.ytimg.com/vi/Cq5zVABkkoU/hqdefault.jpg"
         },
         {
           "id": "K6ZAdznAbEI",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-28T22:45:01.039Z",
+      "checkedAt": "2026-12-29T12:41:53.480Z",
       "items": [
+        {
+          "id": "bInYDcl99EA",
+          "title": "Jesus and the Antichrist (Dajjal) | Signs of the Hour Ep. 32 | Dr. Omar Suleiman",
+          "published": "2026-12-29T05:22:28.000Z",
+          "url": "https://www.youtube.com/watch?v=bInYDcl99EA",
+          "image": "https://i.ytimg.com/vi/bInYDcl99EA/hqdefault.jpg"
+        },
         {
           "id": "Nh3-mz16AYs",
           "title": "How Do I Know the Qur’an Is From Allah? | Surah As-Sajdah Ep. 4 | Dr. Omar Suleiman",
@@ -159,82 +166,89 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-29T07:26:00.793Z",
+      "checkedAt": "2026-12-29T12:41:55.629Z",
       "items": [
         {
-          "id": "https://www.muslimnetwork.tv/us-says-it-destroyed-iranian-sea-drone-suspected-of-attempting-to-lay-mines-in-strait-of-hormuz/",
-          "title": "US says it destroyed Iranian sea drone suspected of attempting to lay mines in Strait of Hormuz",
-          "published": "2026-12-29T04:53:11.000Z",
-          "url": "https://www.muslimnetwork.tv/us-says-it-destroyed-iranian-sea-drone-suspected-of-attempting-to-lay-mines-in-strait-of-hormuz/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260610-41630009-41629998-OIL_TANKER_UNIVERSAL_WINNER_ARRIVES_IN_ULSAN_AFTER_LEAVING_STRAIT_OF_HORMUZ.jpg"
+          "id": "https://www.muslimnetwork.tv/btselem-documents-israels-genocide-in-gaza-and-palestinian-killings/",
+          "title": "B’Tselem documents Israel’s genocide in Gaza and Palestinian killings",
+          "published": "2026-12-29T12:01:03.000Z",
+          "url": "https://www.muslimnetwork.tv/btselem-documents-israels-genocide-in-gaza-and-palestinian-killings/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Human-rights-organization-documents-killings-mass-displacement-settler-violence-and-record-demolitions-across-Gaza-and-the-West-Bank-during-2026.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/israel-issues-orders-to-seize-79-dunams-of-land-in-west-bank/",
-          "title": "Israel issues orders to seize 79 dunams of land in West Bank",
-          "published": "2026-12-29T04:50:26.000Z",
-          "url": "https://www.muslimnetwork.tv/israel-issues-orders-to-seize-79-dunams-of-land-in-west-bank/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/08/AA-20260814-42214589-42214561-ISRAELI_VIOLATIONS_AGAINST_PALESTINIANS_CONTINUE.jpg"
+          "id": "https://www.muslimnetwork.tv/hindutva-violence-disrupts-christmas-celebrations-across-india/",
+          "title": "Hindutva violence disrupts Christmas celebrations across India",
+          "published": "2026-12-29T10:41:23.000Z",
+          "url": "https://www.muslimnetwork.tv/hindutva-violence-disrupts-christmas-celebrations-across-india/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-swastikarora-10644887.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/israeli-forces-wound-palestinian-child-in-west-bank/",
-          "title": "Israeli forces wound Palestinian child in West Bank",
-          "published": "2026-12-29T04:47:32.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-forces-wound-palestinian-child-in-west-bank/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/08/AA-20260809-42174892-42174888-ISRAELI_FORCES_RAID_THE_CITY_OF_NABLUS.jpg"
+          "id": "https://www.muslimnetwork.tv/india-pressures-nicobarese-to-renounce-ancestral-island-land/",
+          "title": "India pressures Nicobarese to renounce ancestral island land",
+          "published": "2026-12-29T10:39:30.000Z",
+          "url": "https://www.muslimnetwork.tv/india-pressures-nicobarese-to-renounce-ancestral-island-land/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Nicobar_Islands.png"
         },
         {
-          "id": "https://www.muslimnetwork.tv/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/",
-          "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
-          "published": "2026-12-29T04:44:51.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-says-direct-talks-with-us-meaningless-without-addressing-sanctions/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/Army-spokesman-says-Tehran-has-entered-22new-phase22-of-war-warns-of-new-military-strategies-if-US-strikes-on-Iranian-infrastructure-and-coastal-areas-continue.webp"
+          "id": "https://www.muslimnetwork.tv/maldives-begins-blocking-online-gambling-websites-nationwide/",
+          "title": "Maldives begins blocking online gambling websites nationwide",
+          "published": "2026-12-29T10:37:19.000Z",
+          "url": "https://www.muslimnetwork.tv/maldives-begins-blocking-online-gambling-websites-nationwide/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-chris-f-38966-25711229.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/us-senator-calls-for-cuts-to-us-military-spending-end-to-interventions-abroad/",
-          "title": "US senator calls for cuts to US military spending, end to interventions abroad",
-          "published": "2026-12-29T04:42:39.000Z",
-          "url": "https://www.muslimnetwork.tv/us-senator-calls-for-cuts-to-us-military-spending-end-to-interventions-abroad/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/03/AA-20250306-37262820-37262803-SENATE_DEMS_EDUCATION_PRESSER.jpg"
+          "id": "https://www.muslimnetwork.tv/hasina-supporters-intensify-attacks-across-bangladesh/",
+          "title": "Hasina supporters intensify attacks across Bangladesh",
+          "published": "2026-12-29T10:35:21.000Z",
+          "url": "https://www.muslimnetwork.tv/hasina-supporters-intensify-attacks-across-bangladesh/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_a3690d1b8ce791378ba2a8b612e7bf25.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/democrats-say-no-imminent-threat-justified-strikes-on-cuba/",
-          "title": "Democrats say no imminent threat justified strikes on Cuba",
-          "published": "2026-12-29T04:36:07.000Z",
-          "url": "https://www.muslimnetwork.tv/democrats-say-no-imminent-threat-justified-strikes-on-cuba/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/us-senate.webp"
+          "id": "https://www.muslimnetwork.tv/bangladesh-opposition-demands-closure-of-indian-high-commission/",
+          "title": "Bangladesh opposition demands closure of Indian High Commission",
+          "published": "2026-12-29T10:33:50.000Z",
+          "url": "https://www.muslimnetwork.tv/bangladesh-opposition-demands-closure-of-indian-high-commission/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Political-leaders-seek-Indian-envoys-house-arrest-accusing-New-Delhi-of-waging-proxy-war-through-support-for-ousted-leader-Sheikh-Hasina.jpg"
         },
         {
-          "id": "https://www.muslimnetwork.tv/freezing-rain-alert-for-southern-ontario-this-winter-climatologist/",
-          "title": "Freezing Rain Alert for Southern Ontario This Winter: Climatologist",
-          "published": "2026-12-28T22:27:52.000Z",
-          "url": "https://www.muslimnetwork.tv/freezing-rain-alert-for-southern-ontario-this-winter-climatologist/"
+          "id": "https://www.muslimnetwork.tv/turkiye-launches-health-valley-to-boost-medical-innovation/",
+          "title": "Türkiye launches Health Valley to boost medical innovation",
+          "published": "2026-12-29T10:25:48.000Z",
+          "url": "https://www.muslimnetwork.tv/turkiye-launches-health-valley-to-boost-medical-innovation/"
         },
         {
-          "id": "https://www.muslimnetwork.tv/forgive-them-lord-for-they-know-not-what-they-do-attributed-to-jesus-pbuh-luke-2334/",
-          "title": "“Forgive Them (Lord), For They Know Not What They Do!”  (Attributed to Jesus, PBUH) Luke 23:34.",
-          "published": "2026-12-28T22:24:52.000Z",
-          "url": "https://www.muslimnetwork.tv/forgive-them-lord-for-they-know-not-what-they-do-attributed-to-jesus-pbuh-luke-2334/"
+          "id": "https://www.muslimnetwork.tv/six-nations-warn-sudan-conflict-risks-wider-regional-escalation/",
+          "title": "Six nations warn Sudan conflict risks wider regional escalation",
+          "published": "2026-12-29T10:22:50.000Z",
+          "url": "https://www.muslimnetwork.tv/six-nations-warn-sudan-conflict-risks-wider-regional-escalation/"
         },
         {
-          "id": "https://www.muslimnetwork.tv/from-embargo-to-airstrikes-six-decades-of-us-war-on-cuba/",
-          "title": "From embargo to airstrikes: six decades of US war on Cuba",
-          "published": "2026-12-28T09:58:02.000Z",
-          "url": "https://www.muslimnetwork.tv/from-embargo-to-airstrikes-six-decades-of-us-war-on-cuba/"
+          "id": "https://www.muslimnetwork.tv/erdogan-hails-kaan-milestone-in-turkiyes-defense-autonomy-push/",
+          "title": "Erdoğan hails KAAN milestone in Türkiye’s defense autonomy push",
+          "published": "2026-12-29T10:20:11.000Z",
+          "url": "https://www.muslimnetwork.tv/erdogan-hails-kaan-milestone-in-turkiyes-defense-autonomy-push/"
         },
         {
-          "id": "https://www.muslimnetwork.tv/how-us-secretly-traded-away-turkiyes-nuclear-shield-to-save-america/",
-          "title": "How US secretly traded away Türkiye’s nuclear shield to save America",
-          "published": "2026-12-28T09:39:17.000Z",
-          "url": "https://www.muslimnetwork.tv/how-us-secretly-traded-away-turkiyes-nuclear-shield-to-save-america/"
+          "id": "https://www.muslimnetwork.tv/gazas-2026-year-marked-by-genocide-shattered-ceasefire/",
+          "title": "Gaza’s 2026 year marked by genocide, shattered ceasefire",
+          "published": "2026-12-29T10:13:50.000Z",
+          "url": "https://www.muslimnetwork.tv/gazas-2026-year-marked-by-genocide-shattered-ceasefire/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-29T07:26:01.391Z",
+      "checkedAt": "2026-12-29T12:42:15.562Z",
       "items": [
         {
+          "id": "https://muslimmatters.org/2026/12/28/2026-round-up-of-notable-events-that-informed-public-opinion-on-palestine/",
+          "title": "2026 Round-Up Of Notable Events That Informed Public Opinion On Palestine",
+          "published": "2026-12-28T05:00:50.000Z",
+          "url": "https://muslimmatters.org/2026/12/28/2026-round-up-of-notable-events-that-informed-public-opinion-on-palestine/",
+          "image": "https://muslimmatters.org/wp-content/uploads/2026-Protest-Events-Roundup-1000x600.png"
+        },
+        {
           "id": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
-          "title": "Facts on the Risks and Rights of Firearms from a Maryland Muslim Mom’s Perspective",
+          "title": "Facts On The Risks And Rights Of Firearms From A Maryland Muslim Mom’s Perspective",
           "published": "2026-12-26T16:53:02.000Z",
           "url": "https://muslimmatters.org/2026/12/26/facts-on-the-risks-and-rights-of-firearms-from-a-maryland-muslim-moms-perspective/",
           "image": "https://muslimmatters.org/wp-content/uploads/WhatsApp-Image-2026-05-21-at-9.35.46-AM-300x254.jpeg"
@@ -243,8 +257,7 @@
           "id": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
           "title": "Voting For Boycotting Israel Rights In Illinois This Mid-Term",
           "published": "2026-12-24T17:53:05.000Z",
-          "url": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
-          "image": "https://muslimmatters.org/wp-content/uploads/dua-bio-photo-2048x1365-1-1000x600.png"
+          "url": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/"
         },
         {
           "id": "https://muslimmatters.org/2026/12/24/the-underground-classroom-dawood-alston-on-black-american-muslim-endurance-triple-consciousness-and-raising-the-next-generation/",
@@ -293,18 +306,11 @@
           "published": "2026-11-18T16:32:32.000Z",
           "url": "https://muslimmatters.org/2026/11/18/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
           "image": "https://muslimmatters.org/wp-content/uploads/94_5-3.webp"
-        },
-        {
-          "id": "https://muslimmatters.org/2026/11/16/chris-van-hollen-the-pakistan-born-senator-too-principled-for-pakistans-powerful/",
-          "title": "Chris Van Hollen: The Pakistan-Born Senator Too Principled For Pakistan’s Powerful",
-          "published": "2026-11-16T05:32:40.000Z",
-          "url": "https://muslimmatters.org/2026/11/16/chris-van-hollen-the-pakistan-born-senator-too-principled-for-pakistans-powerful/",
-          "image": "https://muslimmatters.org/wp-content/uploads/John-Esposito-w1796xh1010-jpg.webp"
         }
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-28T22:45:00.564Z",
+      "checkedAt": "2026-12-29T12:41:51.947Z",
       "items": [
         {
           "id": "rFopPJAqfPk",
@@ -414,7 +420,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-28T22:45:01.192Z",
+      "checkedAt": "2026-12-29T12:41:53.688Z",
       "items": [
         {
           "id": "TipvRtl7RnI",
@@ -524,7 +530,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-28T22:45:01.571Z",
+      "checkedAt": "2026-12-29T12:41:54.337Z",
       "items": [
         {
           "id": "1t4iB4yDCPg",
@@ -634,7 +640,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-28T22:45:01.673Z",
+      "checkedAt": "2026-12-29T12:41:54.347Z",
       "items": [
         {
           "id": "fRzv-bbjZaI",
@@ -744,7 +750,7 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-29T07:26:00.996Z",
+      "checkedAt": "2026-12-29T12:41:55.716Z",
       "items": [
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887",
@@ -854,21 +860,35 @@
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-29T07:26:01.651Z",
+      "checkedAt": "2026-12-29T12:42:15.703Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "published": "2026-12-29T11:22:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "published": "2026-12-29T11:19:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "published": "2026-12-29T09:13:04.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
           "title": "Why has the US struck Cuba and what do we know so far?",
           "published": "2026-12-29T05:18:53.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "published": "2026-12-29T05:11:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
@@ -946,20 +966,6 @@
           "published": "2026-12-28T07:15:27.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "published": "2026-12-28T03:10:33.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "published": "2026-12-28T01:13:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
         }
       ]
     }
