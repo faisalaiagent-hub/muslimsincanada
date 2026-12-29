@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-29T12:41:52.742Z",
+      "checkedAt": "2026-12-29T20:11:13.274Z",
       "items": [
+        {
+          "id": "bLSth56zgP0",
+          "title": "Lesson 54- Book of Prayer - [Hadith 581-586] -Mishkat al-Masabih -Shaykh Ilyas Patel",
+          "published": "2026-12-29T14:02:00.000Z",
+          "url": "https://www.youtube.com/watch?v=bLSth56zgP0",
+          "image": "https://i.ytimg.com/vi/bLSth56zgP0/hqdefault.jpg"
+        },
         {
           "id": "Cq5zVABkkoU",
           "title": "42 - Categories 62-65: Narrators Whose Memory Failed - Irshad Tullab al-Haqa’iq - Sh Ilyas Patel",
@@ -101,23 +108,16 @@
           "published": "2026-12-02T02:57:08.000Z",
           "url": "https://www.youtube.com/watch?v=fXemqnHwdEk",
           "image": "https://i.ytimg.com/vi/fXemqnHwdEk/hqdefault.jpg"
-        },
-        {
-          "id": "RpfuTFHUOA8",
-          "title": "39 - Categories 54-56: Knowing Identical Names, Different People, Similar Names - Irshad Tullab",
-          "published": "2026-12-01T03:09:45.000Z",
-          "url": "https://www.youtube.com/watch?v=RpfuTFHUOA8",
-          "image": "https://i.ytimg.com/vi/RpfuTFHUOA8/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-29T12:41:53.480Z",
+      "checkedAt": "2026-12-29T20:11:13.292Z",
       "items": [
         {
           "id": "bInYDcl99EA",
-          "title": "Jesus and the Antichrist (Dajjal) | Signs of the Hour Ep. 32 | Dr. Omar Suleiman",
-          "published": "2026-12-29T05:22:28.000Z",
+          "title": "What Jesus (as) Does When He RETURNS | Signs of the Hour Ep. 32 | Dr. Omar Suleiman",
+          "published": "2026-12-29T15:00:09.000Z",
           "url": "https://www.youtube.com/watch?v=bInYDcl99EA",
           "image": "https://i.ytimg.com/vi/bInYDcl99EA/hqdefault.jpg"
         },
@@ -155,18 +155,11 @@
           "published": "2026-12-21T03:44:31.000Z",
           "url": "https://www.youtube.com/watch?v=oYSrW_n6sQo",
           "image": "https://i.ytimg.com/vi/oYSrW_n6sQo/hqdefault.jpg"
-        },
-        {
-          "id": "yZlidF5QFSQ",
-          "title": "Where Doubt Really Comes From | Dr. Omar Suleiman",
-          "published": "2026-12-18T23:35:06.000Z",
-          "url": "https://www.youtube.com/watch?v=yZlidF5QFSQ",
-          "image": "https://i.ytimg.com/vi/yZlidF5QFSQ/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-29T12:41:55.629Z",
+      "checkedAt": "2026-12-29T20:11:18.298Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/btselem-documents-israels-genocide-in-gaza-and-palestinian-killings/",
@@ -237,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-29T12:42:15.562Z",
+      "checkedAt": "2026-12-29T20:11:31.001Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/28/2026-round-up-of-notable-events-that-informed-public-opinion-on-palestine/",
@@ -257,7 +250,8 @@
           "id": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
           "title": "Voting For Boycotting Israel Rights In Illinois This Mid-Term",
           "published": "2026-12-24T17:53:05.000Z",
-          "url": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/"
+          "url": "https://muslimmatters.org/2026/12/24/voting-for-boycotting-israel-rights-in-illinois-this-mid-term-an-interview-with-dua-aldasouqi/",
+          "image": "https://muslimmatters.org/wp-content/uploads/dua-bio-photo-2048x1365-1-1000x600.png"
         },
         {
           "id": "https://muslimmatters.org/2026/12/24/the-underground-classroom-dawood-alston-on-black-american-muslim-endurance-triple-consciousness-and-raising-the-next-generation/",
@@ -310,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-29T12:41:51.947Z",
+      "checkedAt": "2026-12-29T20:11:13.093Z",
       "items": [
+        {
+          "id": "Pbs0I3wd2xs",
+          "title": "Hadith Qudsi: Does It Add to Islamic Law?",
+          "published": "2026-12-29T14:43:53.000Z",
+          "url": "https://www.youtube.com/watch?v=Pbs0I3wd2xs",
+          "image": "https://i.ytimg.com/vi/Pbs0I3wd2xs/hqdefault.jpg"
+        },
         {
           "id": "rFopPJAqfPk",
           "title": "Hadith Qudsi and the Quran: A Powerful Parallel",
@@ -409,19 +410,19 @@
           "published": "2026-12-17T19:15:43.000Z",
           "url": "https://www.youtube.com/watch?v=0tmIuXypzIc",
           "image": "https://i.ytimg.com/vi/0tmIuXypzIc/hqdefault.jpg"
-        },
-        {
-          "id": "xHN3I2JZBSw",
-          "title": "Did the Quran Influence These Christian Gospels",
-          "published": "2026-12-17T15:22:23.000Z",
-          "url": "https://www.youtube.com/watch?v=xHN3I2JZBSw",
-          "image": "https://i.ytimg.com/vi/xHN3I2JZBSw/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-29T12:41:53.688Z",
+      "checkedAt": "2026-12-29T20:11:13.349Z",
       "items": [
+        {
+          "id": "0AUtEWgNF0E",
+          "title": "Hold it in your hand, never your heart",
+          "published": "2026-12-29T12:53:07.000Z",
+          "url": "https://www.youtube.com/watch?v=0AUtEWgNF0E",
+          "image": "https://i.ytimg.com/vi/0AUtEWgNF0E/hqdefault.jpg"
+        },
         {
           "id": "TipvRtl7RnI",
           "title": "Your GPS never shames you. Should you?",
@@ -519,19 +520,19 @@
           "published": "2026-10-06T19:34:29.000Z",
           "url": "https://www.youtube.com/watch?v=cQ38TP4NRis",
           "image": "https://i.ytimg.com/vi/cQ38TP4NRis/hqdefault.jpg"
-        },
-        {
-          "id": "4sMsa3YLajo",
-          "title": "How Islam Teaches Us to Find Happiness in Difficult Times | Ust Yasmin Mogahed",
-          "published": "2026-10-01T12:56:13.000Z",
-          "url": "https://www.youtube.com/watch?v=4sMsa3YLajo",
-          "image": "https://i.ytimg.com/vi/4sMsa3YLajo/hqdefault.jpg"
         }
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-29T12:41:54.337Z",
+      "checkedAt": "2026-12-29T20:11:13.527Z",
       "items": [
+        {
+          "id": "Q2kVFjywwy4",
+          "title": "Balancing a Career with Islamic Studies",
+          "published": "2026-12-29T15:08:15.000Z",
+          "url": "https://www.youtube.com/watch?v=Q2kVFjywwy4",
+          "image": "https://i.ytimg.com/vi/Q2kVFjywwy4/hqdefault.jpg"
+        },
         {
           "id": "1t4iB4yDCPg",
           "title": "You get your period 15 mins before Maghrib",
@@ -629,18 +630,11 @@
           "published": "2026-12-05T15:07:15.000Z",
           "url": "https://www.youtube.com/watch?v=zXyCCQbQrfo",
           "image": "https://i.ytimg.com/vi/zXyCCQbQrfo/hqdefault.jpg"
-        },
-        {
-          "id": "JllIErQP_Aw",
-          "title": "How many years you spend time to know Allah?",
-          "published": "2026-12-04T15:04:21.000Z",
-          "url": "https://www.youtube.com/watch?v=JllIErQP_Aw",
-          "image": "https://i.ytimg.com/vi/JllIErQP_Aw/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-29T12:41:54.347Z",
+      "checkedAt": "2026-12-29T20:11:13.891Z",
       "items": [
         {
           "id": "fRzv-bbjZaI",
@@ -750,8 +744,71 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-29T12:41:55.716Z",
+      "checkedAt": "2026-12-29T20:11:18.368Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579",
+          "title": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
+          "published": "2026-12-29T19:52:50.000Z",
+          "url": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579",
+          "image": "https://i.cbc.ca/ais/d221d260-2c5e-41a0-a8ae-f4050e03efc3,1798572694317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8317%2C4678%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481",
+          "title": "'I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next",
+          "published": "2026-12-29T19:23:30.000Z",
+          "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481",
+          "image": "https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427",
+          "title": "'Hearts are heavy' after 2 presumed dead in Churchill house fire",
+          "published": "2026-12-29T18:02:39.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427",
+          "image": "https://i.cbc.ca/ais/6b5c250f-98d6-4ab3-a6eb-3859d107b82b,1798565262339/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C764%2C3024%2C1701%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177",
+          "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
+          "published": "2026-12-29T14:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177",
+          "image": "https://i.cbc.ca/ais/0d680b3e-05aa-4c26-9bb7-fc827ff508f1,1761925963835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939",
+          "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020",
+          "published": "2026-12-29T13:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939",
+          "image": "https://i.cbc.ca/ais/bc4b624e-e14f-4505-923a-7906f5699ac7,1792714363259/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169",
+          "title": "Quebec's 1st big snow storm of the season causes power outages, traffic disruptions",
+          "published": "2026-12-29T12:35:44.000Z",
+          "url": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169",
+          "image": "https://i.cbc.ca/ais/37af850a-48df-4ecc-90c5-31f591acc039,1798552286197/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C281%2C5394%2C3034%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/blizzard-1996-30-anniversary-9.7465796",
+          "title": "Remembering the blizzard of 1996: 30 years on, stories of Victoria's greatest snowfall live on",
+          "published": "2026-12-29T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/blizzard-1996-30-anniversary-9.7465796",
+          "image": "https://i.cbc.ca/ais/705b2b13-dc79-49fd-b628-3d951224d8b3,1797529869082/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C3659%2C2058%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974",
+          "title": "‘Miraculous’ artifact sheds light on story of early Acadians",
+          "published": "2026-12-29T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974",
+          "image": "https://i.cbc.ca/ais/2fe5e8e3-c773-4203-9b17-1957601ccaf9,1797625803759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/children-s-book-aims-to-forge-friendships-between-neurotypical-kids-and-kids-with-special-needs-9.7462696",
+          "title": "Ottawa Valley mom teams up with local author to create book inspired by her son's life with special needs",
+          "published": "2026-12-29T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/children-s-book-aims-to-forge-friendships-between-neurotypical-kids-and-kids-with-special-needs-9.7462696",
+          "image": "https://i.cbc.ca/ais/7290add9-e5ac-477b-92fd-2ceab0bc5845,1797440052883/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C616%2C3286%2C1848%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887",
           "title": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
@@ -788,80 +845,80 @@
           "image": "https://i.cbc.ca/ais/94ae8429-4fa7-4696-b83e-a8adb043ba03,1798492969900/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919",
-          "title": "Hope, fear and uncertainty for 2 Cubans in N.B. after strikes by U.S. military rock Havana harbour",
-          "published": "2026-12-28T21:56:04.000Z",
-          "url": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919",
-          "image": "https://i.cbc.ca/ais/91c9f74c-9ea1-4ada-84e1-4c896b8c6ca0,1798492184556/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933",
-          "title": "Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions",
-          "published": "2026-12-28T21:41:29.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933",
-          "image": "https://i.cbc.ca/ais/3e28d507-993b-4dfa-b80d-36fcbc9175d6,1798492317123/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C640%2C5712%2C3213%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
           "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
           "published": "2026-12-28T21:28:03.000Z",
           "url": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
           "image": "https://i.cbc.ca/ais/1.7520322,1745851075000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C4032%2C2268%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740",
-          "title": "Senator sending holiday surprise to B.C. man who plunged into icy waters to fix Canadian flag",
-          "published": "2026-12-28T20:33:49.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740",
-          "image": "https://i.cbc.ca/ais/4ec2b34d-ce14-496d-b36d-001117414661,1798489079159/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844",
-          "title": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
-          "published": "2026-12-28T20:27:26.000Z",
-          "url": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844",
-          "image": "https://i.cbc.ca/ais/a56e99af-8c73-4a18-8397-7f658367d6b0,1798489089753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8192%2C4608%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820",
-          "title": "3 dead, including father, 1-year-old daughter, after car veers into park in Montreal",
-          "published": "2026-12-28T19:57:44.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820",
-          "image": "https://i.cbc.ca/ais/6791ee00-00a1-44aa-b3f6-1f27e4688b32,1798487329222/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C5472%2C3078%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767",
-          "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
-          "published": "2026-12-28T19:47:00.000Z",
-          "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767",
-          "image": "https://i.cbc.ca/ais/0cbe0731-3423-4d55-94e1-0f143451b4a5,1798483590706/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C101%2C4000%2C2250%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723",
-          "title": "Winnipeggers rally for Cuba, condemn U.S. military strike on island nation",
-          "published": "2026-12-28T18:46:17.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723",
-          "image": "https://i.cbc.ca/ais/d273ff26-360d-4f2e-b6d9-b0efa546b873,1798481923154/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C244%2C5472%2C3078%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641",
-          "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
-          "published": "2026-12-28T17:23:06.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641",
-          "image": "https://i.cbc.ca/ais/8ae48aca-33fe-45cd-aff1-9483e881cc4a,1798498680614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623",
-          "title": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year",
-          "published": "2026-12-28T15:25:59.000Z",
-          "url": "https://www.cbc.ca/sports/hockey/cp-female-athlete-of-year-marie-philip-poulin-9.7475623",
-          "image": "https://i.cbc.ca/ais/7fa970fd-3967-417b-9d6f-ba5697618bca,1798470886711/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C410%2C5557%2C3125%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-29T12:42:15.703Z",
+      "checkedAt": "2026-12-29T20:11:31.081Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "published": "2026-12-29T19:26:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "published": "2026-12-29T18:33:55.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "published": "2026-12-29T17:54:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+          "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+          "published": "2026-12-29T17:48:33.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "published": "2026-12-29T16:44:33.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+          "title": "How the rivalry between the US and Cuba began",
+          "published": "2026-12-29T15:02:48.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a15/live/dd561510-1cc4-11f1-a77f-65f2fdb37c23.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "published": "2026-12-29T14:27:41.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "published": "2026-12-29T13:52:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+          "title": "US strike on Havana in maps and images",
+          "published": "2026-12-29T13:34:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
           "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -875,20 +932,6 @@
           "published": "2026-12-29T11:19:52.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-          "published": "2026-12-29T09:13:04.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "published": "2026-12-29T05:18:53.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
@@ -912,60 +955,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
-          "title": "How Canada is turning its cultural hits into a soft power play",
-          "published": "2026-12-29T00:08:40.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4ab/live/78c73a60-0356-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
           "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
           "published": "2026-12-29T00:02:30.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "published": "2026-12-28T20:03:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
-          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-          "published": "2026-12-28T19:00:14.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
-          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-          "published": "2026-12-28T14:47:15.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
-          "title": "Why has the US launched an attack on Cuba?",
-          "published": "2026-12-28T14:19:07.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
-          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-          "published": "2026-12-28T12:07:00.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
-          "title": "Japan executes man who stabbed 19 people to death in a care home",
-          "published": "2026-12-28T07:15:27.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
         }
       ]
     }
