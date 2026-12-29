@@ -1891,6 +1891,34 @@
           "image": "/media/community-friends.jpg"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29T07:26:01.745Z",
+      "items": [
+        {
+          "id": "56fe7e044947",
+          "kind": "talk",
+          "title": "Hadith Qudsi and the Quran: A Powerful Parallel",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=rFopPJAqfPk",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/rFopPJAqfPk/hqdefault.jpg",
+          "published": "2026-12-28T19:31:06.000Z"
+        },
+        {
+          "id": "642a64fda9a6",
+          "kind": "news",
+          "title": "Schultz scores hat trick as Canada wins 8-1 over Latvia at world junior hockey championship",
+          "summary": "A recent headline from CBC News · Canada. Follow the original reporting for the full story and context.",
+          "url": "https://www.cbc.ca/news/canada/edmonton/canada-latvia-world-junior-hockey-schultz-9.7475887",
+          "sourceId": "cbc-canada",
+          "source": "CBC News · Canada",
+          "image": "https://i.cbc.ca/ais/351381ea-7131-4681-a968-134a12152c15,1798509010071/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C333%2C6500%2C3656%29%3B",
+          "published": "2026-12-29T02:08:17.000Z"
+        }
+      ]
     }
   ]
 }
