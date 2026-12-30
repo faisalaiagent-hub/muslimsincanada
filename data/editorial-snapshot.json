@@ -2,8 +2,22 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-30T11:57:13.814Z",
+      "checkedAt": "2026-12-30T19:44:20.720Z",
       "items": [
+        {
+          "id": "ikdKF2Bicn0",
+          "title": "55 - Book of Prayer - [Hadith 587-604] - Mishkat al-Masabih - Shaykh Ilyas Patel",
+          "published": "2026-12-30T14:03:26.000Z",
+          "url": "https://www.youtube.com/watch?v=ikdKF2Bicn0",
+          "image": "https://i.ytimg.com/vi/ikdKF2Bicn0/hqdefault.jpg"
+        },
+        {
+          "id": "i0XrtnvcOQ4",
+          "title": "729 - Sura al-Shuʿaraʾ - 112 - 122 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
+          "published": "2026-12-30T12:58:04.000Z",
+          "url": "https://www.youtube.com/watch?v=i0XrtnvcOQ4",
+          "image": "https://i.ytimg.com/vi/i0XrtnvcOQ4/hqdefault.jpg"
+        },
         {
           "id": "bLSth56zgP0",
           "title": "54 - Book of Prayer - [Hadith 581-586] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -94,25 +108,11 @@
           "published": "2026-12-08T03:03:35.000Z",
           "url": "https://www.youtube.com/watch?v=qpgt2ONR2Qs",
           "image": "https://i.ytimg.com/vi/qpgt2ONR2Qs/hqdefault.jpg"
-        },
-        {
-          "id": "3Xkh-DrKUMw",
-          "title": "47-  Book of Purification - [Hadith 500-516] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-03T02:52:16.000Z",
-          "url": "https://www.youtube.com/watch?v=3Xkh-DrKUMw",
-          "image": "https://i.ytimg.com/vi/3Xkh-DrKUMw/hqdefault.jpg"
-        },
-        {
-          "id": "fXemqnHwdEk",
-          "title": "46 - Book of Purification - [Hadith 490-500] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-02T02:57:08.000Z",
-          "url": "https://www.youtube.com/watch?v=fXemqnHwdEk",
-          "image": "https://i.ytimg.com/vi/fXemqnHwdEk/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-30T11:57:13.923Z",
+      "checkedAt": "2026-12-30T19:44:20.829Z",
       "items": [
         {
           "id": "bInYDcl99EA",
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-30T11:57:15.276Z",
+      "checkedAt": "2026-12-30T19:44:22.624Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/us-house-democrats-to-vote-on-cuba-war-powers-resolution/",
@@ -230,8 +230,15 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-30T11:57:15.884Z",
+      "checkedAt": "2026-12-30T19:44:23.305Z",
       "items": [
+        {
+          "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
+          "title": "Wolves against the Bear: Remembering Chechnya’s 1990s Independence War",
+          "published": "2026-12-30T15:31:00.000Z",
+          "url": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
+          "image": "https://muslimmatters.org/wp-content/uploads/khasbulatov-yeltsin-300x169.jpg"
+        },
         {
           "id": "https://muslimmatters.org/2026/12/28/2026-round-up-of-notable-events-that-informed-public-opinion-on-palestine/",
           "title": "2026 Round-Up Of Notable Events That Informed Public Opinion On Palestine",
@@ -293,19 +300,19 @@
           "published": "2026-11-22T02:27:02.000Z",
           "url": "https://muslimmatters.org/2026/11/21/not-so-easy-at-suez-the-lustre-and-limitations-of-an-anticolonial-watershed/",
           "image": "https://muslimmatters.org/wp-content/uploads/free-officers-300x179.jpg"
-        },
-        {
-          "id": "https://muslimmatters.org/2026/11/18/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
-          "title": "Javits Frimpong: School Bullying, The Crisis Of Belonging, And The Responsibility Of Muslim Schools",
-          "published": "2026-11-18T16:32:32.000Z",
-          "url": "https://muslimmatters.org/2026/11/18/javits-frimpong-school-bullying-the-crisis-of-belonging-and-the-responsibility-of-muslim-schools/",
-          "image": "https://muslimmatters.org/wp-content/uploads/94_5-3.webp"
         }
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-30T11:57:13.688Z",
+      "checkedAt": "2026-12-30T19:44:20.645Z",
       "items": [
+        {
+          "id": "8YV02jdSye4",
+          "title": "Ramadan Worship: Do Good Deeds and Check Hadith Sources",
+          "published": "2026-12-30T16:50:32.000Z",
+          "url": "https://www.youtube.com/watch?v=8YV02jdSye4",
+          "image": "https://i.ytimg.com/vi/8YV02jdSye4/hqdefault.jpg"
+        },
         {
           "id": "Pbs0I3wd2xs",
           "title": "Hadith Qudsi: Does It Add to Islamic Law?",
@@ -403,18 +410,11 @@
           "published": "2026-12-18T16:36:36.000Z",
           "url": "https://www.youtube.com/watch?v=U4aKQ7ARqvo",
           "image": "https://i.ytimg.com/vi/U4aKQ7ARqvo/hqdefault.jpg"
-        },
-        {
-          "id": "0tmIuXypzIc",
-          "title": "Mary Example for Humankind",
-          "published": "2026-12-17T19:15:43.000Z",
-          "url": "https://www.youtube.com/watch?v=0tmIuXypzIc",
-          "image": "https://i.ytimg.com/vi/0tmIuXypzIc/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-30T11:57:14.055Z",
+      "checkedAt": "2026-12-30T19:44:20.934Z",
       "items": [
         {
           "id": "MOzyqT-BMz8",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-30T11:57:14.133Z",
+      "checkedAt": "2026-12-30T19:44:21.048Z",
       "items": [
         {
           "id": "Q2kVFjywwy4",
@@ -634,8 +634,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-30T11:57:14.245Z",
+      "checkedAt": "2026-12-30T19:44:21.107Z",
       "items": [
+        {
+          "id": "Z-wRbeZPwZU",
+          "title": "What are you still putting off until tomorrow?",
+          "published": "2026-12-30T12:02:56.000Z",
+          "url": "https://www.youtube.com/watch?v=Z-wRbeZPwZU",
+          "image": "https://i.ytimg.com/vi/Z-wRbeZPwZU/hqdefault.jpg"
+        },
         {
           "id": "fRzv-bbjZaI",
           "title": "EVERYTHING Went Wrong This Year...",
@@ -733,19 +740,40 @@
           "published": "2026-12-14T06:45:46.000Z",
           "url": "https://www.youtube.com/watch?v=Oij4miERm6Y",
           "image": "https://i.ytimg.com/vi/Oij4miERm6Y/hqdefault.jpg"
-        },
-        {
-          "id": "A5z8LI79cpQ",
-          "title": "Wake Up NOW Muslims...",
-          "published": "2026-12-12T20:15:08.000Z",
-          "url": "https://www.youtube.com/watch?v=A5z8LI79cpQ",
-          "image": "https://i.ytimg.com/vi/A5z8LI79cpQ/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-30T11:57:15.496Z",
+      "checkedAt": "2026-12-30T19:44:22.834Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259",
+          "title": "Nurses sound alarm over safety risks after nurse killed at Royal Ottawa Mental Health Centre",
+          "published": "2026-12-30T17:44:44.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259",
+          "image": "https://i.cbc.ca/ais/4a560cdf-bad1-42bf-b0e9-c34ecb866468,1798653269816/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4119%2C2316%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278",
+          "title": "Man, 45, charged in connection with fatal stabbing of nurse at Royal Ottawa",
+          "published": "2026-12-30T17:39:04.000Z",
+          "url": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278",
+          "image": "https://i.cbc.ca/ais/b5bd99a3-9559-4b76-9641-70e2966373b8,1798657410348/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1069%2C3024%2C1701%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011",
+          "title": "Canadian man killed in Mexico was Ontario university student, school confirms",
+          "published": "2026-12-30T13:40:38.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/ontario-student-canadian-man-killed-mexico-9.7477011",
+          "image": "https://i.cbc.ca/ais/1758c269-d602-4914-9bad-ae8c3093e7f3,1798637349313/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C893%2C502%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/british-columbia/telegraph-cove-recovery-2-year-anniversary-9.7446934",
+          "title": "Vancouver Island's Telegraph Cove on the road to recovery 2 years after devastating fire",
+          "published": "2026-12-30T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/telegraph-cove-recovery-2-year-anniversary-9.7446934",
+          "image": "https://i.cbc.ca/ais/1.7421021,1796414141132/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C537%2C1153%2C648%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633",
           "title": "Nova Scotians report the lowest life satisfaction among all provinces. Why?",
@@ -762,7 +790,7 @@
         },
         {
           "id": "https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471",
-          "title": "Ontario drivers will have to slow down, move over for maintenance vehicles in 2027",
+          "title": "Ontario drivers will have to slow down, move over for maintenance vehicles starting in 2027",
           "published": "2026-12-30T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471",
           "image": "https://i.cbc.ca/ais/c962bdcf-9426-48a9-adbb-8c1aabbaf1ee,1798564994532/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
@@ -822,144 +850,116 @@
           "published": "2026-12-29T19:52:50.000Z",
           "url": "https://www.cbc.ca/news/business/maple-leaf-coo-adam-grogan-dies-9.7476579",
           "image": "https://i.cbc.ca/ais/d221d260-2c5e-41a0-a8ae-f4050e03efc3,1798572694317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C8317%2C4678%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481",
-          "title": "'I felt distraught': U.S. strikes on Cuba leave Ontarians worried about what's next",
-          "published": "2026-12-29T19:23:30.000Z",
-          "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/u-s-strikes-cuba-ontario-worried-9.7476481",
-          "image": "https://i.cbc.ca/ais/3f889d8b-8756-4a92-a745-60e669eaaaa2,1798568004058/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427",
-          "title": "'Hearts are heavy' after 2 presumed dead in Churchill house fire",
-          "published": "2026-12-29T18:02:39.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427",
-          "image": "https://i.cbc.ca/ais/6b5c250f-98d6-4ab3-a6eb-3859d107b82b,1798565262339/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C764%2C3024%2C1701%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/new-brunswick/december-29-storm-power-outages-9.7476194",
-          "title": "Thousands of New Brunswickers still without power after Monday night storm",
-          "published": "2026-12-29T13:27:02.000Z",
-          "url": "https://www.cbc.ca/news/canada/new-brunswick/december-29-storm-power-outages-9.7476194",
-          "image": "https://i.cbc.ca/ais/926c7dd6-f6f2-4df2-a254-fd1b9cbeb55a,1798586175319/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C167%2C1203%2C676%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939",
-          "title": "B.C.'s Comox Valley region has recruited more than 100 primary care providers since 2020",
-          "published": "2026-12-29T13:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939",
-          "image": "https://i.cbc.ca/ais/bc4b624e-e14f-4505-923a-7906f5699ac7,1792714363259/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-30T11:57:16.032Z",
+      "checkedAt": "2026-12-30T19:44:23.392Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-          "title": "Resident investigated after eight killed in German building collapse",
-          "published": "2026-12-30T11:30:30.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "published": "2026-12-30T19:17:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "published": "2026-12-30T18:49:24.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c6233085kvjpo",
+          "title": "Ukrainians hope for respite ahead of new year ceasefire",
+          "published": "2026-12-30T18:33:47.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+          "published": "2026-12-30T18:09:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "published": "2026-12-30T18:02:06.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+          "published": "2026-12-30T17:50:01.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
           "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "published": "2026-12-30T11:29:11.000Z",
+          "published": "2026-12-30T17:46:28.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "published": "2026-12-30T10:47:35.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+          "id": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
+          "title": "Car leaves path of destruction in Colorado craft store crash",
+          "published": "2026-12-30T17:22:24.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd24/live/1d559760-0475-11f2-922a-7dfd0ce134df.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
-          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-          "published": "2026-12-30T10:28:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "published": "2026-12-30T16:27:31.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-          "title": "Adoption rights campaigner Philomena Lee dies",
-          "published": "2026-12-30T09:54:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6db1/live/6f6206e0-0440-11f2-b462-6bbda1ac84cb.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "published": "2026-12-30T16:12:12.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
-          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-          "published": "2026-12-30T08:25:19.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "published": "2026-12-30T15:35:16.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-          "published": "2026-12-30T07:34:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "published": "2026-12-30T15:32:19.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-          "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-          "published": "2026-12-30T07:09:20.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
+          "id": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
+          "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+          "published": "2026-12-30T13:02:34.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b20/live/31d21a70-047e-11f2-857b-116d6e26972c.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
-          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-          "published": "2026-12-30T06:10:02.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+          "title": "New Dune film to be released in China despite cancellation of premiere",
+          "published": "2026-12-30T12:51:21.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
-          "title": "'The space mission that's kept me awake at night'",
-          "published": "2026-12-30T06:05:25.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
-          "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-          "published": "2026-12-30T05:02:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1635/live/d289d9a0-03ff-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
-          "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-          "published": "2026-12-30T03:31:51.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6da3/live/c9bdccd0-03c0-11f2-b462-6bbda1ac84cb.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-          "published": "2026-12-30T02:28:36.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "published": "2026-12-30T02:07:07.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
-          "title": "India's biggest corporate feuds that went public in 2026",
-          "published": "2026-12-30T01:40:10.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+          "published": "2026-12-30T11:56:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
         }
       ]
     }
