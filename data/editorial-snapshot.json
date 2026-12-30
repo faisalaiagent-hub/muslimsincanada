@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-29T20:11:13.274Z",
+      "checkedAt": "2026-12-30T11:57:13.814Z",
       "items": [
         {
           "id": "bLSth56zgP0",
-          "title": "Lesson 54- Book of Prayer - [Hadith 581-586] -Mishkat al-Masabih -Shaykh Ilyas Patel",
-          "published": "2026-12-29T14:02:00.000Z",
+          "title": "54 - Book of Prayer - [Hadith 581-586] - Mishkat al-Masabih - Shaykh Ilyas Patel",
+          "published": "2026-12-30T02:59:49.000Z",
           "url": "https://www.youtube.com/watch?v=bLSth56zgP0",
           "image": "https://i.ytimg.com/vi/bLSth56zgP0/hqdefault.jpg"
         },
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-29T20:11:13.292Z",
+      "checkedAt": "2026-12-30T11:57:13.923Z",
       "items": [
         {
           "id": "bInYDcl99EA",
@@ -159,8 +159,22 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-30T06:52:39.124Z",
+      "checkedAt": "2026-12-30T11:57:15.276Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/us-house-democrats-to-vote-on-cuba-war-powers-resolution/",
+          "title": "US House Democrats to vote on Cuba war powers resolution",
+          "published": "2026-12-30T08:03:49.000Z",
+          "url": "https://www.muslimnetwork.tv/us-house-democrats-to-vote-on-cuba-war-powers-resolution/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/07/AA-20240723-35213832-35213826-THE_US_CAPITOL_BOOSTS_SECURITY_AS_IT_PREPARES_TO_HOST_NETANYAHU.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/china-delays-harry-potter-series-after-rowlings-uyghur-post/",
+          "title": "China delays Harry Potter series after Rowling’s Uyghur post",
+          "published": "2026-12-30T07:57:59.000Z",
+          "url": "https://www.muslimnetwork.tv/china-delays-harry-potter-series-after-rowlings-uyghur-post/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Wizarding_World_of_Harry_Potter_Castle.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/two-f-16-fighter-jets-collide-at-arizonas-tucson-international-airport/",
           "title": "Two F-16 fighter jets collide at Arizona’s Tucson International Airport",
@@ -186,21 +200,20 @@
           "id": "https://www.muslimnetwork.tv/israel-set-to-take-unicef-board-seat-despite-killing-nearly-22000-children-in-gaza/",
           "title": "Israel set to take UNICEF board seat despite killing nearly 22,000 children in Gaza",
           "published": "2026-12-30T05:46:13.000Z",
-          "url": "https://www.muslimnetwork.tv/israel-set-to-take-unicef-board-seat-despite-killing-nearly-22000-children-in-gaza/"
+          "url": "https://www.muslimnetwork.tv/israel-set-to-take-unicef-board-seat-despite-killing-nearly-22000-children-in-gaza/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/gaza-children.jpg"
         },
         {
           "id": "https://www.muslimnetwork.tv/trump-says-iran-could-have-supplied-technology-for-cuban-weapons/",
           "title": "Trump says Iran could have supplied technology for Cuban weapons",
           "published": "2026-12-30T05:35:57.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-says-iran-could-have-supplied-technology-for-cuban-weapons/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260912-42449871-42449870-US_PRESIDENT_TRUMP_IN_DUBLIN.jpg"
+          "url": "https://www.muslimnetwork.tv/trump-says-iran-could-have-supplied-technology-for-cuban-weapons/"
         },
         {
           "id": "https://www.muslimnetwork.tv/us-democratic-senators-demand-answers-from-trump-over-military-strikes-on-cuba/",
           "title": "US Democratic senators demand answers from Trump over military strikes on Cuba",
           "published": "2026-12-30T05:31:39.000Z",
-          "url": "https://www.muslimnetwork.tv/us-democratic-senators-demand-answers-from-trump-over-military-strikes-on-cuba/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-chengxiang-liao-1784036448-28279114.jpg"
+          "url": "https://www.muslimnetwork.tv/us-democratic-senators-demand-answers-from-trump-over-military-strikes-on-cuba/"
         },
         {
           "id": "https://www.muslimnetwork.tv/canadian-home-prices-forecast-to-rise-in-2027/",
@@ -213,23 +226,11 @@
           "title": "54% of Torontonians Support Bill C-270 to ‘Use Force Against Unlawful Intruders’.",
           "published": "2026-12-30T01:15:18.000Z",
           "url": "https://www.muslimnetwork.tv/54-of-torontonians-support-bill-c-270-to-use-force-against-unlawful-intruders/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/btselem-documents-israels-genocide-in-gaza-and-palestinian-killings/",
-          "title": "B’Tselem documents Israel’s genocide in Gaza and Palestinian killings",
-          "published": "2026-12-29T12:01:03.000Z",
-          "url": "https://www.muslimnetwork.tv/btselem-documents-israels-genocide-in-gaza-and-palestinian-killings/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/hindutva-violence-disrupts-christmas-celebrations-across-india/",
-          "title": "Hindutva violence disrupts Christmas celebrations across India",
-          "published": "2026-12-29T10:41:23.000Z",
-          "url": "https://www.muslimnetwork.tv/hindutva-violence-disrupts-christmas-celebrations-across-india/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-30T06:52:40.271Z",
+      "checkedAt": "2026-12-30T11:57:15.884Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/28/2026-round-up-of-notable-events-that-informed-public-opinion-on-palestine/",
@@ -303,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-29T20:11:13.093Z",
+      "checkedAt": "2026-12-30T11:57:13.688Z",
       "items": [
         {
           "id": "Pbs0I3wd2xs",
@@ -413,8 +414,15 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-29T20:11:13.349Z",
+      "checkedAt": "2026-12-30T11:57:14.055Z",
       "items": [
+        {
+          "id": "MOzyqT-BMz8",
+          "title": "Trapped at the sea, Musa  (ʿalayhi s-salām) said one line",
+          "published": "2026-12-30T11:52:05.000Z",
+          "url": "https://www.youtube.com/watch?v=MOzyqT-BMz8",
+          "image": "https://i.ytimg.com/vi/MOzyqT-BMz8/hqdefault.jpg"
+        },
         {
           "id": "0AUtEWgNF0E",
           "title": "Hold it in your hand, never your heart",
@@ -512,18 +520,11 @@
           "published": "2026-10-14T12:21:26.000Z",
           "url": "https://www.youtube.com/watch?v=-sIP3KkWhM4",
           "image": "https://i.ytimg.com/vi/-sIP3KkWhM4/hqdefault.jpg"
-        },
-        {
-          "id": "cQ38TP4NRis",
-          "title": "6 October 2026",
-          "published": "2026-10-06T19:34:29.000Z",
-          "url": "https://www.youtube.com/watch?v=cQ38TP4NRis",
-          "image": "https://i.ytimg.com/vi/cQ38TP4NRis/hqdefault.jpg"
         }
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-29T20:11:13.527Z",
+      "checkedAt": "2026-12-30T11:57:14.133Z",
       "items": [
         {
           "id": "Q2kVFjywwy4",
@@ -633,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-29T20:11:13.891Z",
+      "checkedAt": "2026-12-30T11:57:14.245Z",
       "items": [
         {
           "id": "fRzv-bbjZaI",
@@ -743,8 +744,36 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-30T06:52:39.208Z",
+      "checkedAt": "2026-12-30T11:57:15.496Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633",
+          "title": "Nova Scotians report the lowest life satisfaction among all provinces. Why?",
+          "published": "2026-12-30T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotians-report-the-lowest-life-satisfaction-among-all-provinces-why-9.7475633",
+          "image": "https://i.cbc.ca/ais/dbd1527f-4c16-46f6-9bfe-edcf5c139ba8,1798475362260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C316%2C8400%2C4725%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/blood-services-canada-call-out-9.7476486",
+          "title": "Canadian Blood Services ‘flying blind’ after cyber incident, hopes people will donate blood",
+          "published": "2026-12-30T09:30:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/blood-services-canada-call-out-9.7476486",
+          "image": "https://i.cbc.ca/ais/dbf6b514-3ace-479e-9914-c4fc6a11eb05,1798572224146/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471",
+          "title": "Ontario drivers will have to slow down, move over for maintenance vehicles in 2027",
+          "published": "2026-12-30T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/slow-down-move-over-rule-expansion-9.7476471",
+          "image": "https://i.cbc.ca/ais/c962bdcf-9426-48a9-adbb-8c1aabbaf1ee,1798564994532/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/indigenous/neqotkuk-wolastoqey-language-jobs-9.7465989",
+          "title": "Speaking Wolastoqey will soon be a job requirement for one First Nation in N.B.",
+          "published": "2026-12-30T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/indigenous/neqotkuk-wolastoqey-language-jobs-9.7465989",
+          "image": "https://i.cbc.ca/ais/101429ce-c14d-4690-a763-3dd66bfe7912,1797533837450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/world-junior-hockey-canada-win-norway-9.7476623",
           "title": "Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors",
@@ -809,13 +838,6 @@
           "image": "https://i.cbc.ca/ais/6b5c250f-98d6-4ab3-a6eb-3859d107b82b,1798565262339/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C764%2C3024%2C1701%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177",
-          "title": "Experts warn B.C. is a prime target for cybercriminals. Here's what you should know",
-          "published": "2026-12-29T14:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/bc-prime-target-for-cybercrime-9.7469177",
-          "image": "https://i.cbc.ca/ais/0d680b3e-05aa-4c26-9bb7-fc827ff508f1,1761925963835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/new-brunswick/december-29-storm-power-outages-9.7476194",
           "title": "Thousands of New Brunswickers still without power after Monday night storm",
           "published": "2026-12-29T13:27:02.000Z",
@@ -828,39 +850,67 @@
           "published": "2026-12-29T13:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/british-columbia/comox-valley-doctors-nurse-practitioners-9.7467939",
           "image": "https://i.cbc.ca/ais/bc4b624e-e14f-4505-923a-7906f5699ac7,1792714363259/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C192%2C2048%2C1152%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169",
-          "title": "Quebec’s 1st big snow storm of the season triggers power outages, highway closures",
-          "published": "2026-12-29T12:35:44.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-snow-storm-power-outage-traffic-9.7476169",
-          "image": "https://i.cbc.ca/ais/37af850a-48df-4ecc-90c5-31f591acc039,1798552286197/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C281%2C5394%2C3034%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/blizzard-1996-30-anniversary-9.7465796",
-          "title": "Remembering the blizzard of 1996: 30 years on, stories of Victoria's greatest snowfall live on",
-          "published": "2026-12-29T12:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/blizzard-1996-30-anniversary-9.7465796",
-          "image": "https://i.cbc.ca/ais/705b2b13-dc79-49fd-b628-3d951224d8b3,1797529869082/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C3659%2C2058%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974",
-          "title": "‘Miraculous’ artifact sheds light on story of early Acadians",
-          "published": "2026-12-29T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974",
-          "image": "https://i.cbc.ca/ais/2fe5e8e3-c773-4203-9b17-1957601ccaf9,1797625803759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-30T06:52:40.349Z",
+      "checkedAt": "2026-12-30T11:57:16.032Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "title": "Resident investigated after eight killed in German building collapse",
+          "published": "2026-12-30T11:30:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "published": "2026-12-30T11:29:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "published": "2026-12-30T10:47:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "published": "2026-12-30T10:28:38.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "title": "Adoption rights campaigner Philomena Lee dies",
+          "published": "2026-12-30T09:54:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6db1/live/6f6206e0-0440-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "published": "2026-12-30T08:25:19.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-          "published": "2026-12-30T06:20:15.000Z",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "published": "2026-12-30T07:34:28.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+          "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+          "published": "2026-12-30T07:09:20.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
@@ -877,20 +927,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-          "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-          "published": "2026-12-30T05:09:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-          "title": "Adoption rights campaigner Philomena Lee dies",
-          "published": "2026-12-30T05:07:00.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
           "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
           "published": "2026-12-30T05:02:01.000Z",
@@ -898,15 +934,8 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1635/live/d289d9a0-03ff-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "published": "2026-12-30T03:43:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
-          "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+          "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
           "published": "2026-12-30T03:31:51.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6da3/live/c9bdccd0-03c0-11f2-b462-6bbda1ac84cb.png"
@@ -926,39 +955,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
-          "title": "Cuba backlash puts distance between US and European allies",
-          "published": "2026-12-30T01:33:11.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
-          "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-          "published": "2026-12-30T01:33:11.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
-          "title": "The end of the world? Why some experts are worried - and others aren't",
-          "published": "2026-12-30T01:03:49.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "published": "2026-12-29T21:34:32.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "published": "2026-12-29T19:26:38.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "published": "2026-12-30T01:40:10.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg"
         }
       ]
     }
