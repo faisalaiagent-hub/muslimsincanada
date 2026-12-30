@@ -1919,6 +1919,34 @@
           "published": "2026-12-29T02:08:17.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30T06:52:40.426Z",
+      "items": [
+        {
+          "id": "f52c0b2c7be3",
+          "kind": "news",
+          "title": "Two F-16 fighter jets collide at Arizona’s Tucson International Airport",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/two-f-16-fighter-jets-collide-at-arizonas-tucson-international-airport/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/edoardo-bortoli-wWLgMLQxdlk-unsplash.jpg",
+          "published": "2026-12-30T05:59:56.000Z"
+        },
+        {
+          "id": "729566595e17",
+          "kind": "talk",
+          "title": "Hadith Qudsi: Does It Add to Islamic Law?",
+          "summary": "Make time for a recent conversation from Shabir Ally & Let the Quran Speak. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=Pbs0I3wd2xs",
+          "sourceId": "shabir",
+          "source": "Shabir Ally & Let the Quran Speak",
+          "image": "https://i.ytimg.com/vi/Pbs0I3wd2xs/hqdefault.jpg",
+          "published": "2026-12-29T14:43:53.000Z"
+        }
+      ]
     }
   ]
 }
