@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-31T12:25:37.005Z",
+      "checkedAt": "2026-12-31T19:59:51.786Z",
       "items": [
         {
           "id": "ikdKF2Bicn0",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-31T12:25:37.326Z",
+      "checkedAt": "2026-12-31T19:59:51.996Z",
       "items": [
+        {
+          "id": "k4kKgLABeA0",
+          "title": "Ramadan 2027: An Unexpected Guest on Dr. Omar Suleiman’s Set",
+          "published": "2026-12-31T13:03:20.000Z",
+          "url": "https://www.youtube.com/watch?v=k4kKgLABeA0",
+          "image": "https://i.ytimg.com/vi/k4kKgLABeA0/hqdefault.jpg"
+        },
         {
           "id": "iV7yHaOtJZw",
           "title": "The Message Waiting for Jesus for 1,400 Years | Dr. Omar Suleiman",
@@ -148,25 +155,11 @@
           "published": "2026-12-22T16:00:06.000Z",
           "url": "https://www.youtube.com/watch?v=KO07Smly3kU",
           "image": "https://i.ytimg.com/vi/KO07Smly3kU/hqdefault.jpg"
-        },
-        {
-          "id": "z12-F1DksQU",
-          "title": "The Most Underrated Surah in the Qur’an | Surah As-Sajdah Ep. 3 | Dr. Omar Suleiman",
-          "published": "2026-12-21T15:00:10.000Z",
-          "url": "https://www.youtube.com/watch?v=z12-F1DksQU",
-          "image": "https://i.ytimg.com/vi/z12-F1DksQU/hqdefault.jpg"
-        },
-        {
-          "id": "oYSrW_n6sQo",
-          "title": "Power Has No Loyalty | Dr. Omar Suleiman",
-          "published": "2026-12-21T03:44:31.000Z",
-          "url": "https://www.youtube.com/watch?v=oYSrW_n6sQo",
-          "image": "https://i.ytimg.com/vi/oYSrW_n6sQo/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-31T12:25:39.876Z",
+      "checkedAt": "2026-12-31T19:59:55.283Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/",
@@ -237,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-31T12:25:40.901Z",
+      "checkedAt": "2026-12-31T19:59:57.146Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
@@ -311,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-31T12:25:36.393Z",
+      "checkedAt": "2026-12-31T19:59:51.577Z",
       "items": [
+        {
+          "id": "EOUBxow1sxA",
+          "title": "How Jerusalem’s Details Became Proof of the Prophet’s Night Journey",
+          "published": "2026-12-31T16:12:03.000Z",
+          "url": "https://www.youtube.com/watch?v=EOUBxow1sxA",
+          "image": "https://i.ytimg.com/vi/EOUBxow1sxA/hqdefault.jpg"
+        },
         {
           "id": "OUqzm-BAp5o",
           "title": "How Jerusalem’s Details Became Proof of the Prophet’s Night Journey",
@@ -410,18 +410,11 @@
           "published": "2026-12-21T15:23:16.000Z",
           "url": "https://www.youtube.com/watch?v=mAa3OT9sDzY",
           "image": "https://i.ytimg.com/vi/mAa3OT9sDzY/hqdefault.jpg"
-        },
-        {
-          "id": "qXiVA1HcyGk",
-          "title": "Milwaukee Mosque Attack: A Prayer for Peace and Safety",
-          "published": "2026-12-19T02:28:42.000Z",
-          "url": "https://www.youtube.com/watch?v=qXiVA1HcyGk",
-          "image": "https://i.ytimg.com/vi/qXiVA1HcyGk/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-31T12:25:37.848Z",
+      "checkedAt": "2026-12-31T19:59:52.188Z",
       "items": [
         {
           "id": "-6XXZPoRmxU",
@@ -531,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-31T12:25:38.159Z",
+      "checkedAt": "2026-12-31T19:59:52.382Z",
       "items": [
         {
           "id": "Q2kVFjywwy4",
@@ -641,8 +634,15 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-31T12:25:38.169Z",
+      "checkedAt": "2026-12-31T19:59:52.583Z",
       "items": [
+        {
+          "id": "FXpMOcszNHo",
+          "title": "The Khilafah Debate: 3 Questions We Need to Answer",
+          "published": "2026-12-31T19:00:14.000Z",
+          "url": "https://www.youtube.com/watch?v=FXpMOcszNHo",
+          "image": "https://i.ytimg.com/vi/FXpMOcszNHo/hqdefault.jpg"
+        },
         {
           "id": "Z-wRbeZPwZU",
           "title": "What are you still putting off until tomorrow?",
@@ -740,19 +740,26 @@
           "published": "2026-12-14T17:00:08.000Z",
           "url": "https://www.youtube.com/watch?v=6VAHNa6011o",
           "image": "https://i.ytimg.com/vi/6VAHNa6011o/hqdefault.jpg"
-        },
-        {
-          "id": "Oij4miERm6Y",
-          "title": "Who are the truly victorious?",
-          "published": "2026-12-14T06:45:46.000Z",
-          "url": "https://www.youtube.com/watch?v=Oij4miERm6Y",
-          "image": "https://i.ytimg.com/vi/Oij4miERm6Y/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-31T12:25:40.027Z",
+      "checkedAt": "2026-12-31T19:59:55.386Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/frozen-brake-airplane-northern-ontario-9.7477961",
+          "title": "Musicians push plane after brake ices up during northern Ontario stopover",
+          "published": "2026-12-31T16:46:49.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/frozen-brake-airplane-northern-ontario-9.7477961",
+          "image": "https://i.cbc.ca/ais/e2c5a26c-0301-4df9-9a51-5014acaf504d,1798735483406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C484%2C272%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535",
+          "title": "Proposed west-central Alberta data centre would encroach on wetlands",
+          "published": "2026-12-31T12:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535",
+          "image": "https://i.cbc.ca/ais/68c599d7-bbfe-437f-a9e0-b0ef66959ff9,1798138934174/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C402%2C226%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516",
           "title": "Unsafe ice conditions prompt warnings in parts of northern Ontario",
@@ -810,13 +817,6 @@
           "image": "https://i.cbc.ca/ais/aef543ef-8eae-4674-aaea-dfb275a49567,1798663577208/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/montreal/cannabis-sqdc-website-9.7477520",
-          "title": "Quebec's cannabis retailer suspends website after cybersecurity incident",
-          "published": "2026-12-30T21:13:36.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/cannabis-sqdc-website-9.7477520",
-          "image": "https://i.cbc.ca/ais/1.4864739,1539795605000/full/max/0/default.jpg?im=Crop%2Crect%3D%2813%2C7%2C991%2C557%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468",
           "title": "Toronto's wait for measurable snow is now the longest on record",
           "published": "2026-12-30T20:58:15.000Z",
@@ -850,32 +850,53 @@
           "published": "2026-12-30T17:44:44.000Z",
           "url": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259",
           "image": "https://i.cbc.ca/ais/4a560cdf-bad1-42bf-b0e9-c34ecb866468,1798653269816/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4119%2C2316%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278",
-          "title": "Man, 45, charged in connection with fatal stabbing of nurse at Royal Ottawa",
-          "published": "2026-12-30T17:39:04.000Z",
-          "url": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278",
-          "image": "https://i.cbc.ca/ais/b5bd99a3-9559-4b76-9641-70e2966373b8,1798657410348/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1069%2C3024%2C1701%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-31T12:25:41.150Z",
+      "checkedAt": "2026-12-31T19:59:57.289Z",
       "items": [
         {
+          "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "published": "2026-12-31T18:59:27.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "published": "2026-12-31T17:53:40.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "published": "2026-12-31T17:09:13.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+          "title": "Why has the US banned Chinese cars?",
+          "published": "2026-12-31T15:16:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-          "published": "2026-12-31T11:25:36.000Z",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "published": "2026-12-31T14:55:56.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-          "published": "2026-12-31T11:19:18.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "published": "2026-12-31T12:33:17.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
@@ -903,14 +924,14 @@
           "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
           "published": "2026-12-31T10:11:44.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
           "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
           "published": "2026-12-31T08:35:33.000Z",
           "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
@@ -927,13 +948,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "published": "2026-12-31T02:19:56.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
           "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
           "published": "2026-12-31T01:52:39.000Z",
@@ -946,27 +960,6 @@
           "published": "2026-12-31T01:16:09.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
-          "title": "The 'quiet' Indian films that made a mark in 2026",
-          "published": "2026-12-30T23:17:53.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "published": "2026-12-30T19:59:03.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "published": "2026-12-30T19:17:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
         }
       ]
     }
