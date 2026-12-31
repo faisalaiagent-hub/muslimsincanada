@@ -1947,6 +1947,33 @@
           "published": "2026-12-29T14:43:53.000Z"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31T06:53:15.144Z",
+      "items": [
+        {
+          "id": "6e49a5476e22",
+          "kind": "talk",
+          "title": "What are you still putting off until tomorrow?",
+          "summary": "Make time for a recent conversation from Dr. Yasir Qadhi. Watch on the official channel and explore the ideas for yourself.",
+          "url": "https://www.youtube.com/watch?v=Z-wRbeZPwZU",
+          "sourceId": "yasir",
+          "source": "Dr. Yasir Qadhi",
+          "image": "https://i.ytimg.com/vi/Z-wRbeZPwZU/hqdefault.jpg",
+          "published": "2026-12-30T12:02:56.000Z"
+        },
+        {
+          "id": "69a06e9f5c25",
+          "kind": "guide",
+          "title": "Find mosques and halal food near you",
+          "summary": "Use MIC’s area search and optional location to discover nearby places, starting in the GTA.",
+          "url": "/guides/find-mosques-halal-food-near-you",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/prayer-space.jpg"
+        }
+      ]
     }
   ]
 }
