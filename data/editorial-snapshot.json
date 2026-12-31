@@ -2,12 +2,12 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-30T19:44:20.720Z",
+      "checkedAt": "2026-12-31T12:25:37.005Z",
       "items": [
         {
           "id": "ikdKF2Bicn0",
           "title": "55 - Book of Prayer - [Hadith 587-604] - Mishkat al-Masabih - Shaykh Ilyas Patel",
-          "published": "2026-12-30T14:03:26.000Z",
+          "published": "2026-12-31T03:21:46.000Z",
           "url": "https://www.youtube.com/watch?v=ikdKF2Bicn0",
           "image": "https://i.ytimg.com/vi/ikdKF2Bicn0/hqdefault.jpg"
         },
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2026-12-30T19:44:20.829Z",
+      "checkedAt": "2026-12-31T12:25:37.326Z",
       "items": [
+        {
+          "id": "iV7yHaOtJZw",
+          "title": "The Message Waiting for Jesus for 1,400 Years | Dr. Omar Suleiman",
+          "published": "2026-12-31T00:00:39.000Z",
+          "url": "https://www.youtube.com/watch?v=iV7yHaOtJZw",
+          "image": "https://i.ytimg.com/vi/iV7yHaOtJZw/hqdefault.jpg"
+        },
         {
           "id": "bInYDcl99EA",
           "title": "What Jesus (as) Does When He RETURNS | Signs of the Hour Ep. 32 | Dr. Omar Suleiman",
@@ -159,78 +166,78 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2026-12-31T06:53:13.513Z",
+      "checkedAt": "2026-12-31T12:25:39.876Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/",
+          "title": "Lynchings, voter purges and India’s targeting of Muslims in 2026",
+          "published": "2026-12-31T10:49:43.000Z",
+          "url": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/04/AA-20240414-34267606-34267603-INDIAS_PRIME_MINISTER_NARENDRA_MODI.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/dozens-feared-dead-as-avalanche-buries-himalayan-village-in-kashmir/",
+          "title": "Dozens feared dead as avalanche buries Himalayan village in Kashmir",
+          "published": "2026-12-31T10:13:25.000Z",
+          "url": "https://www.muslimnetwork.tv/dozens-feared-dead-as-avalanche-buries-himalayan-village-in-kashmir/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-travelers_tw-1445512897-29826612.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/magnitude-6-8-earthquake-strikes-off-indonesias-east-java-province/",
+          "title": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java province",
+          "published": "2026-12-31T07:35:02.000Z",
+          "url": "https://www.muslimnetwork.tv/magnitude-6-8-earthquake-strikes-off-indonesias-east-java-province/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/earthquake.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye/",
+          "title": "23 killed, 25 injured as tour bus plunges off cliff in eastern Türkiye",
+          "published": "2026-12-31T07:29:43.000Z",
+          "url": "https://www.muslimnetwork.tv/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_e222a5789841c4cd9ed68444f01e0593.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/cia-assessment-challenges-trumps-claims-of-cuban-drone-threat-to-us/",
+          "title": "CIA assessment challenges Trump’s claims of Cuban drone threat to US",
+          "published": "2026-12-31T07:21:33.000Z",
+          "url": "https://www.muslimnetwork.tv/cia-assessment-challenges-trumps-claims-of-cuban-drone-threat-to-us/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260708-41927370-41927355-NATO_ANKARA_SUMMIT.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/azerbaijan-declares-2027-year-of-islamic-civilization/",
+          "title": "Azerbaijan declares 2027 Year of Islamic Civilization",
+          "published": "2026-12-31T06:58:57.000Z",
+          "url": "https://www.muslimnetwork.tv/azerbaijan-declares-2027-year-of-islamic-civilization/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/Ilham_Aliyev_and_Recep_Tayyip_Erdogan_attended_the_parade_dedicated_to_100th_anniversary_of_liberation_of_Baku_01.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/el-sayed-flagged-epstein-wag-the-dog-days-before-cuba-strike/",
+          "title": "El-Sayed flagged Epstein ‘wag the dog’ days before Cuba strike",
+          "published": "2026-12-31T06:53:43.000Z",
+          "url": "https://www.muslimnetwork.tv/el-sayed-flagged-epstein-wag-the-dog-days-before-cuba-strike/"
+        },
         {
           "id": "https://www.muslimnetwork.tv/mamdani-democrats-condemn-cuba-strikes-as-act-of-war/",
           "title": "Mamdani, Democrats condemn Cuba strikes as ‘act of war’",
           "published": "2026-12-31T06:51:51.000Z",
-          "url": "https://www.muslimnetwork.tv/mamdani-democrats-condemn-cuba-strikes-as-act-of-war/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/10/AA-20251024-39503613-39503583-MAMDANI_STANDS_FOR_JUSTICE_FOR_NEW_YORK_ATTORNEY_GENERAL_JAMES.jpg"
+          "url": "https://www.muslimnetwork.tv/mamdani-democrats-condemn-cuba-strikes-as-act-of-war/"
         },
         {
           "id": "https://www.muslimnetwork.tv/nikki-haley-questions-legality-of-trumps-cuba-strikes/",
           "title": "Nikki Haley questions legality of Trump’s Cuba strikes",
           "published": "2026-12-31T06:50:37.000Z",
-          "url": "https://www.muslimnetwork.tv/nikki-haley-questions-legality-of-trumps-cuba-strikes/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2023/03/AA-20230304-30469750-30469737-CPAC_2023_IN_MARYLAND-scaled.jpg"
+          "url": "https://www.muslimnetwork.tv/nikki-haley-questions-legality-of-trumps-cuba-strikes/"
         },
         {
           "id": "https://www.muslimnetwork.tv/democrats-ready-congressional-showdown-over-cuba-strikes/",
           "title": "Democrats ready congressional showdown over Cuba strikes",
           "published": "2026-12-31T06:48:52.000Z",
-          "url": "https://www.muslimnetwork.tv/democrats-ready-congressional-showdown-over-cuba-strikes/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261231-43496826-43496813-PROTEST_HELD_AGAINST_US_AIRSTRIKE_ON_CUBA_IN_WASHINGTON.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/mas-convention-marks-25-years-of-faith-and-muslim-leadership/",
-          "title": "MAS Convention marks 25 years of faith and Muslim leadership",
-          "published": "2026-12-31T06:45:38.000Z",
-          "url": "https://www.muslimnetwork.tv/mas-convention-marks-25-years-of-faith-and-muslim-leadership/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/images-36.jpeg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/van-hollen-presses-israel-to-free-detained-us-citizens/",
-          "title": "Van Hollen presses Israel to free detained US citizens",
-          "published": "2026-12-31T06:43:51.000Z",
-          "url": "https://www.muslimnetwork.tv/van-hollen-presses-israel-to-free-detained-us-citizens/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/HL7-HatemMohtaseb.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/trump-cabinet-officials-discuss-next-steps-on-iran/",
-          "title": "Trump, cabinet officials discuss next steps on Iran",
-          "published": "2026-12-31T06:40:59.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-cabinet-officials-discuss-next-steps-on-iran/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260922-42540837-42540830-US_PRESIDENT_TRUMP_ATTENDS_UNITED_NATIONS_GENERAL_ASSEMBLY_IN_NEW_YORK.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/israeli-forces-evict-palestinian-from-east-jerusalem-home/",
-          "title": "Israeli forces evict Palestinian from East Jerusalem home",
-          "published": "2026-12-31T06:38:13.000Z",
-          "url": "https://www.muslimnetwork.tv/israeli-forces-evict-palestinian-from-east-jerusalem-home/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/at-least-400-civilians-killed-in-israeli-strikes-on-residential-areas-in-iran-nyt/",
-          "title": "At least 400 civilians killed in Israeli strikes on residential areas in Iran: NYT",
-          "published": "2026-12-31T06:34:05.000Z",
-          "url": "https://www.muslimnetwork.tv/at-least-400-civilians-killed-in-israeli-strikes-on-residential-areas-in-iran-nyt/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/walking-the-talk-two-gta-teens-light-the-way-to-help-the-needy/",
-          "title": "Walking the Talk: Two GTA Teens Light the Way to Help the Needy.",
-          "published": "2026-12-30T22:58:15.000Z",
-          "url": "https://www.muslimnetwork.tv/walking-the-talk-two-gta-teens-light-the-way-to-help-the-needy/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/canadas-food-price-report-2027-presents-a-bleak-outlook/",
-          "title": "Canada’s Food Price Report 2027 Presents a Bleak Outlook.",
-          "published": "2026-12-30T22:55:16.000Z",
-          "url": "https://www.muslimnetwork.tv/canadas-food-price-report-2027-presents-a-bleak-outlook/"
+          "url": "https://www.muslimnetwork.tv/democrats-ready-congressional-showdown-over-cuba-strikes/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2026-12-31T06:53:14.729Z",
+      "checkedAt": "2026-12-31T12:25:40.901Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
@@ -304,8 +311,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-30T19:44:20.645Z",
+      "checkedAt": "2026-12-31T12:25:36.393Z",
       "items": [
+        {
+          "id": "OUqzm-BAp5o",
+          "title": "How Jerusalem’s Details Became Proof of the Prophet’s Night Journey",
+          "published": "2026-12-31T02:25:07.000Z",
+          "url": "https://www.youtube.com/watch?v=OUqzm-BAp5o",
+          "image": "https://i.ytimg.com/vi/OUqzm-BAp5o/hqdefault.jpg"
+        },
         {
           "id": "8YV02jdSye4",
           "title": "Ramadan Worship: Do Good Deeds and Check Hadith Sources",
@@ -403,19 +417,19 @@
           "published": "2026-12-19T02:28:42.000Z",
           "url": "https://www.youtube.com/watch?v=qXiVA1HcyGk",
           "image": "https://i.ytimg.com/vi/qXiVA1HcyGk/hqdefault.jpg"
-        },
-        {
-          "id": "U4aKQ7ARqvo",
-          "title": "What Does the Quran Teach Us About Jesus?",
-          "published": "2026-12-18T16:36:36.000Z",
-          "url": "https://www.youtube.com/watch?v=U4aKQ7ARqvo",
-          "image": "https://i.ytimg.com/vi/U4aKQ7ARqvo/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-30T19:44:20.934Z",
+      "checkedAt": "2026-12-31T12:25:37.848Z",
       "items": [
+        {
+          "id": "-6XXZPoRmxU",
+          "title": "Strike the sea. But you don’t split it.",
+          "published": "2026-12-31T12:08:27.000Z",
+          "url": "https://www.youtube.com/watch?v=-6XXZPoRmxU",
+          "image": "https://i.ytimg.com/vi/-6XXZPoRmxU/hqdefault.jpg"
+        },
         {
           "id": "MOzyqT-BMz8",
           "title": "Trapped at the sea, Musa  (ʿalayhi s-salām) said one line",
@@ -513,18 +527,11 @@
           "published": "2026-10-14T13:05:23.000Z",
           "url": "https://www.youtube.com/watch?v=fgPOkhK6CJk",
           "image": "https://i.ytimg.com/vi/fgPOkhK6CJk/hqdefault.jpg"
-        },
-        {
-          "id": "-sIP3KkWhM4",
-          "title": "The true happiness formula",
-          "published": "2026-10-14T12:21:26.000Z",
-          "url": "https://www.youtube.com/watch?v=-sIP3KkWhM4",
-          "image": "https://i.ytimg.com/vi/-sIP3KkWhM4/hqdefault.jpg"
         }
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-30T19:44:21.048Z",
+      "checkedAt": "2026-12-31T12:25:38.159Z",
       "items": [
         {
           "id": "Q2kVFjywwy4",
@@ -634,7 +641,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-30T19:44:21.107Z",
+      "checkedAt": "2026-12-31T12:25:38.169Z",
       "items": [
         {
           "id": "Z-wRbeZPwZU",
@@ -645,7 +652,7 @@
         },
         {
           "id": "fRzv-bbjZaI",
-          "title": "EVERYTHING Went Wrong This Year...",
+          "title": "How should a Muslim look back on 2026?",
           "published": "2026-12-28T17:00:08.000Z",
           "url": "https://www.youtube.com/watch?v=fRzv-bbjZaI",
           "image": "https://i.ytimg.com/vi/fRzv-bbjZaI/hqdefault.jpg"
@@ -744,8 +751,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2026-12-31T06:53:13.560Z",
+      "checkedAt": "2026-12-31T12:25:40.027Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516",
+          "title": "Unsafe ice conditions prompt warnings in parts of northern Ontario",
+          "published": "2026-12-31T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516",
+          "image": "https://i.cbc.ca/ais/1.6369635,1646220323000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/cbc-news-fifth-estate-most-read-stories-of-2026-9.7434785",
+          "title": "Some of our most-read original stories of 2026",
+          "published": "2026-12-31T09:00:07.000Z",
+          "url": "https://www.cbc.ca/news/canada/cbc-news-fifth-estate-most-read-stories-of-2026-9.7434785",
+          "image": "https://i.cbc.ca/ais/d1a2a45e-9e77-44a8-8c9c-2abb042a2363,1796084823341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/politics/canadian-politics-influencers-content-creators-9.7469765",
+          "title": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
+          "published": "2026-12-31T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/politics/canadian-politics-influencers-content-creators-9.7469765",
+          "image": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/british-columbia/300k-pokemon-card-theft-in-vancouver-showcases-skyrocketing-demand-for-collectibles-9.7477840",
           "title": "$300K Pokémon card theft in Vancouver showcases skyrocketing demand for collectibles",
@@ -829,53 +857,74 @@
           "published": "2026-12-30T17:39:04.000Z",
           "url": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278",
           "image": "https://i.cbc.ca/ais/b5bd99a3-9559-4b76-9641-70e2966373b8,1798657410348/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1069%2C3024%2C1701%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/newfoundland-labrador/lisa-zigler-obit-9.7476974",
-          "title": "Lisa Zigler, who helped legalize same-sex marriage in N.L., has died",
-          "published": "2026-12-30T16:44:36.000Z",
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/lisa-zigler-obit-9.7476974",
-          "image": "https://i.cbc.ca/ais/4904e116-52dd-49eb-8eb4-2d241f3988b1,1798631831618/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C87%2C640%2C360%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/mount-washington-ski-resort-injury-bc-chair-lift-9.7477103",
-          "title": "1 person injured after tree falls on chairlift at Vancouver Island ski resort",
-          "published": "2026-12-30T16:40:11.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/mount-washington-ski-resort-injury-bc-chair-lift-9.7477103",
-          "image": "https://i.cbc.ca/ais/b300381e-a5b3-47d8-944e-7115cefa033f,1798649082298/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C193%2C1536%2C864%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/sports/soccer/canada-soccer-men-team-of-year-2026-canadian-press-9.7477107",
-          "title": "Canada's men's World Cup squad is Canadian Press' top team for 2026 after historic run",
-          "published": "2026-12-30T15:51:48.000Z",
-          "url": "https://www.cbc.ca/sports/soccer/canada-soccer-men-team-of-year-2026-canadian-press-9.7477107",
-          "image": "https://i.cbc.ca/ais/98415a9e-e354-48d6-9908-8504b709868f,1798644593046/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2026-12-31T06:53:15.001Z",
+      "checkedAt": "2026-12-31T12:25:41.150Z",
       "items": [
         {
           "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "title": "New year ceasefire between Russia and Ukraine appears to hold",
-          "published": "2026-12-31T06:49:42.000Z",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "published": "2026-12-31T11:25:36.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "published": "2026-12-31T11:19:18.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "published": "2026-12-31T11:08:35.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
           "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "published": "2026-12-31T06:32:41.000Z",
+          "published": "2026-12-31T10:52:37.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+          "published": "2026-12-31T10:26:02.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "published": "2026-12-31T10:11:44.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "published": "2026-12-31T08:35:33.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
           "title": "Trump signs legislation to ban Chinese cars from US market",
-          "published": "2026-12-31T05:26:06.000Z",
+          "published": "2026-12-31T07:20:23.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+          "title": "Former Liberia vice-president ordered back to prison over drug charges",
+          "published": "2026-12-31T06:48:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
@@ -886,7 +935,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
           "published": "2026-12-31T01:52:39.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
@@ -918,48 +967,6 @@
           "published": "2026-12-30T19:17:46.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "published": "2026-12-30T18:49:24.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
-          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-          "published": "2026-12-30T18:02:06.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-          "published": "2026-12-30T17:50:01.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
-          "title": "Car leaves path of destruction in Colorado craft store crash",
-          "published": "2026-12-30T17:22:24.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd24/live/1d559760-0475-11f2-922a-7dfd0ce134df.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "published": "2026-12-30T16:27:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
-          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "published": "2026-12-30T16:12:12.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
         }
       ]
     }
