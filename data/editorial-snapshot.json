@@ -2,8 +2,15 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2026-12-31T19:59:51.786Z",
+      "checkedAt": "2027-01-01T12:54:16.996Z",
       "items": [
+        {
+          "id": "qRFhBbtCASs",
+          "title": "730 - Sura al-Shuʿaraʾ - 123- 136 - Seekers Complete Quran Tafsir - Shaykh Abdul-Rahim Reasat",
+          "published": "2026-12-31T21:17:19.000Z",
+          "url": "https://www.youtube.com/watch?v=qRFhBbtCASs",
+          "image": "https://i.ytimg.com/vi/qRFhBbtCASs/hqdefault.jpg"
+        },
         {
           "id": "ikdKF2Bicn0",
           "title": "55 - Book of Prayer - [Hadith 587-604] - Mishkat al-Masabih - Shaykh Ilyas Patel",
@@ -101,18 +108,11 @@
           "published": "2026-12-09T02:44:02.000Z",
           "url": "https://www.youtube.com/watch?v=rgs86lMrT9c",
           "image": "https://i.ytimg.com/vi/rgs86lMrT9c/hqdefault.jpg"
-        },
-        {
-          "id": "qpgt2ONR2Qs",
-          "title": "40 - Categories 57-59: Knowing Narrators Named After Others, Misleading Lineage Attributions",
-          "published": "2026-12-08T03:03:35.000Z",
-          "url": "https://www.youtube.com/watch?v=qpgt2ONR2Qs",
-          "image": "https://i.ytimg.com/vi/qpgt2ONR2Qs/hqdefault.jpg"
         }
       ]
     },
     "omar": {
-      "checkedAt": "2027-01-01T07:17:59.648Z",
+      "checkedAt": "2027-01-01T12:54:17.077Z",
       "items": [
         {
           "id": "k4kKgLABeA0",
@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2027-01-01T07:18:02.689Z",
+      "checkedAt": "2027-01-01T12:54:18.691Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/alcohol-drinkers-at-risk-of-a-deadly-condition-says-a-pivotal-new-study/",
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2027-01-01T07:18:05.128Z",
+      "checkedAt": "2027-01-01T12:54:19.104Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
@@ -304,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2026-12-31T19:59:51.577Z",
+      "checkedAt": "2027-01-01T12:54:16.909Z",
       "items": [
+        {
+          "id": "kQNXLjt8Yaw",
+          "title": "Laylat al-Qadr: Could It Occur Outside Ramadan?",
+          "published": "2027-01-01T02:23:43.000Z",
+          "url": "https://www.youtube.com/watch?v=kQNXLjt8Yaw",
+          "image": "https://i.ytimg.com/vi/kQNXLjt8Yaw/hqdefault.jpg"
+        },
         {
           "id": "EOUBxow1sxA",
           "title": "How Jerusalem’s Details Became Proof of the Prophet’s Night Journey",
@@ -403,19 +410,19 @@
           "published": "2026-12-21T16:52:30.000Z",
           "url": "https://www.youtube.com/watch?v=ydhAZSu-vYE",
           "image": "https://i.ytimg.com/vi/ydhAZSu-vYE/hqdefault.jpg"
-        },
-        {
-          "id": "mAa3OT9sDzY",
-          "title": "Jesus Speaks as a Child: The Quran’s Account of Mary",
-          "published": "2026-12-21T15:23:16.000Z",
-          "url": "https://www.youtube.com/watch?v=mAa3OT9sDzY",
-          "image": "https://i.ytimg.com/vi/mAa3OT9sDzY/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2026-12-31T19:59:52.188Z",
+      "checkedAt": "2027-01-01T12:54:17.256Z",
       "items": [
+        {
+          "id": "LqH7qoCYjZQ",
+          "title": "Overthinking is really under-feeling",
+          "published": "2027-01-01T12:20:37.000Z",
+          "url": "https://www.youtube.com/watch?v=LqH7qoCYjZQ",
+          "image": "https://i.ytimg.com/vi/LqH7qoCYjZQ/hqdefault.jpg"
+        },
         {
           "id": "-6XXZPoRmxU",
           "title": "Strike the sea. But you don’t split it.",
@@ -513,18 +520,11 @@
           "published": "2026-10-31T14:35:53.000Z",
           "url": "https://www.youtube.com/watch?v=15mYIFBrR7A",
           "image": "https://i.ytimg.com/vi/15mYIFBrR7A/hqdefault.jpg"
-        },
-        {
-          "id": "fgPOkhK6CJk",
-          "title": "The duniya deception",
-          "published": "2026-10-14T13:05:23.000Z",
-          "url": "https://www.youtube.com/watch?v=fgPOkhK6CJk",
-          "image": "https://i.ytimg.com/vi/fgPOkhK6CJk/hqdefault.jpg"
         }
       ]
     },
     "haifaa": {
-      "checkedAt": "2026-12-31T19:59:52.382Z",
+      "checkedAt": "2027-01-01T12:54:17.338Z",
       "items": [
         {
           "id": "Q2kVFjywwy4",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2026-12-31T19:59:52.583Z",
+      "checkedAt": "2027-01-01T12:54:17.482Z",
       "items": [
         {
           "id": "FXpMOcszNHo",
@@ -744,8 +744,22 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2027-01-01T07:18:03.020Z",
+      "checkedAt": "2027-01-01T12:54:18.871Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125",
+          "title": "New year, new tax measures: What to expect in 2027",
+          "published": "2027-01-01T09:01:15.000Z",
+          "url": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125",
+          "image": "https://i.cbc.ca/ais/37c18fb1-bda1-4a5d-967e-0c2dbdb04bfc,1797605044706/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C4891%2C2751%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971",
+          "title": "New Year's resolutions: What to do if you fail to achieve your 2027 goals",
+          "published": "2027-01-01T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971",
+          "image": "https://i.cbc.ca/ais/0a7523c9-8e27-4066-973c-7a5288902adc,1798794652474/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C612%2C7857%2C4419%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655",
           "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
@@ -836,26 +850,54 @@
           "published": "2026-12-30T20:58:15.000Z",
           "url": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468",
           "image": "https://i.cbc.ca/ais/bcb21c7b-bf6a-4f09-a905-6a1aa3f2845e,1798662271231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C6232%2C3505%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/london/canadian-man-dead-three-arrested-mexico-9.7476688",
-          "title": "Canadian found dead in Mexico remembered as intelligent, exuberant, with a passion for soccer",
-          "published": "2026-12-30T19:51:43.000Z",
-          "url": "https://www.cbc.ca/news/canada/london/canadian-man-dead-three-arrested-mexico-9.7476688",
-          "image": "https://i.cbc.ca/ais/1697b770-4154-4ceb-9e67-e633af2a1623,1798582877462/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1437%2C4284%2C2409%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392",
-          "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
-          "published": "2026-12-30T19:30:49.000Z",
-          "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392",
-          "image": "https://i.cbc.ca/ais/1.4093622,1717187830732/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C3000%2C1687%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2027-01-01T07:18:05.259Z",
+      "checkedAt": "2027-01-01T12:54:19.286Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "published": "2027-01-01T12:16:53.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+          "published": "2027-01-01T11:53:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+          "title": "In pictures: World rings in new year with spectacular celebrations",
+          "published": "2027-01-01T11:47:07.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "published": "2027-01-01T11:03:29.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "published": "2027-01-01T10:41:37.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "published": "2027-01-01T06:13:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
           "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -876,13 +918,6 @@
           "published": "2027-01-01T02:43:08.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "published": "2027-01-01T01:43:18.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
@@ -906,13 +941,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "published": "2026-12-31T21:46:27.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
           "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
           "published": "2026-12-31T21:12:28.000Z",
@@ -932,34 +960,6 @@
           "published": "2026-12-31T20:15:31.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
-          "title": "'This is no way to live': Cubans call for change after US strikes",
-          "published": "2026-12-31T17:51:20.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
-          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-          "published": "2026-12-31T17:09:13.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-          "title": "Why has the US banned Chinese cars?",
-          "published": "2026-12-31T15:16:36.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "published": "2026-12-31T12:33:17.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
         }
       ]
     }
