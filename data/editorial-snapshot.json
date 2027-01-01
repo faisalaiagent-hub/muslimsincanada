@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2027-01-01T12:54:16.996Z",
+      "checkedAt": "2027-01-01T20:06:12.664Z",
       "items": [
         {
           "id": "qRFhBbtCASs",
@@ -112,7 +112,7 @@
       ]
     },
     "omar": {
-      "checkedAt": "2027-01-01T12:54:17.077Z",
+      "checkedAt": "2027-01-01T20:06:12.751Z",
       "items": [
         {
           "id": "k4kKgLABeA0",
@@ -159,82 +159,82 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2027-01-01T12:54:18.691Z",
+      "checkedAt": "2027-01-01T20:06:14.501Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
+          "title": "India jails Muslim journalist for reporting on illegal Hindu shrine",
+          "published": "2027-01-01T13:34:58.000Z",
+          "url": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-6.34.33-PM.png"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/indias-christians-face-widespread-intimidation-in-bjp-ruled-states/",
+          "title": "India’s Christians face widespread intimidation in BJP-ruled states",
+          "published": "2027-01-01T13:33:20.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-christians-face-widespread-intimidation-in-bjp-ruled-states/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/pexels-jetkerim-15597018.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/indias-assam-eviction-campaign-displaces-over-3900-families-in-2026/",
+          "title": "India’s Assam eviction campaign displaces over 3,900 families in 2026",
+          "published": "2027-01-01T13:31:48.000Z",
+          "url": "https://www.muslimnetwork.tv/indias-assam-eviction-campaign-displaces-over-3900-families-in-2026/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/pexels-aman-habitat-644775769-21326865-1.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/india-records-32-anti-muslim-hate-incidents-in-seven-days/",
+          "title": "India records 32 anti-Muslim hate incidents in seven days",
+          "published": "2027-01-01T13:30:24.000Z",
+          "url": "https://www.muslimnetwork.tv/india-records-32-anti-muslim-hate-incidents-in-seven-days/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Rights-group-documents-hate-incidents-across-12-states-and-territories-with-no-police-action-reported-in-nearly-94-percent-of-cases.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/sri-lankan-muslims-oppose-who-nomination-of-forced-cremation-advocate/",
+          "title": "Sri Lankan Muslims oppose WHO nomination of forced cremation advocate",
+          "published": "2027-01-01T13:28:59.000Z",
+          "url": "https://www.muslimnetwork.tv/sri-lankan-muslims-oppose-who-nomination-of-forced-cremation-advocate/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Muslim-council-demands-withdrawal-of-Dr.-Anil-Jasinghes-nomination-over-his-role-in-enforcing-forced-cremations-of-Muslim-COVID-19-victims.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/hasina-linked-violence-kills-54-across-bangladesh-in-two-months/",
+          "title": "Hasina-linked violence kills 54 across Bangladesh in two months",
+          "published": "2027-01-01T13:26:33.000Z",
+          "url": "https://www.muslimnetwork.tv/hasina-linked-violence-kills-54-across-bangladesh-in-two-months/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261227-43469307-43469302-BANGLADESH_ARMY_PATROLS_BENAPOLE_BORDER_AMID_SHEIKH_HASINAS_POSSIBLE_RETURN.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/bangladesh-islamic-party-marches-against-indian-interference/",
+          "title": "Bangladesh Islamic party marches against Indian interference",
+          "published": "2027-01-01T13:24:55.000Z",
+          "url": "https://www.muslimnetwork.tv/bangladesh-islamic-party-marches-against-indian-interference/"
+        },
         {
           "id": "https://www.muslimnetwork.tv/alcohol-drinkers-at-risk-of-a-deadly-condition-says-a-pivotal-new-study/",
           "title": "“Alcohol Drinkers at Risk of a Deadly Condition,” says a Pivotal New Study",
           "published": "2026-12-31T23:29:06.000Z",
-          "url": "https://www.muslimnetwork.tv/alcohol-drinkers-at-risk-of-a-deadly-condition-says-a-pivotal-new-study/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-ketut-subiyanto-5055181.jpg"
+          "url": "https://www.muslimnetwork.tv/alcohol-drinkers-at-risk-of-a-deadly-condition-says-a-pivotal-new-study/"
         },
         {
           "id": "https://www.muslimnetwork.tv/wheres-the-snow-gta/",
           "title": "Where’s the Snow, GTA?",
           "published": "2026-12-31T23:26:39.000Z",
-          "url": "https://www.muslimnetwork.tv/wheres-the-snow-gta/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-analogfusion-11838414.jpg"
+          "url": "https://www.muslimnetwork.tv/wheres-the-snow-gta/"
         },
         {
           "id": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/",
           "title": "Lynchings, voter purges and India’s targeting of Muslims in 2026",
           "published": "2026-12-31T10:49:43.000Z",
-          "url": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2024/04/AA-20240414-34267606-34267603-INDIAS_PRIME_MINISTER_NARENDRA_MODI.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/dozens-feared-dead-as-avalanche-buries-himalayan-village-in-kashmir/",
-          "title": "Dozens feared dead as avalanche buries Himalayan village in Kashmir",
-          "published": "2026-12-31T10:13:25.000Z",
-          "url": "https://www.muslimnetwork.tv/dozens-feared-dead-as-avalanche-buries-himalayan-village-in-kashmir/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/pexels-travelers_tw-1445512897-29826612.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/magnitude-6-8-earthquake-strikes-off-indonesias-east-java-province/",
-          "title": "Magnitude 6.8 earthquake strikes off Indonesia’s East Java province",
-          "published": "2026-12-31T07:35:02.000Z",
-          "url": "https://www.muslimnetwork.tv/magnitude-6-8-earthquake-strikes-off-indonesias-east-java-province/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/earthquake.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye/",
-          "title": "23 killed, 25 injured as tour bus plunges off cliff in eastern Türkiye",
-          "published": "2026-12-31T07:29:43.000Z",
-          "url": "https://www.muslimnetwork.tv/23-killed-25-injured-as-tour-bus-plunges-off-cliff-in-eastern-turkiye/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/thumbs_b_c_e222a5789841c4cd9ed68444f01e0593.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/cia-assessment-challenges-trumps-claims-of-cuban-drone-threat-to-us/",
-          "title": "CIA assessment challenges Trump’s claims of Cuban drone threat to US",
-          "published": "2026-12-31T07:21:33.000Z",
-          "url": "https://www.muslimnetwork.tv/cia-assessment-challenges-trumps-claims-of-cuban-drone-threat-to-us/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/azerbaijan-declares-2027-year-of-islamic-civilization/",
-          "title": "Azerbaijan declares 2027 Year of Islamic Civilization",
-          "published": "2026-12-31T06:58:57.000Z",
-          "url": "https://www.muslimnetwork.tv/azerbaijan-declares-2027-year-of-islamic-civilization/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/el-sayed-flagged-epstein-wag-the-dog-days-before-cuba-strike/",
-          "title": "El-Sayed flagged Epstein ‘wag the dog’ days before Cuba strike",
-          "published": "2026-12-31T06:53:43.000Z",
-          "url": "https://www.muslimnetwork.tv/el-sayed-flagged-epstein-wag-the-dog-days-before-cuba-strike/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/mamdani-democrats-condemn-cuba-strikes-as-act-of-war/",
-          "title": "Mamdani, Democrats condemn Cuba strikes as ‘act of war’",
-          "published": "2026-12-31T06:51:51.000Z",
-          "url": "https://www.muslimnetwork.tv/mamdani-democrats-condemn-cuba-strikes-as-act-of-war/"
+          "url": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2027-01-01T12:54:19.104Z",
+      "checkedAt": "2027-01-01T20:06:21.269Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
-          "title": "Wolves against the Bear: Remembering Chechnya’s 1990s Independence War",
+          "title": "Wolves Against The Bear: Remembering Chechnya’s 1990s Independence War",
           "published": "2026-12-30T15:31:00.000Z",
           "url": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
           "image": "https://muslimmatters.org/wp-content/uploads/khasbulatov-yeltsin-300x169.jpg"
@@ -304,8 +304,15 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2027-01-01T12:54:16.909Z",
+      "checkedAt": "2027-01-01T20:06:12.494Z",
       "items": [
+        {
+          "id": "3flJ2mr-KtU",
+          "title": "From 50 Prayers to 5: The Night Journey’s Remarkable Story",
+          "published": "2027-01-01T16:21:17.000Z",
+          "url": "https://www.youtube.com/watch?v=3flJ2mr-KtU",
+          "image": "https://i.ytimg.com/vi/3flJ2mr-KtU/hqdefault.jpg"
+        },
         {
           "id": "kQNXLjt8Yaw",
           "title": "Laylat al-Qadr: Could It Occur Outside Ramadan?",
@@ -403,18 +410,11 @@
           "published": "2026-12-21T19:22:19.000Z",
           "url": "https://www.youtube.com/watch?v=r-7KMp-UuB4",
           "image": "https://i.ytimg.com/vi/r-7KMp-UuB4/hqdefault.jpg"
-        },
-        {
-          "id": "ydhAZSu-vYE",
-          "title": "Celebrating 25 Years of Let the Quran Speak! Our Journey, Our Memories & What’s Next",
-          "published": "2026-12-21T16:52:30.000Z",
-          "url": "https://www.youtube.com/watch?v=ydhAZSu-vYE",
-          "image": "https://i.ytimg.com/vi/ydhAZSu-vYE/hqdefault.jpg"
         }
       ]
     },
     "yasmin": {
-      "checkedAt": "2027-01-01T12:54:17.256Z",
+      "checkedAt": "2027-01-01T20:06:12.870Z",
       "items": [
         {
           "id": "LqH7qoCYjZQ",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2027-01-01T12:54:17.338Z",
+      "checkedAt": "2027-01-01T20:06:12.959Z",
       "items": [
         {
           "id": "Q2kVFjywwy4",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2027-01-01T12:54:17.482Z",
+      "checkedAt": "2027-01-01T20:06:13.056Z",
       "items": [
         {
           "id": "FXpMOcszNHo",
@@ -744,8 +744,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2027-01-01T12:54:18.871Z",
+      "checkedAt": "2027-01-01T20:06:14.649Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988",
+          "title": "57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP",
+          "published": "2027-01-01T18:39:41.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988",
+          "image": "https://i.cbc.ca/ais/14c7083f-93b8-40eb-b8b3-3eeed1727774,1798830052049/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C281%2C3000%2C1687%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/missing-cat-la-broquerie-9.7478933",
+          "title": "Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays",
+          "published": "2027-01-01T18:30:46.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/missing-cat-la-broquerie-9.7478933",
+          "image": "https://i.cbc.ca/ais/48ed173a-95d3-4958-8297-c0b803171103,1798824309634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C7%2C639%2C359%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954",
+          "title": "Zebra on the loose in Hamilton, public should keep distance: police",
+          "published": "2027-01-01T17:22:40.000Z",
+          "url": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954",
+          "image": "https://i.cbc.ca/ais/1.3416063,1453499387000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C817%2C459%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125",
           "title": "New year, new tax measures: What to expect in 2027",
@@ -779,7 +800,7 @@
           "title": "Musicians push plane after brake ices up during northern Ontario stopover",
           "published": "2026-12-31T16:46:49.000Z",
           "url": "https://www.cbc.ca/news/canada/manitoba/frozen-brake-airplane-northern-ontario-9.7477961",
-          "image": "https://i.cbc.ca/ais/e2c5a26c-0301-4df9-9a51-5014acaf504d,1798735483406/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C484%2C272%29%3B"
+          "image": "https://i.cbc.ca/ais/e2c5a26c-0301-4df9-9a51-5014acaf504d,1798820591845/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C484%2C272%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535",
@@ -817,13 +838,6 @@
           "image": "https://i.cbc.ca/ais/160a75d3-fd3a-4d6e-b53f-07c52fdfcb60,1798687782300/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         },
         {
-          "id": "https://www.cbc.ca/news/canada/toronto/boxing-day-square-one-crowd-9.7477386",
-          "title": "Boxing Day disturbance at Toronto-area mall raises questions about mall crowd control",
-          "published": "2026-12-31T00:39:35.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/boxing-day-square-one-crowd-9.7477386",
-          "image": "https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798677201431/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C109%2C480%2C270%29%3B"
-        },
-        {
           "id": "https://www.cbc.ca/news/canada/montreal/quebec-suspected-femicide-ankle-monitor-release-9.7477544",
           "title": "Quebec man suspected of killing ex-partner was wearing ankle monitor",
           "published": "2026-12-30T23:54:59.000Z",
@@ -836,39 +850,81 @@
           "published": "2026-12-30T22:10:15.000Z",
           "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-couple-fraud-reimbursed-steinbach-credit-union-9.7477495",
           "image": "https://i.cbc.ca/ais/b90b44c5-bc3d-414b-b6b4-e32e3d4dd3aa,1798663552309/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C584%2C5712%2C3213%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515",
-          "title": "Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS",
-          "published": "2026-12-30T21:17:12.000Z",
-          "url": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515",
-          "image": "https://i.cbc.ca/ais/aef543ef-8eae-4674-aaea-dfb275a49567,1798663577208/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468",
-          "title": "Toronto's wait for measurable snow is now the longest on record",
-          "published": "2026-12-30T20:58:15.000Z",
-          "url": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468",
-          "image": "https://i.cbc.ca/ais/bcb21c7b-bf6a-4f09-a905-6a1aa3f2845e,1798662271231/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C6232%2C3505%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2027-01-01T12:54:19.286Z",
+      "checkedAt": "2027-01-01T20:06:21.408Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+          "title": "Truck explosion in New York City injures eight people",
+          "published": "2027-01-01T19:12:43.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "published": "2027-01-01T19:10:11.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "published": "2027-01-01T18:18:02.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "published": "2027-01-01T17:37:50.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "published": "2027-01-01T17:12:38.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "title": "Powerful storm threatens second tornado near Los Angeles",
+          "published": "2027-01-01T16:37:30.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "published": "2027-01-01T16:22:45.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "published": "2027-01-01T15:21:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
+          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+          "published": "2027-01-01T14:39:55.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
+        },
         {
           "id": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
           "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
           "published": "2027-01-01T12:16:53.000Z",
           "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "published": "2027-01-01T11:53:42.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
@@ -878,39 +934,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-          "published": "2027-01-01T11:03:29.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "published": "2027-01-01T10:41:37.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "published": "2027-01-01T06:13:43.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
           "title": "Trump raises US auto tariffs on Canada in trade war escalation",
           "published": "2027-01-01T04:10:27.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "published": "2027-01-01T02:52:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
@@ -932,34 +960,6 @@
           "published": "2027-01-01T00:38:44.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
-          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-          "published": "2026-12-31T22:01:34.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "published": "2026-12-31T21:12:28.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-          "title": "'The toughest year for Cubans' - BBC reports from Havana",
-          "published": "2026-12-31T21:09:02.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "published": "2026-12-31T20:15:31.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
         }
       ]
     }
