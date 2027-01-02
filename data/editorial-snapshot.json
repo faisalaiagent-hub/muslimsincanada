@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2027-01-01T20:06:12.664Z",
+      "checkedAt": "2027-01-02T11:34:14.509Z",
       "items": [
         {
           "id": "qRFhBbtCASs",
@@ -112,8 +112,15 @@
       ]
     },
     "omar": {
-      "checkedAt": "2027-01-01T20:06:12.751Z",
+      "checkedAt": "2027-01-02T11:34:14.752Z",
       "items": [
+        {
+          "id": "dquxG4m5tio",
+          "title": "“I Am A Key. I Am A Door.” But To What? | NEW Lecture by Dr. Omar Suleiman at MASCON26",
+          "published": "2027-01-02T01:44:03.000Z",
+          "url": "https://www.youtube.com/watch?v=dquxG4m5tio",
+          "image": "https://i.ytimg.com/vi/dquxG4m5tio/hqdefault.jpg"
+        },
         {
           "id": "k4kKgLABeA0",
           "title": "Ramadan 2027: An Unexpected Guest on Dr. Omar Suleiman’s Set",
@@ -137,100 +144,93 @@
         },
         {
           "id": "Nh3-mz16AYs",
-          "title": "How Do I Know the Qur’an Is From Allah? | Surah As-Sajdah Ep. 4 | Dr. Omar Suleiman",
+          "title": "Could the Prophet ﷺ Have Made Up The Qur’an? | Surah As-Sajdah Ep. 4 | Dr. Omar Suleiman",
           "published": "2026-12-28T15:15:10.000Z",
           "url": "https://www.youtube.com/watch?v=Nh3-mz16AYs",
           "image": "https://i.ytimg.com/vi/Nh3-mz16AYs/hqdefault.jpg"
         },
         {
           "id": "iV8Et_zGgTs",
-          "title": "Do What NO ONE Else Wants To Do | LATEST Khutbah by Dr. Omar Suleiman at MASCON26",
+          "title": "The One Trait Shared by Those Promised Jannah | LATEST Khutbah by Dr. Omar Suleiman at MASCON26",
           "published": "2026-12-26T18:00:07.000Z",
           "url": "https://www.youtube.com/watch?v=iV8Et_zGgTs",
           "image": "https://i.ytimg.com/vi/iV8Et_zGgTs/hqdefault.jpg"
-        },
-        {
-          "id": "KO07Smly3kU",
-          "title": "Are You Ready For Dajjal’s Test? | Signs of the Hour Ep. 31 | Dr. Omar Suleiman",
-          "published": "2026-12-22T16:00:06.000Z",
-          "url": "https://www.youtube.com/watch?v=KO07Smly3kU",
-          "image": "https://i.ytimg.com/vi/KO07Smly3kU/hqdefault.jpg"
         }
       ]
     },
     "muslim-network": {
-      "checkedAt": "2027-01-02T06:48:33.383Z",
+      "checkedAt": "2027-01-02T11:34:16.570Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/india-pakistan-exchange-lists-of-prisoners-amid-repatriation-calls/",
+          "title": "India, Pakistan exchange lists of prisoners amid repatriation calls",
+          "published": "2027-01-02T11:25:04.000Z",
+          "url": "https://www.muslimnetwork.tv/india-pakistan-exchange-lists-of-prisoners-amid-repatriation-calls/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/pexels-tami-31552076.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/",
+          "title": "Trump shares map showing strikes on 159 targets across 27 locations in Iran",
+          "published": "2027-01-02T10:14:06.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261005-42660493-42660489-PRESIDENT_TRUMP_DEPARTS_WHITE_HOUSE_FOR_NEBRASKA_MIDTERM_CAMPAIGN_RALLY.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/two-missiles-strike-us-embassy-in-saudi-capital-riyadh/",
+          "title": "Two missiles strike US Embassy in Saudi capital Riyadh",
+          "published": "2027-01-02T08:28:14.000Z",
+          "url": "https://www.muslimnetwork.tv/two-missiles-strike-us-embassy-in-saudi-capital-riyadh/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260724-42058544-42058542-ZOLFAGHAR_AND_QADR_MISSILES_PLACED_IN_TEHRANS_AZADI_SQUARE.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/israels-arab-joint-list-denounces-gaza-killings-calls-for-end-to-attacks/",
+          "title": "Israel’s Arab Joint List denounces Gaza killings, calls for end to attacks",
+          "published": "2027-01-02T08:04:54.000Z",
+          "url": "https://www.muslimnetwork.tv/israels-arab-joint-list-denounces-gaza-killings-calls-for-end-to-attacks/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261117-43108296-43108270-DISPLACED_PALESTINIANS_STRUGGLE_TO_KEEP_WARM_AMID_DESTRUCTION_IN_JABALIA.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/gaza-new-year-death-toll-rises-to-20-as-israeli-attacks-continue-despite-ceasefire/",
+          "title": "Gaza New Year death toll rises to 20 as Israeli attacks continue despite ceasefire",
+          "published": "2027-01-02T08:03:32.000Z",
+          "url": "https://www.muslimnetwork.tv/gaza-new-year-death-toll-rises-to-20-as-israeli-attacks-continue-despite-ceasefire/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260927-42584536-42584525-FUNERAL_CEREMONY_OF_EIGHTYEAROLD_PALESTINIAN_CHILD_KILLED_IN_ISRAELI_ATTACK_IN_GAZA.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/iran-expands-retaliatory-strikes-across-middle-east-targeting-at-least-7-countries/",
+          "title": "Iran expands retaliatory strikes across Middle East, targeting at least 7 countries",
+          "published": "2027-01-02T08:00:03.000Z",
+          "url": "https://www.muslimnetwork.tv/iran-expands-retaliatory-strikes-across-middle-east-targeting-at-least-7-countries/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260719-42014401-42014396-DAMAGE_CAUSED_BY_US_STRIKES_IN_IRANS_HORMOZGAN_PROVINCE.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/iaea-seeks-clarification-from-iran-over-reported-strike-on-nuclear-facility/",
+          "title": "IAEA seeks clarification from Iran over reported strike on nuclear facility",
+          "published": "2027-01-02T07:58:49.000Z",
+          "url": "https://www.muslimnetwork.tv/iaea-seeks-clarification-from-iran-over-reported-strike-on-nuclear-facility/"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/us-israel-reignite-war-on-iran-targeting-supreme-leader/",
+          "title": "US, Israel reignite war on Iran, targeting supreme leader",
+          "published": "2027-01-02T07:57:26.000Z",
+          "url": "https://www.muslimnetwork.tv/us-israel-reignite-war-on-iran-targeting-supreme-leader/"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/asia-pacific-leaders-urge-restraint-as-us-israeli-strikes-on-iran-reignite-regional-escalation/",
+          "title": "Asia-Pacific leaders urge restraint as US-Israeli strikes on Iran reignite regional escalation",
+          "published": "2027-01-02T07:54:23.000Z",
+          "url": "https://www.muslimnetwork.tv/asia-pacific-leaders-urge-restraint-as-us-israeli-strikes-on-iran-reignite-regional-escalation/"
+        },
         {
           "id": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
           "title": "India jails Muslim journalist for reporting on illegal Hindu shrine",
           "published": "2027-01-01T13:34:58.000Z",
-          "url": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-6.34.33-PM.png"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/indias-christians-face-widespread-intimidation-in-bjp-ruled-states/",
-          "title": "India’s Christians face widespread intimidation in BJP-ruled states",
-          "published": "2027-01-01T13:33:20.000Z",
-          "url": "https://www.muslimnetwork.tv/indias-christians-face-widespread-intimidation-in-bjp-ruled-states/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/pexels-jetkerim-15597018.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/indias-assam-eviction-campaign-displaces-over-3900-families-in-2026/",
-          "title": "India’s Assam eviction campaign displaces over 3,900 families in 2026",
-          "published": "2027-01-01T13:31:48.000Z",
-          "url": "https://www.muslimnetwork.tv/indias-assam-eviction-campaign-displaces-over-3900-families-in-2026/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/pexels-aman-habitat-644775769-21326865-1.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/india-records-32-anti-muslim-hate-incidents-in-seven-days/",
-          "title": "India records 32 anti-Muslim hate incidents in seven days",
-          "published": "2027-01-01T13:30:24.000Z",
-          "url": "https://www.muslimnetwork.tv/india-records-32-anti-muslim-hate-incidents-in-seven-days/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Rights-group-documents-hate-incidents-across-12-states-and-territories-with-no-police-action-reported-in-nearly-94-percent-of-cases.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/sri-lankan-muslims-oppose-who-nomination-of-forced-cremation-advocate/",
-          "title": "Sri Lankan Muslims oppose WHO nomination of forced cremation advocate",
-          "published": "2027-01-01T13:28:59.000Z",
-          "url": "https://www.muslimnetwork.tv/sri-lankan-muslims-oppose-who-nomination-of-forced-cremation-advocate/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Muslim-council-demands-withdrawal-of-Dr.-Anil-Jasinghes-nomination-over-his-role-in-enforcing-forced-cremations-of-Muslim-COVID-19-victims.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/hasina-linked-violence-kills-54-across-bangladesh-in-two-months/",
-          "title": "Hasina-linked violence kills 54 across Bangladesh in two months",
-          "published": "2027-01-01T13:26:33.000Z",
-          "url": "https://www.muslimnetwork.tv/hasina-linked-violence-kills-54-across-bangladesh-in-two-months/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/12/AA-20261227-43469307-43469302-BANGLADESH_ARMY_PATROLS_BENAPOLE_BORDER_AMID_SHEIKH_HASINAS_POSSIBLE_RETURN.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/bangladesh-islamic-party-marches-against-indian-interference/",
-          "title": "Bangladesh Islamic party marches against Indian interference",
-          "published": "2027-01-01T13:24:55.000Z",
-          "url": "https://www.muslimnetwork.tv/bangladesh-islamic-party-marches-against-indian-interference/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/alcohol-drinkers-at-risk-of-a-deadly-condition-says-a-pivotal-new-study/",
-          "title": "“Alcohol Drinkers at Risk of a Deadly Condition,” says a Pivotal New Study",
-          "published": "2026-12-31T23:29:06.000Z",
-          "url": "https://www.muslimnetwork.tv/alcohol-drinkers-at-risk-of-a-deadly-condition-says-a-pivotal-new-study/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/wheres-the-snow-gta/",
-          "title": "Where’s the Snow, GTA?",
-          "published": "2026-12-31T23:26:39.000Z",
-          "url": "https://www.muslimnetwork.tv/wheres-the-snow-gta/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/",
-          "title": "Lynchings, voter purges and India’s targeting of Muslims in 2026",
-          "published": "2026-12-31T10:49:43.000Z",
-          "url": "https://www.muslimnetwork.tv/lynchings-voter-purges-and-indias-targeting-of-muslims-in-2026/"
+          "url": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2027-01-02T06:48:35.015Z",
+      "checkedAt": "2027-01-02T11:34:17.445Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2027-01-01T20:06:12.494Z",
+      "checkedAt": "2027-01-02T11:34:13.896Z",
       "items": [
         {
           "id": "3flJ2mr-KtU",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2027-01-01T20:06:12.870Z",
+      "checkedAt": "2027-01-02T11:34:15.377Z",
       "items": [
         {
           "id": "LqH7qoCYjZQ",
@@ -524,8 +524,15 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2027-01-01T20:06:12.959Z",
+      "checkedAt": "2027-01-02T11:34:15.567Z",
       "items": [
+        {
+          "id": "YQNViG9XQdo",
+          "title": "Rectify your relationship with Allah this New Year",
+          "published": "2027-01-01T20:04:27.000Z",
+          "url": "https://www.youtube.com/watch?v=YQNViG9XQdo",
+          "image": "https://i.ytimg.com/vi/YQNViG9XQdo/hqdefault.jpg"
+        },
         {
           "id": "Q2kVFjywwy4",
           "title": "Balancing a Career with Islamic Studies",
@@ -623,19 +630,19 @@
           "published": "2026-12-06T15:07:22.000Z",
           "url": "https://www.youtube.com/watch?v=FX0AWk-6W9A",
           "image": "https://i.ytimg.com/vi/FX0AWk-6W9A/hqdefault.jpg"
-        },
-        {
-          "id": "zXyCCQbQrfo",
-          "title": "The beauty of study from women to women",
-          "published": "2026-12-05T15:07:15.000Z",
-          "url": "https://www.youtube.com/watch?v=zXyCCQbQrfo",
-          "image": "https://i.ytimg.com/vi/zXyCCQbQrfo/hqdefault.jpg"
         }
       ]
     },
     "yasir": {
-      "checkedAt": "2027-01-01T20:06:13.056Z",
+      "checkedAt": "2027-01-02T11:34:15.576Z",
       "items": [
+        {
+          "id": "8AThRUxoZL4",
+          "title": "Are you ready to meet Allah?",
+          "published": "2027-01-01T21:22:50.000Z",
+          "url": "https://www.youtube.com/watch?v=8AThRUxoZL4",
+          "image": "https://i.ytimg.com/vi/8AThRUxoZL4/hqdefault.jpg"
+        },
         {
           "id": "FXpMOcszNHo",
           "title": "The Khilafah Debate: 3 Questions We Need to Answer",
@@ -733,19 +740,19 @@
           "published": "2026-12-17T18:30:15.000Z",
           "url": "https://www.youtube.com/watch?v=ea7vXZI-KuE",
           "image": "https://i.ytimg.com/vi/ea7vXZI-KuE/hqdefault.jpg"
-        },
-        {
-          "id": "6VAHNa6011o",
-          "title": "Blessing or Curse?",
-          "published": "2026-12-14T17:00:08.000Z",
-          "url": "https://www.youtube.com/watch?v=6VAHNa6011o",
-          "image": "https://i.ytimg.com/vi/6VAHNa6011o/hqdefault.jpg"
         }
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2027-01-02T06:48:33.538Z",
+      "checkedAt": "2027-01-02T11:34:16.668Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/sports/hockey/canada-promotes-maddox-schultz-top-power-play-unit-9.7479104",
+          "title": "Canada moves Maddox Schultz to top power-play unit ahead of world junior quarterfinal vs. Slovakia",
+          "published": "2027-01-02T00:25:45.000Z",
+          "url": "https://www.cbc.ca/sports/hockey/canada-promotes-maddox-schultz-top-power-play-unit-9.7479104",
+          "image": "https://i.cbc.ca/ais/e1062758-9e46-4939-956d-4713ac2d85c1,1798849467168/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C676%2C6500%2C3656%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/news/canada/new-brunswick/firefighters-injured-fireworks-display-blacks-harbour-9.7478980",
           "title": "'Small explosion' injures 2 firefighters at Black's Harbour fireworks show, says chief",
@@ -843,29 +850,43 @@
           "published": "2026-12-31T09:00:00.000Z",
           "url": "https://www.cbc.ca/news/politics/canadian-politics-influencers-content-creators-9.7469765",
           "image": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/british-columbia/300k-pokemon-card-theft-in-vancouver-showcases-skyrocketing-demand-for-collectibles-9.7477840",
-          "title": "$300K Pokémon card theft in Vancouver showcases skyrocketing demand for collectibles",
-          "published": "2026-12-31T04:04:39.000Z",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/300k-pokemon-card-theft-in-vancouver-showcases-skyrocketing-demand-for-collectibles-9.7477840",
-          "image": "https://i.cbc.ca/ais/160a75d3-fd3a-4d6e-b53f-07c52fdfcb60,1798687782300/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2027-01-02T06:48:35.255Z",
+      "checkedAt": "2027-01-02T11:34:17.486Z",
       "items": [
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+          "title": "Why have the US and Israel launched fresh strikes on Iran?",
+          "published": "2027-01-02T11:15:04.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png"
+        },
         {
           "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
           "title": "What we know about US and Israel's latest strikes on Iran",
-          "published": "2027-01-02T06:21:36.000Z",
+          "published": "2027-01-02T11:13:58.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
+          "title": "Smokejumping and other unusual career paths to new US Congress",
+          "published": "2027-01-02T08:45:58.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "published": "2027-01-02T06:53:12.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
-          "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
           "published": "2027-01-02T06:01:22.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg"
@@ -892,6 +913,20 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o",
+          "title": "How Pepsi lost its fizz in the soda wars",
+          "published": "2027-01-02T01:07:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "published": "2027-01-01T22:23:24.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ead6/live/a381fb50-04f5-11f2-b114-f7f97bf34b2c.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
           "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "published": "2027-01-01T22:20:53.000Z",
@@ -906,6 +941,13 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
         },
         {
+          "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+          "title": "Truck explosion in New York City injures eight people",
+          "published": "2027-01-01T20:38:39.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
+        },
+        {
           "id": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
           "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
           "published": "2027-01-01T19:52:32.000Z",
@@ -918,48 +960,6 @@
           "published": "2027-01-01T18:18:02.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "published": "2027-01-01T17:37:50.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
-          "title": "Inside Havana shipyard targeted by US strikes",
-          "published": "2027-01-01T17:12:38.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-          "published": "2027-01-01T15:21:46.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
-          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-          "published": "2027-01-01T14:39:55.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
-          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-          "published": "2027-01-01T12:16:53.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-          "published": "2027-01-01T01:08:55.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
         }
       ]
     }
