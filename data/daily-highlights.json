@@ -2002,6 +2002,33 @@
           "published": "2026-12-31T23:29:06.000Z"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T06:48:35.370Z",
+      "items": [
+        {
+          "id": "6097f1463e89",
+          "kind": "news",
+          "title": "India jails Muslim journalist for reporting on illegal Hindu shrine",
+          "summary": "A recent headline from Muslim Network TV. Follow the original reporting for the full story and context.",
+          "url": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
+          "sourceId": "muslim-network",
+          "source": "Muslim Network TV",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-6.34.33-PM.png",
+          "published": "2027-01-01T13:34:58.000Z"
+        },
+        {
+          "id": "5a7ad270d01b",
+          "kind": "guide",
+          "title": "Give your skills and small business a community home",
+          "summary": "A practical guide to creating a community marketplace offering and what happens after you submit it.",
+          "url": "/guides/share-your-business-on-mic",
+          "sourceId": "mic",
+          "source": "Muslims in Canada",
+          "image": "/media/shared-table.jpg"
+        }
+      ]
     }
   ]
 }

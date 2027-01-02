@@ -159,7 +159,7 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2027-01-01T20:06:14.501Z",
+      "checkedAt": "2027-01-02T06:48:33.383Z",
       "items": [
         {
           "id": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
@@ -230,7 +230,7 @@
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2027-01-01T20:06:21.269Z",
+      "checkedAt": "2027-01-02T06:48:35.015Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
@@ -744,11 +744,18 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2027-01-01T20:06:14.649Z",
+      "checkedAt": "2027-01-02T06:48:33.538Z",
       "items": [
         {
+          "id": "https://www.cbc.ca/news/canada/new-brunswick/firefighters-injured-fireworks-display-blacks-harbour-9.7478980",
+          "title": "'Small explosion' injures 2 firefighters at Black's Harbour fireworks show, says chief",
+          "published": "2027-01-01T19:17:13.000Z",
+          "url": "https://www.cbc.ca/news/canada/new-brunswick/firefighters-injured-fireworks-display-blacks-harbour-9.7478980",
+          "image": "https://i.cbc.ca/ais/5e54ce73-a329-4ea6-ae40-b19b81351e24,1798827547297/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C67%2C720%2C405%29%3B"
+        },
+        {
           "id": "https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988",
-          "title": "57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP",
+          "title": "57 signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP",
           "published": "2027-01-01T18:39:41.000Z",
           "url": "https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988",
           "image": "https://i.cbc.ca/ais/14c7083f-93b8-40eb-b8b3-3eeed1727774,1798830052049/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C281%2C3000%2C1687%29%3B"
@@ -762,10 +769,17 @@
         },
         {
           "id": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954",
-          "title": "Zebra on the loose in Hamilton, public should keep distance: police",
+          "title": "Baby zebra on the loose near Hamilton has been found, police say",
           "published": "2027-01-01T17:22:40.000Z",
           "url": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954",
-          "image": "https://i.cbc.ca/ais/1.3416063,1453499387000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C817%2C459%29%3B"
+          "image": "https://i.cbc.ca/ais/220fc323-8b96-4d42-bf8c-1f2904cad3e4,1798840916162/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1002%2C1034%2C581%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/edmonton/alta-manhunt-9.7478887",
+          "title": "Suspect in northern Alberta shootings arrested in Edmonton following RCMP manhunt",
+          "published": "2027-01-01T15:58:58.000Z",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alta-manhunt-9.7478887",
+          "image": "https://i.cbc.ca/ais/1.6581042,1798588213786/full/max/0/default.jpg?im=Crop%2Crect%3D%28119%2C1%2C680%2C382%29%3B"
         },
         {
           "id": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125",
@@ -836,39 +850,67 @@
           "published": "2026-12-31T04:04:39.000Z",
           "url": "https://www.cbc.ca/news/canada/british-columbia/300k-pokemon-card-theft-in-vancouver-showcases-skyrocketing-demand-for-collectibles-9.7477840",
           "image": "https://i.cbc.ca/ais/160a75d3-fd3a-4d6e-b53f-07c52fdfcb60,1798687782300/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/montreal/quebec-suspected-femicide-ankle-monitor-release-9.7477544",
-          "title": "Quebec man suspected of killing ex-partner was wearing ankle monitor",
-          "published": "2026-12-30T23:54:59.000Z",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-suspected-femicide-ankle-monitor-release-9.7477544",
-          "image": "https://i.cbc.ca/ais/5134b059-33dd-4552-b144-c5beb753cf37,1785524393109/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C212%2C4071%2C2289%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/manitoba/winnipeg-couple-fraud-reimbursed-steinbach-credit-union-9.7477495",
-          "title": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
-          "published": "2026-12-30T22:10:15.000Z",
-          "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-couple-fraud-reimbursed-steinbach-credit-union-9.7477495",
-          "image": "https://i.cbc.ca/ais/b90b44c5-bc3d-414b-b6b4-e32e3d4dd3aa,1798663552309/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C584%2C5712%2C3213%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2027-01-01T20:06:21.408Z",
+      "checkedAt": "2027-01-02T06:48:35.255Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
-          "title": "Truck explosion in New York City injures eight people",
-          "published": "2027-01-01T19:12:43.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "published": "2027-01-02T06:21:36.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-          "published": "2027-01-01T19:10:11.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg"
+          "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+          "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+          "published": "2027-01-02T06:01:22.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "published": "2027-01-02T03:28:53.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+          "published": "2027-01-02T02:33:52.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+          "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+          "published": "2027-01-02T01:47:25.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "published": "2027-01-01T22:20:53.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "published": "2027-01-01T21:48:47.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "published": "2027-01-01T19:52:32.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
@@ -892,20 +934,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-          "title": "Powerful storm threatens second tornado near Los Angeles",
-          "published": "2027-01-01T16:37:30.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-          "published": "2027-01-01T16:22:45.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
           "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
           "published": "2027-01-01T15:21:46.000Z",
@@ -927,39 +955,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "published": "2027-01-01T11:47:07.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "published": "2027-01-01T04:10:27.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "published": "2027-01-01T02:43:08.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
           "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
           "published": "2027-01-01T01:08:55.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
-          "title": "South Africans turn to drones to help tackle sky-high crime rate",
-          "published": "2027-01-01T00:38:44.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg"
         }
       ]
     }
