@@ -2,7 +2,7 @@
   "version": 1,
   "sources": {
     "seekers": {
-      "checkedAt": "2027-01-02T11:34:14.509Z",
+      "checkedAt": "2027-01-02T18:35:54.505Z",
       "items": [
         {
           "id": "qRFhBbtCASs",
@@ -112,11 +112,11 @@
       ]
     },
     "omar": {
-      "checkedAt": "2027-01-02T11:34:14.752Z",
+      "checkedAt": "2027-01-02T18:35:54.630Z",
       "items": [
         {
           "id": "dquxG4m5tio",
-          "title": "“I Am A Key. I Am A Door.” But To What? | NEW Lecture by Dr. Omar Suleiman at MASCON26",
+          "title": "This Is Not The Time For Muslims To Be Afraid | NEW Lecture by Dr. Omar Suleiman at MASCON26",
           "published": "2027-01-02T01:44:03.000Z",
           "url": "https://www.youtube.com/watch?v=dquxG4m5tio",
           "image": "https://i.ytimg.com/vi/dquxG4m5tio/hqdefault.jpg"
@@ -159,8 +159,43 @@
       ]
     },
     "muslim-network": {
-      "checkedAt": "2027-01-02T11:34:16.570Z",
+      "checkedAt": "2027-01-02T18:35:56.050Z",
       "items": [
+        {
+          "id": "https://www.muslimnetwork.tv/trump-vows-to-continue-attacks-on-iran-until-us-military-objectives-are-achieved/",
+          "title": "Trump vows to continue attacks on Iran until US military objectives are achieved",
+          "published": "2027-01-02T15:30:12.000Z",
+          "url": "https://www.muslimnetwork.tv/trump-vows-to-continue-attacks-on-iran-until-us-military-objectives-are-achieved/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260922-42540474-42540458-US_PRESIDENT_DONALD_TRUMP.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/turkiye-expresses-concern-over-risk-of-wider-war-after-new-us-israeli-strikes-on-iran/",
+          "title": "Türkiye expresses concern over risk of wider war after new US-Israeli strikes on Iran",
+          "published": "2027-01-02T15:27:56.000Z",
+          "url": "https://www.muslimnetwork.tv/turkiye-expresses-concern-over-risk-of-wider-war-after-new-us-israeli-strikes-on-iran/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260922-42540800-42540795-TURKISH_PRESIDENT_RECEP_TAYYIP_ERDOGAN_ADDRESSES_UN_GENERAL_ASSEMBLY_IN_NEW_YORK.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/eu-foreign-ministers-to-hold-emergency-meeting-sunday-amid-middle-east-escalation/",
+          "title": "EU foreign ministers to hold emergency meeting Sunday amid Middle East escalation",
+          "published": "2027-01-02T15:26:16.000Z",
+          "url": "https://www.muslimnetwork.tv/eu-foreign-ministers-to-hold-emergency-meeting-sunday-amid-middle-east-escalation/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2025/04/AA-20250331-37501933-37501920-EUROPEAN_FOREIGN_MINISTERS_MEET_IN_MADRID.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/china-condemns-renewed-us-israeli-strikes-as-global-alarm-grows/",
+          "title": "China condemns renewed US-Israeli strikes as global despair grows",
+          "published": "2027-01-02T13:58:17.000Z",
+          "url": "https://www.muslimnetwork.tv/china-condemns-renewed-us-israeli-strikes-as-global-alarm-grows/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2027/01/thumbs_b_c_79afa49d56b94e3d57f48f6dbf753889.jpg"
+        },
+        {
+          "id": "https://www.muslimnetwork.tv/irans-foreign-minister-tells-regional-leaders-khamenei-is-alive-guardian/",
+          "title": "Iran’s foreign minister tells regional leaders Khamenei is alive: Guardian",
+          "published": "2027-01-02T11:43:23.000Z",
+          "url": "https://www.muslimnetwork.tv/irans-foreign-minister-tells-regional-leaders-khamenei-is-alive-guardian/",
+          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/06/AA-20260628-41809654-41809649-IRANIAN_FOREIGN_MINISTER_ABBAS_ARAGHCHI_IN_IRAQ.jpg"
+        },
         {
           "id": "https://www.muslimnetwork.tv/india-pakistan-exchange-lists-of-prisoners-amid-repatriation-calls/",
           "title": "India, Pakistan exchange lists of prisoners amid repatriation calls",
@@ -172,65 +207,30 @@
           "id": "https://www.muslimnetwork.tv/trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/",
           "title": "Trump shares map showing strikes on 159 targets across 27 locations in Iran",
           "published": "2027-01-02T10:14:06.000Z",
-          "url": "https://www.muslimnetwork.tv/trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/10/AA-20261005-42660493-42660489-PRESIDENT_TRUMP_DEPARTS_WHITE_HOUSE_FOR_NEBRASKA_MIDTERM_CAMPAIGN_RALLY.jpg"
+          "url": "https://www.muslimnetwork.tv/trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/"
         },
         {
           "id": "https://www.muslimnetwork.tv/two-missiles-strike-us-embassy-in-saudi-capital-riyadh/",
           "title": "Two missiles strike US Embassy in Saudi capital Riyadh",
           "published": "2027-01-02T08:28:14.000Z",
-          "url": "https://www.muslimnetwork.tv/two-missiles-strike-us-embassy-in-saudi-capital-riyadh/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260724-42058544-42058542-ZOLFAGHAR_AND_QADR_MISSILES_PLACED_IN_TEHRANS_AZADI_SQUARE.jpg"
+          "url": "https://www.muslimnetwork.tv/two-missiles-strike-us-embassy-in-saudi-capital-riyadh/"
         },
         {
           "id": "https://www.muslimnetwork.tv/israels-arab-joint-list-denounces-gaza-killings-calls-for-end-to-attacks/",
           "title": "Israel’s Arab Joint List denounces Gaza killings, calls for end to attacks",
           "published": "2027-01-02T08:04:54.000Z",
-          "url": "https://www.muslimnetwork.tv/israels-arab-joint-list-denounces-gaza-killings-calls-for-end-to-attacks/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/11/AA-20261117-43108296-43108270-DISPLACED_PALESTINIANS_STRUGGLE_TO_KEEP_WARM_AMID_DESTRUCTION_IN_JABALIA.jpg"
+          "url": "https://www.muslimnetwork.tv/israels-arab-joint-list-denounces-gaza-killings-calls-for-end-to-attacks/"
         },
         {
           "id": "https://www.muslimnetwork.tv/gaza-new-year-death-toll-rises-to-20-as-israeli-attacks-continue-despite-ceasefire/",
           "title": "Gaza New Year death toll rises to 20 as Israeli attacks continue despite ceasefire",
           "published": "2027-01-02T08:03:32.000Z",
-          "url": "https://www.muslimnetwork.tv/gaza-new-year-death-toll-rises-to-20-as-israeli-attacks-continue-despite-ceasefire/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/09/AA-20260927-42584536-42584525-FUNERAL_CEREMONY_OF_EIGHTYEAROLD_PALESTINIAN_CHILD_KILLED_IN_ISRAELI_ATTACK_IN_GAZA.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iran-expands-retaliatory-strikes-across-middle-east-targeting-at-least-7-countries/",
-          "title": "Iran expands retaliatory strikes across Middle East, targeting at least 7 countries",
-          "published": "2027-01-02T08:00:03.000Z",
-          "url": "https://www.muslimnetwork.tv/iran-expands-retaliatory-strikes-across-middle-east-targeting-at-least-7-countries/",
-          "image": "https://www.muslimnetwork.tv/wp-content/uploads/2026/07/AA-20260719-42014401-42014396-DAMAGE_CAUSED_BY_US_STRIKES_IN_IRANS_HORMOZGAN_PROVINCE.jpg"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/iaea-seeks-clarification-from-iran-over-reported-strike-on-nuclear-facility/",
-          "title": "IAEA seeks clarification from Iran over reported strike on nuclear facility",
-          "published": "2027-01-02T07:58:49.000Z",
-          "url": "https://www.muslimnetwork.tv/iaea-seeks-clarification-from-iran-over-reported-strike-on-nuclear-facility/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/us-israel-reignite-war-on-iran-targeting-supreme-leader/",
-          "title": "US, Israel reignite war on Iran, targeting supreme leader",
-          "published": "2027-01-02T07:57:26.000Z",
-          "url": "https://www.muslimnetwork.tv/us-israel-reignite-war-on-iran-targeting-supreme-leader/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/asia-pacific-leaders-urge-restraint-as-us-israeli-strikes-on-iran-reignite-regional-escalation/",
-          "title": "Asia-Pacific leaders urge restraint as US-Israeli strikes on Iran reignite regional escalation",
-          "published": "2027-01-02T07:54:23.000Z",
-          "url": "https://www.muslimnetwork.tv/asia-pacific-leaders-urge-restraint-as-us-israeli-strikes-on-iran-reignite-regional-escalation/"
-        },
-        {
-          "id": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/",
-          "title": "India jails Muslim journalist for reporting on illegal Hindu shrine",
-          "published": "2027-01-01T13:34:58.000Z",
-          "url": "https://www.muslimnetwork.tv/india-jails-muslim-journalist-for-reporting-on-illegal-hindu-shrine/"
+          "url": "https://www.muslimnetwork.tv/gaza-new-year-death-toll-rises-to-20-as-israeli-attacks-continue-despite-ceasefire/"
         }
       ]
     },
     "muslimmatters": {
-      "checkedAt": "2027-01-02T11:34:17.445Z",
+      "checkedAt": "2027-01-02T18:35:56.405Z",
       "items": [
         {
           "id": "https://muslimmatters.org/2026/12/30/wolves-against-the-bear-remembering-chechnyas-1990s-independence-war/",
@@ -304,7 +304,7 @@
       ]
     },
     "shabir": {
-      "checkedAt": "2027-01-02T11:34:13.896Z",
+      "checkedAt": "2027-01-02T18:35:54.423Z",
       "items": [
         {
           "id": "3flJ2mr-KtU",
@@ -414,7 +414,7 @@
       ]
     },
     "yasmin": {
-      "checkedAt": "2027-01-02T11:34:15.377Z",
+      "checkedAt": "2027-01-02T18:35:54.711Z",
       "items": [
         {
           "id": "LqH7qoCYjZQ",
@@ -524,7 +524,7 @@
       ]
     },
     "haifaa": {
-      "checkedAt": "2027-01-02T11:34:15.567Z",
+      "checkedAt": "2027-01-02T18:35:54.817Z",
       "items": [
         {
           "id": "YQNViG9XQdo",
@@ -634,7 +634,7 @@
       ]
     },
     "yasir": {
-      "checkedAt": "2027-01-02T11:34:15.576Z",
+      "checkedAt": "2027-01-02T18:35:54.901Z",
       "items": [
         {
           "id": "8AThRUxoZL4",
@@ -744,8 +744,29 @@
       ]
     },
     "cbc-canada": {
-      "checkedAt": "2027-01-02T11:34:16.668Z",
+      "checkedAt": "2027-01-02T18:35:56.181Z",
       "items": [
+        {
+          "id": "https://www.cbc.ca/news/canada/manitoba/dental-association-complaint-winnipeg-periodontist-sask-disclipine-9.7437586",
+          "title": "Winnipegger who filed complaint over surgery wishes she knew about dentist's past Sask. discipline",
+          "published": "2027-01-02T11:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/manitoba/dental-association-complaint-winnipeg-periodontist-sask-disclipine-9.7437586",
+          "image": "https://i.cbc.ca/ais/1.6880131,1692302103000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C652%2C6240%2C3510%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/nova-scotia/frank-mills-johnson-nadia-johnson-halifax-1943-murder-9.7454167",
+          "title": "A murder shook wartime Halifax in 1943. Was it rooted in espionage and fraud?",
+          "published": "2027-01-02T10:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/frank-mills-johnson-nadia-johnson-halifax-1943-murder-9.7454167",
+          "image": "https://i.cbc.ca/ais/54013392-88f8-4bfa-990f-37d775b1bd0d,1796935978889/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1625%2C914%29%3B"
+        },
+        {
+          "id": "https://www.cbc.ca/news/canada/toronto/new-lithium-ion-battery-rules-9.7464316",
+          "title": "New laws to prevent lithium-ion battery fires in Ontario are now in effect",
+          "published": "2027-01-02T09:00:00.000Z",
+          "url": "https://www.cbc.ca/news/canada/toronto/new-lithium-ion-battery-rules-9.7464316",
+          "image": "https://i.cbc.ca/ais/2089fb06-d361-47ab-beae-227113421197,1785968645957/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
+        },
         {
           "id": "https://www.cbc.ca/sports/hockey/canada-promotes-maddox-schultz-top-power-play-unit-9.7479104",
           "title": "Canada moves Maddox Schultz to top power-play unit ahead of world junior quarterfinal vs. Slovakia",
@@ -829,46 +850,39 @@
           "published": "2026-12-31T12:00:00.000Z",
           "url": "https://www.cbc.ca/news/canada/edmonton/proposed-west-central-data-centre-would-encroach-on-wetlands-9.7474535",
           "image": "https://i.cbc.ca/ais/68c599d7-bbfe-437f-a9e0-b0ef66959ff9,1798138934174/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C402%2C226%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516",
-          "title": "Unsafe ice conditions prompt warnings in parts of northern Ontario",
-          "published": "2026-12-31T10:00:00.000Z",
-          "url": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516",
-          "image": "https://i.cbc.ca/ais/1.6369635,1646220323000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/canada/cbc-news-fifth-estate-most-read-stories-of-2026-9.7434785",
-          "title": "Some of our most-read original stories of 2026",
-          "published": "2026-12-31T09:00:07.000Z",
-          "url": "https://www.cbc.ca/news/canada/cbc-news-fifth-estate-most-read-stories-of-2026-9.7434785",
-          "image": "https://i.cbc.ca/ais/d1a2a45e-9e77-44a8-8c9c-2abb042a2363,1796084823341/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2000%2C1125%29%3B"
-        },
-        {
-          "id": "https://www.cbc.ca/news/politics/canadian-politics-influencers-content-creators-9.7469765",
-          "title": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
-          "published": "2026-12-31T09:00:00.000Z",
-          "url": "https://www.cbc.ca/news/politics/canadian-politics-influencers-content-creators-9.7469765",
-          "image": "https://i.cbc.ca/ais/b7b4a077-4ded-4ada-ab14-3bf84edc66a5,1797959616034/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C2%2C2614%2C1470%29%3B"
         }
       ]
     },
     "bbc-world": {
-      "checkedAt": "2027-01-02T11:34:17.486Z",
+      "checkedAt": "2027-01-02T18:35:56.599Z",
       "items": [
         {
-          "id": "https://www.bbc.co.uk/news/videos/c699915z3329o",
-          "title": "Why have the US and Israel launched fresh strikes on Iran?",
-          "published": "2027-01-02T11:15:04.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png"
+          "id": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
+          "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+          "published": "2027-01-02T17:56:26.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
           "title": "What we know about US and Israel's latest strikes on Iran",
-          "published": "2027-01-02T11:13:58.000Z",
+          "published": "2027-01-02T17:48:09.000Z",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo",
+          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+          "published": "2027-01-02T15:20:32.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd67/live/0b9d4bf0-06b2-11f2-b295-c93e3a4dcb90.jpg"
+        },
+        {
+          "id": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "published": "2027-01-02T11:15:04.000Z",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
@@ -876,13 +890,6 @@
           "published": "2027-01-02T08:45:58.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png"
-        },
-        {
-          "id": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
-          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-          "published": "2027-01-02T06:53:12.000Z",
-          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
@@ -920,13 +927,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg"
         },
         {
-          "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
-          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
-          "published": "2027-01-01T22:23:24.000Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ead6/live/a381fb50-04f5-11f2-b114-f7f97bf34b2c.jpg"
-        },
-        {
           "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
           "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "published": "2027-01-01T22:20:53.000Z",
@@ -935,7 +935,7 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
           "published": "2027-01-01T21:48:47.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
@@ -949,14 +949,14 @@
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
-          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
           "published": "2027-01-01T19:52:32.000Z",
           "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg"
         },
         {
           "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
-          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "title": "Cuba says drones targeted in US strikes were for defensive use",
           "published": "2027-01-01T18:18:02.000Z",
           "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
